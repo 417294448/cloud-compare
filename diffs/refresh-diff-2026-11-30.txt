@@ -1,0 +1,75 @@
+============================================================
+操作: AWS 产品目录抓取
+文件: products-aws.json
+时间: 2026-11-30T14:49:30
+
+变更摘要:
+  抓取日期: 2026-11-26 -> 2026-11-30
+--- products-aws.json
++++ products-aws.json
+@@ -1,7 +1,7 @@
+ {
+   "source": "https://docs.aws.amazon.com/",
+   "module": "Product guides & references",
+-  "fetchedAt": "2026-11-26",
++  "fetchedAt": "2026-11-30",
+   "totalProducts": 319,
+   "products": [
+     {
+
+============================================================
+操作: Azure 产品目录抓取
+文件: products-azure.json
+时间: 2026-11-30T14:49:44
+
+变更摘要:
+  抓取日期: 2026-11-26 -> 2026-11-30
+--- products-azure.json
++++ products-azure.json
+@@ -1,7 +1,7 @@
+ {
+   "source": "https://azure.microsoft.com/en-us/products",
+   "module": "Browse all Azure products (by category)",
+-  "fetchedAt": "2026-11-26",
++  "fetchedAt": "2026-11-30",
+   "totalProducts": 204,
+   "products": [
+     {
+
+============================================================
+操作: 阿里云产品目录抓取
+文件: products-alibabacloud.json
+时间: 2026-11-30T14:53:14
+
+变更摘要:
+  抓取日期: 2026-11-26 -> 2026-11-30
+--- products-alibabacloud.json
++++ products-alibabacloud.json
+@@ -1,7 +1,7 @@
+ {
+   "source": "https://www.alibabacloud.com/en/product",
+   "module": "Alibaba Cloud product catalog",
+-  "fetchedAt": "2026-11-26",
++  "fetchedAt": "2026-11-30",
+   "totalProducts": 165,
+   "products": [
+     {
+
+============================================================
+操作: 跨云产品映射重建
+文件: product-mapping.json
+时间: 2026-11-30T14:55:37
+
+变更摘要:
+  生成时间: 2026-11-26 -> 2026-11-30
+--- product-mapping.json
++++ product-mapping.json
+@@ -1,6 +1,6 @@
+ {
+   "taxonomy": "aws",
+-  "generatedAt": "2026-11-26",
++  "generatedAt": "2026-11-30",
+   "pilotCategories": [
+     "AWS Management Console",
+     "Analytics",
+
