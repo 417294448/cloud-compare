@@ -1,0 +1,298 @@
+============================================================
+操作: AWS 产品目录抓取
+文件: products-aws.json
+时间: 2026-12-04T23:00:50
+
+变更摘要:
+  抓取日期: 2026-11-30 -> 2026-12-04
+--- products-aws.json
++++ products-aws.json
+@@ -1,7 +1,7 @@
+ {
+   "source": "https://docs.aws.amazon.com/",
+   "module": "Product guides & references",
+-  "fetchedAt": "2026-11-30",
++  "fetchedAt": "2026-12-04",
+   "totalProducts": 319,
+   "products": [
+     {
+
+============================================================
+操作: Azure 产品目录抓取
+文件: products-azure.json
+时间: 2026-12-04T23:01:22
+
+变更摘要:
+  新增产品（3 个）: Azure Document Intelligence and Content Understanding in Microsoft Foundry, Continuous improvement in Microsoft Foundry, Foundry Safety
+  下线/移除产品（4 个）: Azure Document Intelligence in Foundry Tools, Content Safety in Foundry Control Plane, Foundry Control Plane, Observability in Foundry Control Plane
+  产品总数: 204 -> 203
+  抓取日期: 2026-11-30 -> 2026-12-04
+--- products-azure.json
++++ products-azure.json
+@@ -1,8 +1,8 @@
+ {
+   "source": "https://azure.microsoft.com/en-us/products",
+   "module": "Browse all Azure products (by category)",
+-  "fetchedAt": "2026-11-30",
+-  "totalProducts": 204,
++  "fetchedAt": "2026-12-04",
++  "totalProducts": 203,
+   "products": [
+     {
+       "name": "AI Anomaly Detector",
+@@ -537,11 +537,11 @@
+       "id": "dns"
+     },
+     {
+-      "name": "Azure Document Intelligence in Foundry Tools",
+-      "categories": [
+-        "AI + machine learning"
+-      ],
+-      "description": "Accelerate information extraction from documents.",
++      "name": "Azure Document Intelligence and Content Understanding in Microsoft Foundry",
++      "categories": [
++        "AI + machine learning"
++      ],
++      "description": "Turn documents, images, audio, and video into accurate, verifiable data that powers automation and AI agents.",
+       "link": "https://azure.microsoft.com/en-us/products/ai-foundry/tools/document-intelligence",
+       "id": "document-intelligence"
+     },
+@@ -1365,13 +1365,13 @@
+       "id": "cdn"
+     },
+     {
+-      "name": "Content Safety in Foundry Control Plane",
+-      "categories": [
+-        "AI + machine learning"
+-      ],
+-      "description": "Automated image, text, and video moderation.",
+-      "link": "https://azure.microsoft.com/en-us/products/ai-services/ai-content-safety/",
+-      "id": "ai-content-safety"
++      "name": "Continuous improvement in Microsoft Foundry",
++      "categories": [
++        "AI + machine learning"
++      ],
++      "description": "Build agents that learn from real work and get better the longer they run.",
++      "link": "https://azure.microsoft.com/en-us/products/ai-foundry/observability",
++      "id": "observability"
+     },
+     {
+       "name": "Data Catalog",
+@@ -1447,15 +1447,6 @@
+       "id": "ai-agent-service"
+     },
+     {
+-      "name": "Foundry Control Plane",
+-      "categories": [
+-        "AI + machine learning"
+-      ],
+-      "description": "Observe, control, secure, and govern AI agents across your organization.",
+-      "link": "https://azure.microsoft.com/en-us/products/ai-foundry/control-plane",
+-      "id": "control-plane"
+-    },
+-    {
+       "name": "Foundry IQ",
+       "categories": [
+         "AI + machine learning"
+@@ -1474,6 +1465,15 @@
+       "id": "ai-model-catalog"
+     },
+     {
++      "name": "Foundry Safety",
++      "categories": [
++        "AI + machine learning"
++      ],
++      "description": "Protect AI applications and agents from development through runtime with comprehensive safety controls.",
++      "link": "https://azure.microsoft.com/en-us/products/ai-services/ai-content-safety/",
++      "id": "ai-content-safety"
++    },
++    {
+       "name": "Foundry Tools",
+       "categories": [
+         "AI + machine learning"
+@@ -1746,15 +1746,6 @@
+       "description": "Optimize costs and simplify scale, flexibility, app migration, and disaster recovery for your Nutanix workloads.",
+       "link": "https://azure.microsoft.com/en-us/products/nutanix",
+       "id": "nutanix"
+-    },
+-    {
+-      "name": "Observability in Foundry Control Plane",
+-      "categories": [
+-        "AI + machine learning"
+-      ],
+-      "description": "Observe and optimize AI apps and agents with end-to-end monitoring, tracing, and evaluation.",
+-      "link": "https://azure.microsoft.com/en-us/products/ai-foundry/observability",
+-      "id": "observability"
+     },
+     {
+       "name": "Phi open models",
+
+============================================================
+操作: 阿里云产品目录抓取
+文件: products-alibabacloud.json
+时间: 2026-12-04T23:02:37
+
+变更摘要:
+  抓取日期: 2026-11-30 -> 2026-12-04
+--- products-alibabacloud.json
++++ products-alibabacloud.json
+@@ -1,7 +1,7 @@
+ {
+   "source": "https://www.alibabacloud.com/en/product",
+   "module": "Alibaba Cloud product catalog",
+-  "fetchedAt": "2026-11-30",
++  "fetchedAt": "2026-12-04",
+   "totalProducts": 165,
+   "products": [
+     {
+
+============================================================
+操作: 跨云产品映射重建
+文件: product-mapping.json
+时间: 2026-12-04T23:03:34
+
+变更摘要:
+  真正未映射产品数: 366 -> 365
+  生成时间: 2026-11-30 -> 2026-12-04
+--- product-mapping.json
++++ product-mapping.json
+@@ -1,6 +1,6 @@
+ {
+   "taxonomy": "aws",
+-  "generatedAt": "2026-11-30",
++  "generatedAt": "2026-12-04",
+   "pilotCategories": [
+     "AWS Management Console",
+     "Analytics",
+@@ -3200,10 +3200,10 @@
+         ],
+         "azure": [
+           {
+-            "name": "Azure Document Intelligence in Foundry Tools",
++            "name": "Azure Document Intelligence and Content Understanding in Microsoft Foundry",
+             "link": "https://azure.microsoft.com/en-us/products/ai-foundry/tools/document-intelligence",
+-            "description": "Accelerate information extraction from documents.",
+-            "description-cn": "加速从文档中提取信息"
++            "description": "Turn documents, images, audio, and video into accurate, verifiable data that powers automation and AI agents.",
++            "description-cn": "将文档、图像、音频和视频转化为准确、可验证的数据，支撑自动化与 AI 智能体。"
+           }
+         ],
+         "gcp": [
+@@ -13079,20 +13079,20 @@
+             "notes-cn": "尚未找到确认的跨云对应产品。"
+           },
+           {
+-            "id": "unmapped-azure-content-safety-in-foundry-control-plane",
++            "id": "unmapped-azure-continuous-improvement-in-microsoft-foundry",
+             "category": "Machine Learning",
+             "category-cn": "机器学习",
+-            "name": "Content Safety in Foundry Control Plane",
++            "name": "Continuous improvement in Microsoft Foundry",
+             "name-cn": "",
+             "confidence": "none",
+             "products": {
+               "aws": [],
+               "azure": [
+                 {
+-                  "name": "Content Safety in Foundry Control Plane",
+-                  "link": "https://azure.microsoft.com/en-us/products/ai-services/ai-content-safety/",
+-                  "description": "Automated image, text, and video moderation.",
+-                  "description-cn": "自动审核图像、文本和视频内容。"
++                  "name": "Continuous improvement in Microsoft Foundry",
++                  "link": "https://azure.microsoft.com/en-us/products/ai-foundry/observability",
++                  "description": "Build agents that learn from real work and get better the longer they run.",
++                  "description-cn": "构建能从实际工作中学习、运行越久表现越好的智能体。"
+                 }
+               ],
+               "gcp": [],
+@@ -13148,29 +13148,6 @@
+             "notes-cn": "尚未找到确认的跨云对应产品。"
+           },
+           {
+-            "id": "unmapped-azure-foundry-control-plane",
+-            "category": "Machine Learning",
+-            "category-cn": "机器学习",
+-            "name": "Foundry Control Plane",
+-            "name-cn": "",
+-            "confidence": "none",
+-            "products": {
+-              "aws": [],
+-              "azure": [
+-                {
+-                  "name": "Foundry Control Plane",
+-                  "link": "https://azure.microsoft.com/en-us/products/ai-foundry/control-plane",
+-                  "description": "Observe, control, secure, and govern AI agents across your organization.",
+-                  "description-cn": "在整个组织内观测、控制、保护和治理 AI 智能体。"
+-                }
+-              ],
+-              "gcp": [],
+-              "alibaba": []
+-            },
+-            "notes": "No confirmed cross-cloud counterpart found yet.",
+-            "notes-cn": "尚未找到确认的跨云对应产品。"
+-          },
+-          {
+             "id": "unmapped-azure-foundry-iq",
+             "category": "Machine Learning",
+             "category-cn": "机器学习",
+@@ -13217,6 +13194,29 @@
+             "notes-cn": "尚未找到确认的跨云对应产品。"
+           },
+           {
++            "id": "unmapped-azure-foundry-safety",
++            "category": "Machine Learning",
++            "category-cn": "机器学习",
++            "name": "Foundry Safety",
++            "name-cn": "",
++            "confidence": "none",
++            "products": {
++              "aws": [],
++              "azure": [
++                {
++                  "name": "Foundry Safety",
++                  "link": "https://azure.microsoft.com/en-us/products/ai-services/ai-content-safety/",
++                  "description": "Protect AI applications and agents from development through runtime with comprehensive safety controls.",
++                  "description-cn": "通过全面的安全控制，从开发到运行全程保护 AI 应用与智能体。"
++                }
++              ],
++              "gcp": [],
++              "alibaba": []
++            },
++            "notes": "No confirmed cross-cloud counterpart found yet.",
++            "notes-cn": "尚未找到确认的跨云对应产品。"
++          },
++          {
+             "id": "unmapped-azure-foundry-tools",
+             "category": "Machine Learning",
+             "category-cn": "机器学习",
+@@ -13323,29 +13323,6 @@
+                   "link": "https://www.microsoft.com/en-us/security/business/ai-machine-learning/microsoft-security-copilot",
+                   "description": "Protect at the speed and scale of AI with a generative AI-powered assistant.",
+                   "description-cn": "由生成式 AI 驱动的安全助手，以 AI 的速度与规模提供防护。"
+-                }
+-              ],
+-              "gcp": [],
+-              "alibaba": []
+-            },
+-            "notes": "No confirmed cross-cloud counterpart found yet.",
+-            "notes-cn": "尚未找到确认的跨云对应产品。"
+-          },
+-          {
+-            "id": "unmapped-azure-observability-in-foundry-control-plane",
+-            "category": "Machine Learning",
+-            "category-cn": "机器学习",
+-            "name": "Observability in Foundry Control Plane",
+-            "name-cn": "",
+-            "confidence": "none",
+-            "products": {
+-              "aws": [],
+-              "azure": [
+-                {
+-                  "name": "Observability in Foundry Control Plane",
+-                  "link": "https://azure.microsoft.com/en-us/products/ai-foundry/observability",
+-                  "description": "Observe and optimize AI apps and agents with end-to-end monitoring, tracing, and evaluation.",
+-                  "description-cn": "通过端到端监控、追踪和评估，观测并优化 AI 应用与智能体。"
+                 }
+               ],
+               "gcp": [],
+

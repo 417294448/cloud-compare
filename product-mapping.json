@@ -1306,6 +1306,12 @@
             "link": "https://docs.cloud.google.com/endpoints/docs",
             "description": "An API management system that helps you secure, monitor, analyze, and set quotas on your APIs.",
             "description-cn": "一套 API 管理系统，帮助您保护、监控、分析 API 并为其设置配额"
+          },
+          {
+            "name": "Apigee",
+            "link": "https://docs.cloud.google.com/apigee/docs",
+            "description": "Apigee, part of Google Cloud, helps leading companies design, secure and scale application programming interfaces.",
+            "description-cn": "Google Cloud 旗下平台，帮助企业设计、保护并扩展 API。"
           }
         ],
         "alibaba": [
@@ -2870,6 +2876,36 @@
       "notes-cn": "对应 cloud-compare-en-new.md 的 Resource Visualization 行（文档给的 Azure Resource Graph、GCP Asset Inventory 在这份数据里都查不到对应名字的独立产品）。"
     },
     {
+      "id": "mgmt-infra-resiliency",
+      "category": "Management & Governance",
+      "category-cn": "管理与治理",
+      "name": "Infrastructure Resiliency Management",
+      "name-cn": "基础设施韧性管理",
+      "confidence": "medium",
+      "products": {
+        "aws": [
+          {
+            "name": "AWS Resilience Hub",
+            "link": "https://docs.aws.amazon.com/resilience-hub/",
+            "description": "Prepare and protect your applications from disruptions",
+            "description-cn": "帮助应用做好应对中断的准备和防护"
+          }
+        ],
+        "azure": [
+          {
+            "name": "Azure Infrastructure Resiliency Manager",
+            "link": "https://azure.microsoft.com/en-us/products/infrastructure-resiliency-manager",
+            "description": "Define, validate, and achieve infrastructure resiliency goals.",
+            "description-cn": "定义、验证并达成基础设施韧性目标。"
+          }
+        ],
+        "gcp": [],
+        "alibaba": []
+      },
+      "notes": "No direct counterpart row in cloud-compare-en-new.md; self-defined. Both products assess and validate application / infrastructure resiliency against declared goals (AWS Resilience Hub against RTO/RPO targets, Azure Infrastructure Resiliency Manager against resiliency goals). GCP has no equivalent standalone product in this data set.",
+      "notes-cn": "cloud-compare-en-new.md 未单独列出此行，按产品定位自拟。两者都针对应用/基础设施韧性做评估与验证（AWS Resilience Hub 面向 RTO/RPO 目标，Azure Infrastructure Resiliency Manager 面向声明的韧性目标）。GCP 在这份数据里没有对应的独立产品。"
+    },
+    {
       "id": "ml-foundation-model-service",
       "category": "Machine Learning",
       "category-cn": "机器学习",
@@ -3106,8 +3142,8 @@
           }
         ]
       },
-      "notes": "Matches the Personalized Recommendation row in cloud-compare-en-new.md. Azure AI Personalizer no longer appears in products-azure.json after the 2026-12-07 data refresh, so the Azure side is left empty. The document's GCP counterpart, Recommendations AI, doesn't appear under that name in products-gcp.json (GCP's Recommender product is a broader cost/resource-optimization advisor — see mgmt-best-practices-advisor — not a customer-facing recommendation engine, so it isn't reused here).",
-      "notes-cn": "对应 cloud-compare-en-new.md 的 Personalized Recommendation 行。2026-12-07 数据更新后 Azure AI Personalizer 已不在 products-azure.json 里，Azure 一侧留空。文档给的 GCP 对应产品 Recommendations AI 在 products-gcp.json 里查不到这个名字（GCP 的 Recommender 是更宽泛的成本/资源优化建议工具——见 mgmt-best-practices-advisor，不是面向终端用户的推荐引擎，所以这里不复用它）。"
+      "notes": "Matches the Personalized Recommendation row in cloud-compare-en-new.md. The document's GCP counterpart, Recommendations AI, doesn't appear under that name in products-gcp.json (GCP's Recommender product is a broader cost/resource-optimization advisor — see mgmt-best-practices-advisor — not a customer-facing recommendation engine, so it isn't reused here).",
+      "notes-cn": "对应 cloud-compare-en-new.md 的 Personalized Recommendation 行。文档给的 GCP 对应产品 Recommendations AI 在 products-gcp.json 里查不到这个名字（GCP 的 Recommender 是更宽泛的成本/资源优化建议工具——见 mgmt-best-practices-advisor，不是面向终端用户的推荐引擎，所以这里不复用它）。"
     },
     {
       "id": "ml-text-to-speech",
@@ -3167,7 +3203,7 @@
             "name": "Azure Document Intelligence and Content Understanding in Microsoft Foundry",
             "link": "https://azure.microsoft.com/en-us/products/ai-foundry/tools/document-intelligence",
             "description": "Turn documents, images, audio, and video into accurate, verifiable data that powers automation and AI agents.",
-            "description-cn": "把文档、图像、音频和视频转化为准确、可验证的数据，驱动自动化与 AI 智能体"
+            "description-cn": "将文档、图像、音频和视频转化为准确、可验证的数据，支撑自动化与 AI 智能体。"
           }
         ],
         "gcp": [
@@ -3484,6 +3520,12 @@
             "link": "https://docs.aws.amazon.com/inspector/",
             "description": "Automated and continual vulnerability management at scale",
             "description-cn": "大规模自动化、持续的漏洞管理"
+          },
+          {
+            "name": "AWS Continuum",
+            "link": "https://docs.aws.amazon.com/continuum/",
+            "description": "Discovers, prioritizes, validates, and remediates security risks across the software lifecycle",
+            "description-cn": "在整个软件生命周期中发现、排序、验证并修复安全风险"
           }
         ],
         "azure": [
@@ -3504,8 +3546,8 @@
         ],
         "alibaba": []
       },
-      "notes": "Microsoft Defender for Cloud and Security Command Center are broad unified security products that also cover threat detection (sec-threat-detection) — reused here since neither Azure nor GCP has a separately branded vulnerability-scanning-only product in this data set.",
-      "notes-cn": "Microsoft Defender for Cloud 和 Security Command Center 是覆盖面很广的统一安全产品，威胁检测那组（sec-threat-detection）也在用——这里复用是因为 Azure/GCP 在这份数据里都没有单独品牌化的、只做漏洞扫描的产品。"
+      "notes": "Microsoft Defender for Cloud and Security Command Center are broad unified security products that also cover threat detection (sec-threat-detection) — reused here since neither Azure nor GCP has a separately branded vulnerability-scanning-only product in this data set. AWS Continuum (new in the 2026-10-23 refresh) is grouped here because it discovers, prioritizes, validates, and remediates security risks across the software lifecycle, which is the same vulnerability-management positioning as Amazon Inspector, just extended beyond running workloads to the whole development lifecycle.",
+      "notes-cn": "Microsoft Defender for Cloud 和 Security Command Center 是覆盖面很广的统一安全产品，威胁检测那组（sec-threat-detection）也在用——这里复用是因为 Azure/GCP 在这份数据里都没有单独品牌化的、只做漏洞扫描的产品。AWS Continuum（2026-10-23 刷新时新增）归到这一组，是因为它在整个软件生命周期中发现、排序、验证并修复安全风险，与 Amazon Inspector 同属漏洞管理定位，只是把范围从运行中的工作负载扩展到了完整研发周期。"
     },
     {
       "id": "sec-investigation-siem",
@@ -3638,6 +3680,12 @@
             "link": "https://docs.aws.amazon.com/audit-manager/",
             "description": "Audit your AWS usage to simplify how you assess risk and compliance",
             "description-cn": "审计你的 AWS 使用情况，简化风险与合规评估"
+          },
+          {
+            "name": "AWS Assurance",
+            "link": "https://docs.aws.amazon.com/assurance/",
+            "description": "Automated compliance readiness assessment for AWS workloads",
+            "description-cn": "自动评估 AWS 工作负载的合规就绪情况"
           }
         ],
         "azure": [],
@@ -4138,8 +4186,8 @@
           }
         ]
       },
-      "notes": "Matches the Search Service row in cloud-compare-en-new.md (document lists Azure Cognitive Search, since renamed/restructured into Azure AI Search under Microsoft's AI Foundry branding). Azure AI Search no longer appears in products-azure.json after the 2026-12-07 data refresh, so the Azure side is left empty. GCP's Cloud Search doesn't appear as a standalone product in products-gcp.json.",
-      "notes-cn": "对应 cloud-compare-en-new.md 的 Search Service 行（文档给的 Azure Cognitive Search 已经改名重组为 Azure AI Search）。2026-12-07 数据更新后 Azure AI Search 已不在 products-azure.json 里，Azure 一侧留空。GCP 的 Cloud Search 在 products-gcp.json 里不是独立产品。"
+      "notes": "Matches the Search Service row in cloud-compare-en-new.md. Azure AI Search is no longer listed on the Azure \"Browse all products\" page (its knowledge/RAG capabilities appear folded into the Foundry IQ branding), so the Azure column is left blank. GCP's Cloud Search doesn't appear as a standalone product in products-gcp.json.",
+      "notes-cn": "对应 cloud-compare-en-new.md 的 Search Service 行。Azure AI Search 已从 Azure「Browse all products」页面下线（其知识检索 / RAG 能力看起来已并入 Foundry IQ 品牌），因此 Azure 列留空。GCP 的 Cloud Search 在 products-gcp.json 里不是独立产品。"
     },
     {
       "id": "analytics-data-governance",
@@ -4735,8 +4783,8 @@
           }
         ]
       },
-      "notes": "AWS's product was renamed from \"Amazon QuickSight\" to \"Amazon Quick\" and then to \"AWS Quick\"; GCP's is Looker rather than the cloud-compare-en-new.md-listed \"Looker Studio\", which doesn't appear under that name in products-gcp.json.",
-      "notes-cn": "AWS 这个产品是从「Amazon QuickSight」改名成「Amazon Quick」、再改名成「AWS Quick」的；GCP 一侧用的是 Looker，不是 cloud-compare-en-new.md 里写的「Looker Studio」（后者在 products-gcp.json 里查不到这个名字）。"
+      "notes": "AWS's product was renamed from \"Amazon QuickSight\" to \"Amazon Quick\" and now to \"AWS Quick\"; GCP's is Looker rather than the cloud-compare-en-new.md-listed \"Looker Studio\", which doesn't appear under that name in products-gcp.json.",
+      "notes-cn": "AWS 这个产品先后从「Amazon QuickSight」改名成「Amazon Quick」，现又改名为「AWS Quick」；GCP 一侧用的是 Looker，不是 cloud-compare-en-new.md 里写的「Looker Studio」（后者在 products-gcp.json 里查不到这个名字）。"
     },
     {
       "id": "analytics-data-sharing",
@@ -5956,12 +6004,19 @@
             "description-cn": "发现本地应用，简化迁移流程"
           }
         ],
-        "azure": [],
+        "azure": [
+          {
+            "name": "Azure Catalyst",
+            "link": "https://azure.microsoft.com/en-us/products/catalyst",
+            "description": "Simplify modernization and unlock AI transformation with a unified platform.",
+            "description-cn": "通过统一平台简化现代化改造并释放 AI 转型价值"
+          }
+        ],
         "gcp": [],
         "alibaba": []
       },
-      "notes": "Matches the Application Discovery Service row in cloud-compare-en-new.md; Azure Migrate no longer appears in products-azure.json after the 2026-12-07 data refresh, so the Azure side is left empty. GCP's Cloud Asset Inventory (already referenced under mgmt-cloud-asset-inventory) is a general resource inventory, not a migration-discovery product, so it isn't reused here.",
-      "notes-cn": "对应 cloud-compare-en-new.md 的 Application Discovery Service 行；2026-12-07 数据更新后 Azure Migrate 已不在 products-azure.json 里，Azure 一侧留空。GCP 的 Cloud Asset Inventory（已经在 mgmt-cloud-asset-inventory 里引用过）是通用资源清单，不是迁移发现产品，这里不复用。"
+      "notes": "Matches the Application Discovery Service row in cloud-compare-en-new.md; GCP's Cloud Asset Inventory (already referenced under mgmt-cloud-asset-inventory) is a general resource inventory, not a migration-discovery product, so it isn't reused here.",
+      "notes-cn": "对应 cloud-compare-en-new.md 的 Application Discovery Service 行；GCP 的 Cloud Asset Inventory（已经在 mgmt-cloud-asset-inventory 里引用过）是通用资源清单，不是迁移发现产品，这里不复用。"
     },
     {
       "id": "mig-mainframe-modernization",
@@ -6002,7 +6057,14 @@
             "description-cn": "在一个地方跟踪所有迁移进度"
           }
         ],
-        "azure": [],
+        "azure": [
+          {
+            "name": "Azure Catalyst",
+            "link": "https://azure.microsoft.com/en-us/products/catalyst",
+            "description": "Simplify modernization and unlock AI transformation with a unified platform.",
+            "description-cn": "通过统一平台简化现代化改造并释放 AI 转型价值"
+          }
+        ],
         "gcp": [],
         "alibaba": [
           {
@@ -6013,8 +6075,8 @@
           }
         ]
       },
-      "notes": "Azure Migrate used to be reused here from mig-app-discovery since Azure bundles discovery and migration tracking into one unified platform rather than splitting them like AWS does; it no longer appears in products-azure.json after the 2026-12-07 data refresh, so the Azure side is left empty.",
-      "notes-cn": "Azure Migrate 原本从 mig-app-discovery 复用到这里，因为 Azure 把发现和迁移跟踪打包进了同一个统一平台，不像 AWS 拆成了不同产品；2026-12-07 数据更新后它已不在 products-azure.json 里，Azure 一侧留空。"
+      "notes": "Azure Catalyst (renamed from \"Azure Migrate\" — the old azure-migrate URL now redirects there) is reused from mig-app-discovery since Azure bundles discovery and migration tracking into one unified platform rather than splitting them like AWS does.",
+      "notes-cn": "Azure Catalyst（由「Azure Migrate」改名而来——旧的 azure-migrate 链接现在会跳转到它）在 mig-app-discovery 里也被引用了，因为 Azure 把发现和迁移跟踪打包进了同一个统一平台，不像 AWS 拆成了不同产品。"
     },
     {
       "id": "mig-data-transfer-device",
@@ -6196,12 +6258,19 @@
             "description-cn": "自动化应用迁移与现代化改造"
           }
         ],
-        "azure": [],
+        "azure": [
+          {
+            "name": "Azure Catalyst",
+            "link": "https://azure.microsoft.com/en-us/products/catalyst",
+            "description": "Simplify modernization and unlock AI transformation with a unified platform.",
+            "description-cn": "通过统一平台简化现代化改造并释放 AI 转型价值"
+          }
+        ],
         "gcp": [],
         "alibaba": []
       },
-      "notes": "Matches the Application Migration Service row in cloud-compare-en-new.md; AWS's product was renamed from \"AWS Application Migration Service (MGN)\" to \"AWS Transform MGN\". Azure Migrate used to be reused a third time from mig-app-discovery / mig-migration-center, but no longer appears in products-azure.json after the 2026-12-07 data refresh, so the Azure side is left empty. GCP's \"Migrate for Compute Engine\" doesn't appear as a standalone product in products-gcp.json — another instance of this data source's known gaps for well-known GCP products.",
-      "notes-cn": "对应 cloud-compare-en-new.md 的 Application Migration Service 行；AWS 这个产品是从「AWS Application Migration Service (MGN)」改名成「AWS Transform MGN」的。Azure Migrate 原本在 mig-app-discovery / mig-migration-center 里被第三次引用，但 2026-12-07 数据更新后已不在 products-azure.json 里，Azure 一侧留空。GCP 的「Migrate for Compute Engine」在 products-gcp.json 里不是独立产品——又一个这份数据源对知名 GCP 产品覆盖不全的例子。"
+      "notes": "Matches the Application Migration Service row in cloud-compare-en-new.md; AWS's product was renamed from \"AWS Application Migration Service (MGN)\" to \"AWS Transform MGN\". Azure Catalyst (renamed from \"Azure Migrate\") is reused a third time from mig-app-discovery / mig-migration-center. GCP's \"Migrate for Compute Engine\" doesn't appear as a standalone product in products-gcp.json — another instance of this data source's known gaps for well-known GCP products.",
+      "notes-cn": "对应 cloud-compare-en-new.md 的 Application Migration Service 行；AWS 这个产品是从「AWS Application Migration Service (MGN)」改名成「AWS Transform MGN」的。Azure Catalyst（由「Azure Migrate」改名而来）在 mig-app-discovery / mig-migration-center 里也被第三次引用了。GCP 的「Migrate for Compute Engine」在 products-gcp.json 里不是独立产品——又一个这份数据源对知名 GCP 产品覆盖不全的例子。"
     },
     {
       "id": "media-video-transcoding",
@@ -7730,6 +7799,12 @@
             "link": "https://docs.aws.amazon.com/amazonq/",
             "description": "Generative AI-powered assistants",
             "description-cn": "由生成式 AI 驱动的智能助手"
+          },
+          {
+            "name": "AWS assistant",
+            "link": "https://docs.aws.amazon.com/assistant/",
+            "description": "Get answers about your AWS resources, costs, and errors as you work",
+            "description-cn": "在工作过程中解答有关 AWS 资源、成本和错误的问题"
           }
         ],
         "azure": [],
@@ -8780,7 +8855,7 @@
                   "name": "AWS App Monetization",
                   "link": "https://docs.aws.amazon.com/appmonetization/",
                   "description": "Set up pricing, meter usage, bill customers, and collect payments for applications",
-                  "description-cn": "为应用设置定价、计量用量、向客户计费并收款"
+                  "description-cn": "为应用设置定价、计量用量、向客户开票并收取付款"
                 }
               ],
               "azure": [],
@@ -9773,7 +9848,7 @@
                   "name": "App Topology",
                   "link": "https://docs.cloud.google.com/app-topology",
                   "description": "Correlate data to answer questions about the health, performance, and security posture of your resources.",
-                  "description-cn": "关联各类数据，回答关于资源健康状况、性能和安全态势的问题。"
+                  "description-cn": "关联数据，以便解答有关资源健康状况、性能和安全状况的问题"
                 }
               ],
               "alibaba": []
@@ -10462,7 +10537,7 @@
                   "name": "AWS Coding Plugin for SAP ABAP",
                   "link": "https://docs.aws.amazon.com/coding-plugin-for-sap-abap/latest/devguide/",
                   "description": "Agentic development for the SAP ABAP language, powered by Kiro",
-                  "description-cn": "由 Kiro 驱动的 SAP ABAP 语言智能体开发插件"
+                  "description-cn": "由 Kiro 驱动的 SAP ABAP 语言智能体开发"
                 }
               ],
               "azure": [],
@@ -10485,7 +10560,7 @@
                   "name": "AWS Emulator",
                   "link": "https://docs.aws.amazon.com/emulator/",
                   "description": "Test your code against the AWS APIs locally with no AWS account",
-                  "description-cn": "无需 AWS 账号即可在本地针对 AWS API 测试代码"
+                  "description-cn": "无需 AWS 账户即可在本地测试针对 AWS API 的代码"
                 }
               ],
               "azure": [],
@@ -10554,7 +10629,7 @@
                   "name": "AWS MCP Server",
                   "link": "https://docs.aws.amazon.com/agent-toolkit/latest/userguide/mcp-server.html",
                   "description": "Managed, authenticated access to AWS APIs for AI agents",
-                  "description-cn": "为 AI 智能体提供托管且已认证的 AWS API 访问"
+                  "description-cn": "为 AI 代理提供托管的、经过身份认证的 AWS API 访问"
                 }
               ],
               "azure": [],
@@ -11109,29 +11184,6 @@
             "notes-cn": "尚未找到确认的跨云对应产品。"
           },
           {
-            "id": "unmapped-gcp-apigee",
-            "category": "Developer Tools",
-            "category-cn": "开发者工具",
-            "name": "Apigee",
-            "name-cn": "",
-            "confidence": "none",
-            "products": {
-              "aws": [],
-              "azure": [],
-              "gcp": [
-                {
-                  "name": "Apigee",
-                  "link": "https://docs.cloud.google.com/apigee/docs",
-                  "description": "Apigee, part of Google Cloud, helps leading companies design, secure and scale application programming interfaces.",
-                  "description-cn": "Google Cloud 旗下平台，帮助企业设计、保护并扩展 API。"
-                }
-              ],
-              "alibaba": []
-            },
-            "notes": "No confirmed cross-cloud counterpart found yet.",
-            "notes-cn": "尚未找到确认的跨云对应产品。"
-          },
-          {
             "id": "unmapped-gcp-app-hub",
             "category": "Developer Tools",
             "category-cn": "开发者工具",
@@ -11433,6 +11485,7 @@
         ],
         "mappedUnderOtherCategory": [
           "API Gateway",
+          "Apigee",
           "Cloud Endpoints",
           "Cloud Scheduler",
           "Cloud Tasks",
@@ -11573,7 +11626,7 @@
                   "name": "AWS Events API",
                   "link": "https://docs.aws.amazon.com/events/",
                   "description": "Browse and reserve AWS event sessions and manage your schedule",
-                  "description-cn": "浏览并预约 AWS 活动议程并管理个人日程"
+                  "description-cn": "浏览并预订 AWS 活动场次，管理你的日程"
                 }
               ],
               "azure": [],
@@ -11735,7 +11788,7 @@
                   "name": "AWS Abuse Signal API",
                   "link": "https://docs.aws.amazon.com/abuse-signal/",
                   "description": "Programmatically submit and track abuse reports against AWS resources",
-                  "description-cn": "以编程方式提交并跟踪针对 AWS 资源的滥用举报"
+                  "description-cn": "以编程方式提交并跟踪针对 AWS 资源的滥用报告"
                 }
               ],
               "azure": [],
@@ -12455,7 +12508,7 @@
                   "name": "AWS Greenlight",
                   "link": "https://docs.aws.amazon.com/greenlight/",
                   "description": "Control and prove what AI agents can do with automated reasoning",
-                  "description-cn": "用自动化推理控制并证明 AI 智能体可以做什么"
+                  "description-cn": "借助自动化推理控制和验证 AI 智能体的行为"
                 }
               ],
               "azure": [],
@@ -12547,30 +12600,7 @@
                   "name": "AWS MCP Server",
                   "link": "https://docs.aws.amazon.com/agent-toolkit/latest/userguide/mcp-server.html",
                   "description": "Managed, authenticated access to AWS APIs for AI agents",
-                  "description-cn": "为 AI 智能体提供托管且已认证的 AWS API 访问"
-                }
-              ],
-              "azure": [],
-              "gcp": [],
-              "alibaba": []
-            },
-            "notes": "No confirmed cross-cloud counterpart found yet.",
-            "notes-cn": "尚未找到确认的跨云对应产品。"
-          },
-          {
-            "id": "unmapped-aws-aws-assistant",
-            "category": "Machine Learning",
-            "category-cn": "机器学习",
-            "name": "AWS assistant",
-            "name-cn": "",
-            "confidence": "none",
-            "products": {
-              "aws": [
-                {
-                  "name": "AWS assistant",
-                  "link": "https://docs.aws.amazon.com/assistant/",
-                  "description": "Get answers about your AWS resources, costs, and errors as you work",
-                  "description-cn": "在工作时获取关于 AWS 资源、成本和错误的答案"
+                  "description-cn": "为 AI 代理提供托管的、经过身份认证的 AWS API 访问"
                 }
               ],
               "azure": [],
@@ -12927,7 +12957,8 @@
           }
         ],
         "mappedUnderOtherCategory": [
-          "AWS App Studio"
+          "AWS App Studio",
+          "AWS assistant"
         ]
       },
       "azure": {
@@ -13061,7 +13092,7 @@
                   "name": "Continuous improvement in Microsoft Foundry",
                   "link": "https://azure.microsoft.com/en-us/products/ai-foundry/observability",
                   "description": "Build agents that learn from real work and get better the longer they run.",
-                  "description-cn": "构建能从真实工作中学习、运行越久越好的智能体。"
+                  "description-cn": "构建能从实际工作中学习、运行越久表现越好的智能体。"
                 }
               ],
               "gcp": [],
@@ -13176,7 +13207,7 @@
                   "name": "Foundry Safety",
                   "link": "https://azure.microsoft.com/en-us/products/ai-services/ai-content-safety/",
                   "description": "Protect AI applications and agents from development through runtime with comprehensive safety controls.",
-                  "description-cn": "从开发到运行时全方位保护 AI 应用与智能体。"
+                  "description-cn": "通过全面的安全控制，从开发到运行全程保护 AI 应用与智能体。"
                 }
               ],
               "gcp": [],
@@ -13926,29 +13957,6 @@
             "notes-cn": "尚未找到确认的跨云对应产品。"
           },
           {
-            "id": "unmapped-aws-aws-assurance",
-            "category": "Management & Governance",
-            "category-cn": "管理与治理",
-            "name": "AWS Assurance",
-            "name-cn": "",
-            "confidence": "none",
-            "products": {
-              "aws": [
-                {
-                  "name": "AWS Assurance",
-                  "link": "https://docs.aws.amazon.com/assurance/",
-                  "description": "Automated compliance readiness assessment for AWS workloads",
-                  "description-cn": "面向 AWS 工作负载的自动化合规就绪评估"
-                }
-              ],
-              "azure": [],
-              "gcp": [],
-              "alibaba": []
-            },
-            "notes": "No confirmed cross-cloud counterpart found yet.",
-            "notes-cn": "尚未找到确认的跨云对应产品。"
-          },
-          {
             "id": "unmapped-aws-aws-command-line-interface",
             "category": "Management & Governance",
             "category-cn": "管理与治理",
@@ -14053,7 +14061,7 @@
                   "name": "AWS Payments Manager",
                   "link": "https://docs.aws.amazon.com/payments-manager/",
                   "description": "Pay AWS more efficiently with less manual work and lower risk",
-                  "description-cn": "以更少人工和更低风险更高效地向 AWS 付款"
+                  "description-cn": "更高效地支付 AWS，减少手动操作并降低风险"
                 }
               ],
               "azure": [],
@@ -14077,29 +14085,6 @@
                   "link": "https://docs.aws.amazon.com/proton/",
                   "description": "Automate management for container and serverless deployments",
                   "description-cn": "自动化管理容器和无服务器部署"
-                }
-              ],
-              "azure": [],
-              "gcp": [],
-              "alibaba": []
-            },
-            "notes": "No confirmed cross-cloud counterpart found yet.",
-            "notes-cn": "尚未找到确认的跨云对应产品。"
-          },
-          {
-            "id": "unmapped-aws-aws-resilience-hub",
-            "category": "Management & Governance",
-            "category-cn": "管理与治理",
-            "name": "AWS Resilience Hub",
-            "name-cn": "",
-            "confidence": "none",
-            "products": {
-              "aws": [
-                {
-                  "name": "AWS Resilience Hub",
-                  "link": "https://docs.aws.amazon.com/resilience-hub/",
-                  "description": "Prepare and protect your applications from disruptions",
-                  "description-cn": "帮助应用做好应对中断的准备和防护"
                 }
               ],
               "azure": [],
@@ -14260,7 +14245,7 @@
                   "name": "AWS Well-Architected Agent",
                   "link": "https://docs.aws.amazon.com/wellarchitected/",
                   "description": "AI-powered cloud optimization service",
-                  "description-cn": "AI 驱动的云优化服务"
+                  "description-cn": "由 AI 驱动的云优化服务"
                 }
               ],
               "azure": [],
@@ -14387,6 +14372,7 @@
           }
         ],
         "mappedUnderOtherCategory": [
+          "AWS Assurance",
           "AWS Console Mobile Application",
           "AWS Tools for PowerShell",
           "Amazon EC2 Auto Scaling"
@@ -14464,29 +14450,6 @@
             "notes-cn": "尚未找到确认的跨云对应产品。"
           },
           {
-            "id": "unmapped-azure-azure-catalyst",
-            "category": "Management & Governance",
-            "category-cn": "管理与治理",
-            "name": "Azure Catalyst",
-            "name-cn": "",
-            "confidence": "none",
-            "products": {
-              "aws": [],
-              "azure": [
-                {
-                  "name": "Azure Catalyst",
-                  "link": "https://azure.microsoft.com/en-us/products/catalyst",
-                  "description": "Simplify modernization and unlock AI transformation with a unified platform.",
-                  "description-cn": "用统一平台简化现代化改造并释放 AI 转型价值。"
-                }
-              ],
-              "gcp": [],
-              "alibaba": []
-            },
-            "notes": "No confirmed cross-cloud counterpart found yet.",
-            "notes-cn": "尚未找到确认的跨云对应产品。"
-          },
-          {
             "id": "unmapped-azure-azure-chaos-studio",
             "category": "Management & Governance",
             "category-cn": "管理与治理",
@@ -14524,29 +14487,6 @@
                   "link": "https://azure.microsoft.com/en-us/products/copilot",
                   "description": "Harness the collective intelligence of Azure agents with an AI companion.",
                   "description-cn": "通过 AI 助手汇聚 Azure 智能体的集体智慧。"
-                }
-              ],
-              "gcp": [],
-              "alibaba": []
-            },
-            "notes": "No confirmed cross-cloud counterpart found yet.",
-            "notes-cn": "尚未找到确认的跨云对应产品。"
-          },
-          {
-            "id": "unmapped-azure-azure-infrastructure-resiliency-manager",
-            "category": "Management & Governance",
-            "category-cn": "管理与治理",
-            "name": "Azure Infrastructure Resiliency Manager",
-            "name-cn": "",
-            "confidence": "none",
-            "products": {
-              "aws": [],
-              "azure": [
-                {
-                  "name": "Azure Infrastructure Resiliency Manager",
-                  "link": "https://azure.microsoft.com/en-us/products/infrastructure-resiliency-manager",
-                  "description": "Define, validate, and achieve infrastructure resiliency goals.",
-                  "description-cn": "定义、验证并达成基础设施韧性目标。"
                 }
               ],
               "gcp": [],
@@ -14742,6 +14682,7 @@
         ],
         "mappedUnderOtherCategory": [
           "Azure Backup",
+          "Azure Catalyst",
           "Azure Network Watcher",
           "Azure Site Recovery",
           "Azure Traffic Manager",
@@ -15024,29 +14965,6 @@
       "azure": {
         "trulyUnmapped": [
           {
-            "id": "unmapped-azure-azure-catalyst",
-            "category": "Migration & Transfer",
-            "category-cn": "迁移与传输",
-            "name": "Azure Catalyst",
-            "name-cn": "",
-            "confidence": "none",
-            "products": {
-              "aws": [],
-              "azure": [
-                {
-                  "name": "Azure Catalyst",
-                  "link": "https://azure.microsoft.com/en-us/products/catalyst",
-                  "description": "Simplify modernization and unlock AI transformation with a unified platform.",
-                  "description-cn": "用统一平台简化现代化改造并释放 AI 转型价值。"
-                }
-              ],
-              "gcp": [],
-              "alibaba": []
-            },
-            "notes": "No confirmed cross-cloud counterpart found yet.",
-            "notes-cn": "尚未找到确认的跨云对应产品。"
-          },
-          {
             "id": "unmapped-azure-azure-storage-mover",
             "category": "Migration & Transfer",
             "category-cn": "迁移与传输",
@@ -15138,7 +15056,7 @@
                   "name": "Google Cloud Modernization Hub documentation",
                   "link": "https://docs.cloud.google.com/modernize/hub",
                   "description": "Evaluate, plan, and execute enterprise application and mainframe modernization initiatives from a centralized console experience.",
-                  "description-cn": "从统一控制台评估、规划并执行企业应用与大型机现代化改造。"
+                  "description-cn": "在统一控制台中评估、规划并执行企业应用与大型机现代化改造。"
                 }
               ],
               "alibaba": []
@@ -15410,7 +15328,7 @@
                   "name": "Azure Adaptive Virtual Patching",
                   "link": "https://azure.microsoft.com/en-us/products/adaptive-virtual-patching",
                   "description": "Help protect your Azure resources before a software patch is deployed.",
-                  "description-cn": "在软件补丁部署之前帮助保护你的 Azure 资源。"
+                  "description-cn": "在软件补丁部署前帮助保护你的 Azure 资源。"
                 }
               ],
               "gcp": [],
@@ -16008,29 +15926,6 @@
       "aws": {
         "trulyUnmapped": [
           {
-            "id": "unmapped-aws-aws-continuum",
-            "category": "Security, Identity, & Compliance",
-            "category-cn": "安全、身份与合规",
-            "name": "AWS Continuum",
-            "name-cn": "",
-            "confidence": "none",
-            "products": {
-              "aws": [
-                {
-                  "name": "AWS Continuum",
-                  "link": "https://docs.aws.amazon.com/continuum/",
-                  "description": "Discovers, prioritizes, validates, and remediates security risks across the software lifecycle",
-                  "description-cn": "在软件生命周期中发现、排序、验证并修复安全风险"
-                }
-              ],
-              "azure": [],
-              "gcp": [],
-              "alibaba": []
-            },
-            "notes": "No confirmed cross-cloud counterpart found yet.",
-            "notes-cn": "尚未找到确认的跨云对应产品。"
-          },
-          {
             "id": "unmapped-aws-aws-govcloud-us",
             "category": "Security, Identity, & Compliance",
             "category-cn": "安全、身份与合规",
@@ -16167,7 +16062,7 @@
                   "name": "Azure Adaptive Virtual Patching",
                   "link": "https://azure.microsoft.com/en-us/products/adaptive-virtual-patching",
                   "description": "Help protect your Azure resources before a software patch is deployed.",
-                  "description-cn": "在软件补丁部署之前帮助保护你的 Azure 资源。"
+                  "description-cn": "在软件补丁部署前帮助保护你的 Azure 资源。"
                 }
               ],
               "gcp": [],
