@@ -126,12 +126,14 @@ def main():
         return 1
     index_names, index_row_count = index_result
 
-    # 期望的 rows 数量 = groups 数 + trulyUnmapped 条目数（buildRows 的逻辑）
-    expected_rows = len(mapping.get("groups", [])) + sum(
-        len(cat_bucket.get(vendor, {}).get("trulyUnmapped", []))
-        for cat_bucket in mapping.get("unmapped", {}).values()
-        for vendor in SOURCE_FILES
-    )
+    # 期望的 rows 数量 = groups + trulyUnmapped 按 id 去重后的条数（与 lib/transform.js
+    # buildRows 一致：同一产品挂在多个分类下时只生成一行，其余分类记进 categories）
+    row_ids = {g["id"] for g in mapping.get("groups", [])}
+    for cat_bucket in mapping.get("unmapped", {}).values():
+        for vendor in SOURCE_FILES:
+            for entry in cat_bucket.get(vendor, {}).get("trulyUnmapped", []):
+                row_ids.add(entry["id"])
+    expected_rows = len(row_ids)
 
     problems = []
 
