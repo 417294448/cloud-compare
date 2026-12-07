@@ -1,8 +1,8 @@
 {
   "source": "https://docs.cloud.google.com/",
   "module": "Google Cloud product catalog",
-  "fetchedAt": "2026-09-04",
-  "totalProducts": 216,
+  "fetchedAt": "2026-12-07",
+  "totalProducts": 217,
   "products": [
     {
       "name": "Access Approval",
@@ -52,8 +52,8 @@
     {
       "name": "Agent observability",
       "categories": [
-        "Security",
-        "Observability and monitoring"
+        "Observability and monitoring",
+        "Security"
       ],
       "description": "Learn how Google Cloud supports agent observability.",
       "link": "https://docs.cloud.google.com/stackdriver/docs/observability/agent-observability",
@@ -89,8 +89,8 @@
     {
       "name": "AI Commerce Search in Gemini Enterprise for Customer Experience",
       "categories": [
-        "Industry solutions",
-        "AI and ML"
+        "AI and ML",
+        "Industry solutions"
       ],
       "description": "Implement personalized search and recommendations based on ML models across your websites and mobile applications.",
       "link": "https://docs.cloud.google.com/retail/docs",
@@ -127,8 +127,8 @@
     {
       "name": "Anti Money Laundering AI",
       "categories": [
-        "AI and ML",
-        "Industry solutions"
+        "Industry solutions",
+        "AI and ML"
       ],
       "description": "An ML engine which takes customer data and training labels to create a tailored model covering an extensible typology of risks for AML.",
       "link": "https://docs.cloud.google.com/financial-services/anti-money-laundering/docs",
@@ -147,8 +147,8 @@
       "name": "API Keys API Documentation",
       "categories": [
         "Application development",
-        "Cross-product",
-        "Security"
+        "Security",
+        "Cross-product"
       ],
       "description": "Manages the API keys associated with developer projects.",
       "link": "https://docs.cloud.google.com/api-keys/docs",
@@ -190,6 +190,15 @@
       "description": "Simplify building, scaling, and operating applications on Google Cloud.",
       "link": "https://docs.cloud.google.com/app-lifecycle-manager",
       "id": "app-lifecycle-manager"
+    },
+    {
+      "name": "App Topology",
+      "categories": [
+        "Cross-product"
+      ],
+      "description": "Correlate data to answer questions about the health, performance, and security posture of your resources.",
+      "link": "https://docs.cloud.google.com/app-topology",
+      "id": "app-topology"
     },
     {
       "name": "Application Design Center",
@@ -330,8 +339,8 @@
     {
       "name": "Capacity Planner",
       "categories": [
-        "Compute",
-        "Cross-product"
+        "Cross-product",
+        "Compute"
       ],
       "description": "Provides visibility into your project's use of virtual machine (VM) instance resources, including vCPUs, RAM, and local SSD.",
       "link": "https://docs.cloud.google.com/capacity-planner/docs",
@@ -358,8 +367,8 @@
     {
       "name": "Certificate Manager",
       "categories": [
-        "Security",
-        "Networking"
+        "Networking",
+        "Security"
       ],
       "description": "Enables centralized management of SSL certificates for Cloud Load Balancing.",
       "link": "https://docs.cloud.google.com/certificate-manager/docs",
@@ -503,8 +512,8 @@
     {
       "name": "Cloud Healthcare API",
       "categories": [
-        "Application development",
-        "Industry solutions"
+        "Industry solutions",
+        "Application development"
       ],
       "description": "Allows users to manage healthcare data within Google Cloud.",
       "link": "https://docs.cloud.google.com/healthcare-api/docs",
@@ -540,8 +549,8 @@
     {
       "name": "Cloud Interconnect",
       "categories": [
-        "Networking",
-        "Security"
+        "Security",
+        "Networking"
       ],
       "description": "Enterprise-grade connections to your Google Virtual Private Cloud network.",
       "link": "https://docs.cloud.google.com/network-connectivity/docs/interconnect",
@@ -550,8 +559,8 @@
     {
       "name": "Cloud Intrusion Detection System",
       "categories": [
-        "Security",
-        "Networking"
+        "Networking",
+        "Security"
       ],
       "description": "Monitors your networks, and alerts when it detects malicious activity. Powered by Palo Alto Networks.",
       "link": "https://docs.cloud.google.com/intrusion-detection-system/docs",
@@ -829,8 +838,8 @@
     {
       "name": "Cloud VPN",
       "categories": [
-        "Networking",
-        "Security"
+        "Security",
+        "Networking"
       ],
       "description": "Use IPsec VPN tunnels to connect your peer network to your Virtual Private Cloud (VPC) network.",
       "link": "https://docs.cloud.google.com/network-connectivity/docs/vpn",
@@ -848,8 +857,8 @@
     {
       "name": "Cluster Director documentation",
       "categories": [
-        "Compute",
-        "AI and ML"
+        "AI and ML",
+        "Compute"
       ],
       "description": "Learn about Cluster Director, a managed service that simplifies deploying and managing AI- or HPC-optimized clusters.",
       "link": "https://docs.cloud.google.com/cluster-director/docs",
@@ -886,9 +895,9 @@
     {
       "name": "Confidential VM",
       "categories": [
-        "Cross-product",
+        "Compute",
         "Security",
-        "Compute"
+        "Cross-product"
       ],
       "description": "Enables encryption of data in use, utilizing advanced security technologies offered by modern CPUs and confidential computing cloud services.",
       "link": "https://docs.cloud.google.com/confidential-computing/confidential-vm/docs",
@@ -906,8 +915,8 @@
     {
       "name": "Config Controller",
       "categories": [
-        "Distributed, hybrid, and multicloud",
-        "Application hosting"
+        "Application hosting",
+        "Distributed, hybrid, and multicloud"
       ],
       "description": "Create and manage Google Cloud resources with a declarative, Kubernetes model.",
       "link": "https://docs.cloud.google.com/kubernetes-engine/config-controller/docs",
@@ -934,7 +943,7 @@
       "id": "docs"
     },
     {
-      "name": "Customer Experience Insights",
+      "name": "CX Insights",
       "categories": [
         "AI and ML"
       ],
@@ -989,15 +998,6 @@
       "id": "docs"
     },
     {
-      "name": "Datastore",
-      "categories": [
-        "Databases"
-      ],
-      "description": "A highly-scalable NoSQL database for your web and mobile applications that automatically handles sharding and replication.",
-      "link": "https://docs.cloud.google.com/datastore/docs",
-      "id": "docs"
-    },
-    {
       "name": "Datastream",
       "categories": [
         "Data analytics",
@@ -1019,9 +1019,9 @@
     {
       "name": "Deep Learning VM Images",
       "categories": [
-        "AI and ML",
+        "Cross-product",
         "Compute",
-        "Cross-product"
+        "AI and ML"
       ],
       "description": "A Compute Engine virtual machine optimized for deep learning applications and high performance computing.",
       "link": "https://docs.cloud.google.com/deep-learning-vm/docs",
@@ -1086,7 +1086,6 @@
     {
       "name": "Dual Run",
       "categories": [
-        "Compute",
         "Migration"
       ],
       "description": "Simultaneously run workloads on your existing mainframe environment and on Google Cloud, to perform real-time testing and quickly gather data on performance and stability.",
@@ -1114,8 +1113,8 @@
     {
       "name": "Error Reporting",
       "categories": [
-        "Security",
-        "Observability and monitoring"
+        "Observability and monitoring",
+        "Security"
       ],
       "description": "Aggregate and display errors produced by applications running on Google Cloud.",
       "link": "https://docs.cloud.google.com/error-reporting/docs",
@@ -1146,6 +1145,15 @@
       ],
       "description": "Create fully-managed NFS file servers on Google Cloud.",
       "link": "https://docs.cloud.google.com/filestore/docs",
+      "id": "docs"
+    },
+    {
+      "name": "Firestore in Datastore mode",
+      "categories": [
+        "Databases"
+      ],
+      "description": "A highly-scalable NoSQL database for your web and mobile applications that automatically handles sharding and replication.",
+      "link": "https://docs.cloud.google.com/datastore/docs",
       "id": "docs"
     },
     {
@@ -1223,8 +1231,8 @@
     {
       "name": "Google Cloud Armor",
       "categories": [
-        "Networking",
-        "Security"
+        "Security",
+        "Networking"
       ],
       "description": "Protect your services against denial of service and web attacks using Google’s global infrastructure and security systems.",
       "link": "https://docs.cloud.google.com/armor/docs",
@@ -1278,13 +1286,22 @@
     {
       "name": "Google Cloud Hyperdisk overview",
       "categories": [
+        "Compute",
         "Storage",
-        "Cross-product",
-        "Compute"
+        "Cross-product"
       ],
       "description": "Learn about Hyperdisk, their capacity and performance limits, regional availability, and machine type support.",
       "link": "https://docs.cloud.google.com/compute/docs/disks/hyperdisks",
       "id": "hyperdisks"
+    },
+    {
+      "name": "Google Cloud Modernization Hub documentation",
+      "categories": [
+        "Migration"
+      ],
+      "description": "Evaluate, plan, and execute enterprise application and mainframe modernization initiatives from a centralized console experience.",
+      "link": "https://docs.cloud.google.com/modernize/hub",
+      "id": "hub"
     },
     {
       "name": "Google Cloud Observability",
@@ -1299,8 +1316,8 @@
     {
       "name": "Google Cloud Observability documentation",
       "categories": [
-        "Security",
-        "Observability and monitoring"
+        "Observability and monitoring",
+        "Security"
       ],
       "description": "A set of services that help you understand the behavior, health, and performance of your applications and the systems that they run on.",
       "link": "https://docs.cloud.google.com/stackdriver/docs/observability",
@@ -1313,15 +1330,6 @@
       ],
       "description": "Fully managed service that allows you to run the VMware platform in Google Cloud.",
       "link": "https://docs.cloud.google.com/vmware-engine/docs",
-      "id": "docs"
-    },
-    {
-      "name": "Google Distributed Cloud",
-      "categories": [
-        "Distributed, hybrid, and multicloud"
-      ],
-      "description": "Fully managed hardware and software solutions that extend Google Cloud infrastructure and services to sovereign and data center environments.",
-      "link": "https://docs.cloud.google.com/distributed-cloud/docs",
       "id": "docs"
     },
     {
@@ -1436,8 +1444,8 @@
     {
       "name": "Introduction to BigQuery migration",
       "categories": [
-        "Migration",
-        "Data analytics"
+        "Data analytics",
+        "Migration"
       ],
       "description": "A comprehensive solution for migrating your data warehouse to BigQuery",
       "link": "https://docs.cloud.google.com/bigquery/docs/migration-intro",
@@ -1449,15 +1457,15 @@
         "Data analytics"
       ],
       "description": "A unified, intelligent governance solution for data and AI assets that powers AI, analytics, and business intelligence at scale.",
-      "link": "https://docs.cloud.google.com/dataplex/docs",
+      "link": "https://docs.cloud.google.com/knowledge-catalog/docs",
       "id": "docs"
     },
     {
       "name": "Live Stream API",
       "categories": [
-        "AI and ML",
+        "Application development",
         "Industry solutions",
-        "Application development"
+        "AI and ML"
       ],
       "description": "Transcodes live, linear video streams into modern and next generation formats for broadcasters, production companies, and other media businesses.",
       "link": "https://docs.cloud.google.com/livestream/docs",
@@ -1484,8 +1492,7 @@
     {
       "name": "Mainframe Assessment Tool",
       "categories": [
-        "Migration",
-        "Compute"
+        "Migration"
       ],
       "description": "Automates analysis of legacy mainframe applications to help you migrate them to Google Cloud.",
       "link": "https://docs.cloud.google.com/mainframe-assessment-tool/docs",
@@ -1494,8 +1501,7 @@
     {
       "name": "Mainframe Connector",
       "categories": [
-        "Migration",
-        "Compute"
+        "Migration"
       ],
       "description": "Helps export data from a mainframe, upload data in batches to Google Cloud using Cloud Storage, and import it to BigQuery.",
       "link": "https://docs.cloud.google.com/mainframe-connector/docs",
@@ -1585,7 +1591,6 @@
     {
       "name": "Migrate to Containers",
       "categories": [
-        "Compute",
         "Application hosting",
         "Migration"
       ],
@@ -1596,8 +1601,7 @@
     {
       "name": "Migrate to Virtual Machines",
       "categories": [
-        "Migration",
-        "Compute"
+        "Migration"
       ],
       "description": "Purpose-built, enterprise-grade migration to Google Cloud.",
       "link": "https://docs.cloud.google.com/migrate/virtual-machines/docs/5.0",
@@ -1606,7 +1610,6 @@
     {
       "name": "Migration Center",
       "categories": [
-        "Compute",
         "Migration"
       ],
       "description": "Unifies the journey across different tools when migrating to Google Cloud.",
@@ -1672,8 +1675,8 @@
     {
       "name": "Persistent Disk",
       "categories": [
-        "Cross-product",
         "Storage",
+        "Cross-product",
         "Compute"
       ],
       "description": "Learn about Persistent Disk volumes, their capacity and storage interface types, and how they are implemented in Compute Engine.",
@@ -1765,8 +1768,8 @@
     {
       "name": "Sensitive Data Protection",
       "categories": [
-        "Data analytics",
-        "Security"
+        "Security",
+        "Data analytics"
       ],
       "description": "Discover, classify, and de-identify sensitive data inside and outside Google Cloud.",
       "link": "https://docs.cloud.google.com/sensitive-data-protection/docs",
@@ -1811,8 +1814,8 @@
     {
       "name": "Service Usage",
       "categories": [
-        "Application development",
-        "Cross-product"
+        "Cross-product",
+        "Application development"
       ],
       "description": "List and manage APIs and services in your Google Cloud projects.",
       "link": "https://docs.cloud.google.com/service-usage/docs",
@@ -1821,8 +1824,8 @@
     {
       "name": "Shielded VM",
       "categories": [
-        "Compute",
-        "Cross-product"
+        "Cross-product",
+        "Compute"
       ],
       "description": "Provides verifiable integrity of your Compute Engine VM instances to help defend against rootkits and bootkits.",
       "link": "https://docs.cloud.google.com/compute/shielded-vm/docs",
@@ -1851,16 +1854,16 @@
       "categories": [
         "Databases"
       ],
-      "description": "A downloadable, self-managed version of Spanner. {% setvar launch_stage %}preview{% endsetvar %} {% include \"cloud/_shared/_info_launch_stage_disclaimer.html\" %}",
+      "description": "A downloadable, self-managed version of Spanner.",
       "link": "https://docs.cloud.google.com/spanner-omni",
       "id": "spanner-omni"
     },
     {
       "name": "Storage Transfer Service",
       "categories": [
-        "Migration",
+        "Data analytics",
         "Storage",
-        "Data analytics"
+        "Migration"
       ],
       "description": "Transfer your data from one cloud to another.",
       "link": "https://docs.cloud.google.com/storage-transfer/docs/overview",
@@ -1887,8 +1890,8 @@
     {
       "name": "Transcoder API",
       "categories": [
-        "Application development",
         "Industry solutions",
+        "Application development",
         "AI and ML"
       ],
       "description": "Transcodes videos into modern and next generation formats for broadcasters, production companies, and other media businesses.",
@@ -1898,8 +1901,8 @@
     {
       "name": "Transfer Appliance",
       "categories": [
-        "Data analytics",
         "Migration",
+        "Data analytics",
         "Storage"
       ],
       "description": "Hardware that lets you capture and securely migrate your data to Google Cloud without disrupting business operations.",
@@ -1936,9 +1939,9 @@
     {
       "name": "Video Stitcher API",
       "categories": [
-        "Industry solutions",
+        "AI and ML",
         "Application development",
-        "AI and ML"
+        "Industry solutions"
       ],
       "description": "Dynamically generates video on demand content for delivery to client devices.",
       "link": "https://docs.cloud.google.com/video-stitcher/docs",
@@ -1966,8 +1969,8 @@
     {
       "name": "VM Manager",
       "categories": [
-        "Compute",
-        "Cross-product"
+        "Cross-product",
+        "Compute"
       ],
       "description": "A suite of tools that can be used to manage operating systems for large virtual machine (VM) fleets running Windows and Linux on Compute Engine.",
       "link": "https://docs.cloud.google.com/compute/vm-manager/docs",
@@ -1997,7 +2000,7 @@
       "categories": [
         "Databases"
       ],
-      "description": "AlloyDB AI provides a suite of integrated generative AI capabilities in AlloyDB for PostgreSQL and AlloyDB Omni database. This includes high-performance vector search, an AI functions, and natural language-to-SQL generation. Build enterprise-ready AI applications faster and with less complexity by bringing AI to your operational data.",
+      "description": "AlloyDB AI provides a suite of integrated generative AI capabilities in AlloyDB for PostgreSQL and AlloyDB Omni databases. These capabilities include high-performance vector search, AI functions, and AI tooling for agents. Build production-grade AI applications faster and with less complexity by bringing AI to your operational data.",
       "link": "https://docs.cloud.google.com/alloydb/docs/ai/what-is-alloydb-ai",
       "id": "what-is-alloydb-ai"
     },

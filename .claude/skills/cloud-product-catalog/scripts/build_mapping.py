@@ -308,7 +308,6 @@ DESCRIPTION_CN = {
         "Amazon EC2 Auto Scaling": "根据需求自动扩缩多种资源",
         "AWS Serverless Application Model": "在 AWS 上构建无服务器应用",
         "AWS Serverless Application Repository": "发现、部署和发布无服务器应用",
-        "Serverless": "AWS 云上无服务器核心概念与服务简介",
         "AWS SDK for .NET": "使用 .NET 专属 API 和库开发应用程序",
         "AWS SDK for C++": "使用 C++ 专属 API 开发应用程序",
         "AWS SDK for Go": "使用 Go 专属 API 和库开发应用程序",
@@ -403,7 +402,7 @@ DESCRIPTION_CN = {
         "Amazon Managed Service for Apache Flink": "使用 Apache Flink 处理和分析流数据",
         "Amazon Managed Streaming for Apache Kafka": "全托管的 Apache Kafka 服务",
         "Amazon OpenSearch Service": "在 AWS 云中部署、运行和扩展 OpenSearch 集群",
-        "Amazon Quick": "快速的商业分析服务",
+        "AWS Quick": "快速的商业分析服务",
         "Amazon Redshift": "快速、简单、经济高效的数据仓库服务",
         "Amazon SageMaker": "涵盖全部数据、分析与 AI 能力的统一中心",
         "AWS Clean Rooms": "无需共享原始数据即可协作分析集体数据集",
@@ -542,7 +541,6 @@ DESCRIPTION_CN = {
         "AWS HealthImaging": "管理医学影像数据",
         "AWS HealthLake": "安全地存储、转换、查询和分析健康数据",
         "AWS HealthOmics": "将组学数据转化为洞察",
-        "AWS Panorama": "利用边缘计算机视觉改进业务运营",
         "Amazon A2I": "轻松实现对机器学习预测结果的人工审核",
         "Amazon Bedrock AgentCore": "使用任意框架和模型大规模部署与运行智能体",
         "Amazon CodeGuru": "找出代码中开销最大的代码行",
@@ -578,6 +576,20 @@ DESCRIPTION_CN = {
         "AWS RTB Fabric": "在 AWS 上就近部署实时竞价应用",
         "Amazon Security Lake": "几次点击即可自动集中管理安全数据",
         "Security Documentation": "按分类整理的安全文档",
+        "AWS Abuse Signal API": "以编程方式提交并跟踪针对 AWS 资源的滥用举报",
+        "AWS App Monetization": "为应用设置定价、计量用量、向客户计费并收款",
+        "AWS Assurance": "面向 AWS 工作负载的自动化合规就绪评估",
+        "AWS Coding Plugin for SAP ABAP": "由 Kiro 驱动的 SAP ABAP 语言智能体开发插件",
+        "AWS Continuum": "在软件生命周期中发现、排序、验证并修复安全风险",
+        "AWS Emulator": "无需 AWS 账号即可在本地针对 AWS API 测试代码",
+        "AWS Events API": "浏览并预约 AWS 活动议程并管理个人日程",
+        "AWS Greenlight": "用自动化推理控制并证明 AI 智能体可以做什么",
+        "AWS MCP Server": "为 AI 智能体提供托管且已认证的 AWS API 访问",
+        "AWS Network Security Manager": "定义并部署网络安全防护",
+        "AWS Payments Manager": "以更少人工和更低风险更高效地向 AWS 付款",
+        "AWS Well-Architected Agent": "AI 驱动的云优化服务",
+        "AWS assistant": "在工作时获取关于 AWS 资源、成本和错误的答案",
+        "Amazon Connect Talent": "面向招聘人员的 AI 驱动招聘与候选人评估",
     },
     "azure": {
         "Virtual Machines": "几秒钟内即可预配 Windows 和 Linux 虚拟机",
@@ -644,8 +656,7 @@ DESCRIPTION_CN = {
         "Azure AI Bot Service": "创建机器人并跨渠道连接",
         "Azure Vision in Foundry Tools": "通过图像和视频分析探索视觉 AI",
         "Azure AI Custom Vision": "轻松为你的独特场景定制最先进的计算机视觉模型",
-        "Azure AI Personalizer": "为每位用户提供个性化、相关的体验",
-        "Azure Document Intelligence in Foundry Tools": "加速从文档中提取信息",
+        "Azure Document Intelligence and Content Understanding in Microsoft Foundry": "把文档、图像、音频和视频转化为准确、可验证的数据，驱动自动化与 AI 智能体",
         "Azure Machine Learning": "使用企业级服务支持端到端的机器学习生命周期",
         "Azure Translator in Foundry Tools": "通过即时的 AI 翻译打破语言障碍",
         "Microsoft Entra ID (formerly Azure AD)": "同步本地目录并启用单点登录",
@@ -659,7 +670,6 @@ DESCRIPTION_CN = {
         "Azure DDoS Protection": "保护你的 Azure 资源免受分布式拒绝服务（DDoS）攻击",
         "Azure Web Application Firewall": "一项云原生 Web 应用防火墙（WAF）服务，为 Web 应用提供强大防护",
         "Azure Synapse Analytics": "洞察时效无与伦比的无限分析",
-        "Azure AI Search": "为数据源、记忆和检索增强生成（RAG）流水线连接智能体到统一上下文层",
         "Microsoft Purview": "治理、保护和管理你的数据资产",
         "HDInsight": "预配云上的 Hadoop、Spark、R Server、HBase 和 Storm 集群",
         "Azure Data Factory": "轻松实现企业级混合数据集成",
@@ -687,7 +697,6 @@ DESCRIPTION_CN = {
         "Azure App Configuration": "快速、可扩展的应用配置参数存储",
         "Azure Virtual WAN": "通过 Azure 优化并自动化分支机构间的连接",
         "Azure Communication Services": "构建多渠道通信体验",
-        "Azure Migrate": "通过统一平台简化迁移与现代化改造",
         "Azure Data Box": "借助 Azure Data Box 加速离线数据迁移，无需网络带宽即可快速迁移海量数据集",
         "Azure Files": "简单、安全的无服务器企业级云文件共享",
         "Azure IoT Hub": "连接、监控和管理数十亿个 IoT 资产",
@@ -704,15 +713,12 @@ DESCRIPTION_CN = {
         "Azure DevTest Labs": "使用可复用的模板与制品快速创建环境",
         "AI Anomaly Detector": "在应用中轻松加入异常检测能力。",
         "Azure AI Immersive Reader": "帮助各年龄段和不同能力的用户阅读并理解文本。",
-        "Azure AI Metrics Advisor": "监控指标并诊断问题的 AI 服务。",
         "Azure AI Video Indexer": "借助媒体 AI 从音频和视频文件中提取有价值的洞察。",
-        "Azure Content Understanding in Foundry Tools": "加速多模态 AI 智能体的开发。",
         "Azure SRE Agent": "通过自主事件缓解与资源优化智能体，自动化重复任务并改进事件响应。",
         "Azure Speech in Foundry Tools": "为应用和智能体提供预构建、可定制的多语言语音 AI 模型。",
-        "Content Safety in Foundry Control Plane": "自动审核图像、文本和视频内容。",
+        "Foundry Safety": "从开发到运行时全方位保护 AI 应用与智能体。",
         "Data Science Virtual Machines": "为 AI 开发提供丰富的预配置环境。",
         "Foundry Agent Service": "创建可自动化复杂业务流程的 AI 智能体，同时由人来掌控。",
-        "Foundry Control Plane": "在整个组织内观测、控制、保护和治理 AI 智能体。",
         "Foundry IQ": "为智能体解锁组织数据知识，交付更优结果。",
         "Foundry Models": "帮助你为每个使用场景找到最合适的模型。",
         "Foundry Tools": "使用可定制的工具、API 和模型构建可上市的 AI 应用。",
@@ -720,7 +726,7 @@ DESCRIPTION_CN = {
         "Microsoft Foundry": "AI 应用与智能体工厂。",
         "Microsoft Planetary Computer Pro": "将地理空间数据与企业 AI 和分析结合，助力业务决策。",
         "Microsoft Security Copilot": "由生成式 AI 驱动的安全助手，以 AI 的速度与规模提供防护。",
-        "Observability in Foundry Control Plane": "通过端到端监控、追踪和评估，观测并优化 AI 应用与智能体。",
+        "Continuous improvement in Microsoft Foundry": "构建能从真实工作中学习、运行越久越好的智能体。",
         "Phi open models": "一系列低成本、低延迟、性能出色的小型语言模型（SLM）。",
         "Azure Analysis Services": "企业级分析引擎即服务。",
         "Azure Chaos Studio": "通过故障注入模拟中断，提升应用韧性。",
@@ -787,6 +793,9 @@ DESCRIPTION_CN = {
         "Storage Explorer": "查看和管理 Azure Storage 资源。",
         "Azure Fluid Relay": "借助 Fluid Framework 为应用添加实时协作体验。",
         "Azure SignalR Service": "轻松为 Web 应用添加实时功能。",
+        "Azure Adaptive Virtual Patching": "在软件补丁部署之前帮助保护你的 Azure 资源。",
+        "Azure Catalyst": "用统一平台简化现代化改造并释放 AI 转型价值。",
+        "Azure Infrastructure Resiliency Manager": "定义、验证并达成基础设施韧性目标。",
     },
     "gcp": {
         "Compute Engine": "一项让您能够在 Google 基础设施上创建和运行虚拟机的计算与托管服务",
@@ -794,7 +803,6 @@ DESCRIPTION_CN = {
         "Batch": "全托管的批处理服务，可大规模调度、排队和执行作业",
         "Cluster Toolkit": "Google 提供的开源软件，可轻松在 Google Cloud 上部署高性能计算（HPC）环境",
         "Cluster Director documentation": "了解 Cluster Director，一项简化部署和管理 AI 或 HPC 优化集群的托管服务",
-        "Google Distributed Cloud": "将 Google Cloud 基础设施和服务扩展到边缘的全托管软硬件解决方案",
         "Google Distributed Cloud connected": "在客户本地部署的专用硬件上执行 Kubernetes 工作负载",
         "Google Distributed Cloud software only for bare metal": "在使用 Google Cloud 功能的同时，在自有本地环境中创建、管理和升级 GKE 集群，并大规模部署和运行容器化应用",
         "Google Distributed Cloud software only for VMware": "为本地容器化应用预配并管理底层资源",
@@ -816,7 +824,7 @@ DESCRIPTION_CN = {
         "Spanner Omni": "Spanner 的可下载自托管版本（预览版）",
         "Firestore in Native mode": "一款云托管的 NoSQL 数据库，足够简单以支持快速原型开发，同时也足够可扩展和灵活以应对任意规模的增长",
         "Firestore with MongoDB compatibility": "一款云托管的 NoSQL 数据库，足够简单以支持快速原型开发，同时也足够可扩展和灵活以应对任意规模的增长",
-        "Datastore": "一款面向 Web 和移动应用的高可扩展 NoSQL 数据库，自动处理分片和复制",
+        "Firestore in Datastore mode": "一款面向 Web 和移动应用的高可扩展 NoSQL 数据库，自动处理分片和复制",
         "Bigtable": "一项面向大规模分析和运营工作负载的高性能 NoSQL 数据库服务，可在任意规模下提供低延迟和高吞吐量",
         "Memorystore for Redis": "一项 Google Cloud 全托管 Redis 服务，让应用无需承担管理复杂 Redis 部署的负担即可使用高可扩展、高可用、安全的 Redis 服务",
         "Memorystore for Redis Cluster": "一项 Google Cloud 全托管 Redis Cluster 服务，让应用无需承担管理复杂 Redis Cluster 部署的负担即可使用高可扩展、高可用、安全的 Redis 服务",
@@ -916,7 +924,7 @@ DESCRIPTION_CN = {
         "Cloud Speech-to-Text documentation": "在应用中使用 Google 语音识别技术将音频转写为文字的文档。",
         "Cloud TPU": "Google 自研 ASIC 芯片，用于加速机器学习工作负载。",
         "Colab Enterprise": "零配置的协作式 Notebook，具备企业级安全与功能。",
-        "Customer Experience Insights": "通过语言处理识别来电原因与情绪，帮助呼叫中心改善客户交互。",
+        "CX Insights": "通过语言处理识别来电原因与情绪，帮助呼叫中心改善客户交互。",
         "Deep Learning Containers": "预装优化的深度学习容器，支持 TensorFlow、PyTorch 和 scikit-learn 应用开发与部署。",
         "Enterprise Knowledge Graph": "整合、标准化孤岛数据，将其转化为可用的组织知识。",
         "Gemini Cloud Assist": "覆盖应用设计、部署、监控、排障到性能与成本优化的全生命周期 AI 助手。",
@@ -1005,6 +1013,8 @@ DESCRIPTION_CN = {
         "Sovereign Controls by Partners": "通过合作伙伴运营的主权控制满足 Google Cloud 的数字主权要求。",
         "Unified Maintenance": "统一管理 Google Cloud 各服务的计划内维护。",
         "Web Risk": "让客户端应用对照 Google 持续更新的不安全网址列表检查 URL。",
+        "App Topology": "关联各类数据，回答关于资源健康状况、性能和安全态势的问题。",
+        "Google Cloud Modernization Hub documentation": "从统一控制台评估、规划并执行企业应用与大型机现代化改造。",
     },
     "alibaba": {
         "ACK One": "提供控制面，管理跨裸金属和云的 Kubernetes 集群",
@@ -1294,7 +1304,6 @@ GROUPS = [
             "aws": ["AWS Outposts"],
             "azure": ["Azure Stack Hub", "Azure Stack Edge"],
             "gcp": [
-                "Google Distributed Cloud",
                 "Google Distributed Cloud connected",
                 "Google Distributed Cloud software only for bare metal",
                 "Google Distributed Cloud software only for VMware",
@@ -1537,7 +1546,7 @@ GROUPS = [
             "gcp": [
                 "Firestore in Native mode",
                 "Firestore with MongoDB compatibility",
-                "Datastore",
+                "Firestore in Datastore mode",
             ],
             "alibaba": ["ApsaraDB for MongoDB"],
         },
@@ -2764,22 +2773,26 @@ GROUPS = [
         "confidence": "medium",
         "products": {
             "aws": ["Amazon Personalize"],
-            "azure": ["Azure AI Personalizer"],
+            "azure": [],
             "gcp": [],
             "alibaba": ["AIRec"],
         },
         "notes": "Matches the Personalized Recommendation row in "
-        "cloud-compare-en-new.md. The document's GCP counterpart, "
-        "Recommendations AI, doesn't appear under that name in "
-        "products-gcp.json (GCP's Recommender product is a broader "
+        "cloud-compare-en-new.md. Azure AI Personalizer no longer "
+        "appears in products-azure.json after the 2026-12-07 data "
+        "refresh, so the Azure side is left empty. The document's GCP "
+        "counterpart, Recommendations AI, doesn't appear under that name "
+        "in products-gcp.json (GCP's Recommender product is a broader "
         "cost/resource-optimization advisor — see mgmt-best-practices-"
         "advisor — not a customer-facing recommendation engine, so it "
         "isn't reused here).",
         "notes-cn": "对应 cloud-compare-en-new.md 的 Personalized "
-        "Recommendation 行。文档给的 GCP 对应产品 Recommendations AI 在 "
-        "products-gcp.json 里查不到这个名字（GCP 的 Recommender 是更"
-        "宽泛的成本/资源优化建议工具——见 mgmt-best-practices-advisor，"
-        "不是面向终端用户的推荐引擎，所以这里不复用它）。",
+        "Recommendation 行。2026-12-07 数据更新后 Azure AI Personalizer "
+        "已不在 products-azure.json 里，Azure 一侧留空。文档给的 GCP "
+        "对应产品 Recommendations AI 在 products-gcp.json 里查不到这个名字"
+        "（GCP 的 Recommender 是更宽泛的成本/资源优化建议工具——见 "
+        "mgmt-best-practices-advisor，不是面向终端用户的推荐引擎，所以"
+        "这里不复用它）。",
     },
     {
         "id": "ml-text-to-speech",
@@ -2809,7 +2822,9 @@ GROUPS = [
         "confidence": "high",
         "products": {
             "aws": ["Amazon Textract"],
-            "azure": ["Azure Document Intelligence in Foundry Tools"],
+            "azure": [
+                "Azure Document Intelligence and Content Understanding in Microsoft Foundry"
+            ],
             "gcp": ["Document AI"],
         },
         "notes": "",
@@ -3305,19 +3320,22 @@ GROUPS = [
         "confidence": "medium",
         "products": {
             "aws": ["Amazon CloudSearch"],
-            "azure": ["Azure AI Search"],
+            "azure": [],
             "gcp": [],
             "alibaba": ["Elasticsearch"],
         },
         "notes": "Matches the Search Service row in "
         "cloud-compare-en-new.md (document lists Azure Cognitive "
         "Search, since renamed/restructured into Azure AI Search under "
-        "Microsoft's AI Foundry branding). GCP's Cloud Search doesn't "
-        "appear as a standalone product in products-gcp.json.",
+        "Microsoft's AI Foundry branding). Azure AI Search no longer "
+        "appears in products-azure.json after the 2026-12-07 data "
+        "refresh, so the Azure side is left empty. GCP's Cloud Search "
+        "doesn't appear as a standalone product in products-gcp.json.",
         "notes-cn": "对应 cloud-compare-en-new.md 的 Search Service 行"
         "（文档给的 Azure Cognitive Search 已经改名重组为 Azure AI "
-        "Search）。GCP 的 Cloud Search 在 products-gcp.json 里不是独立"
-        "产品。",
+        "Search）。2026-12-07 数据更新后 Azure AI Search 已不在 "
+        "products-azure.json 里，Azure 一侧留空。GCP 的 Cloud Search 在 "
+        "products-gcp.json 里不是独立产品。",
     },
     {
         "id": "analytics-data-governance",
@@ -3614,19 +3632,20 @@ GROUPS = [
         "name-cn": "商业智能与数据可视化",
         "confidence": "high",
         "products": {
-            "aws": ["Amazon Quick"],
+            "aws": ["AWS Quick"],
             "azure": ["Power BI"],
             "gcp": ["Looker"],
             "alibaba": ["Quick BI", "DataV"],
         },
         "notes": "AWS's product was renamed from \"Amazon QuickSight\" to "
-        "\"Amazon Quick\"; GCP's is Looker rather than the "
-        "cloud-compare-en-new.md-listed \"Looker Studio\", which doesn't "
-        "appear under that name in products-gcp.json.",
+        "\"Amazon Quick\" and then to \"AWS Quick\"; GCP's is Looker "
+        "rather than the cloud-compare-en-new.md-listed \"Looker "
+        "Studio\", which doesn't appear under that name in "
+        "products-gcp.json.",
         "notes-cn": "AWS 这个产品是从「Amazon QuickSight」改名成"
-        "「Amazon Quick」的；GCP 一侧用的是 Looker，不是 "
-        "cloud-compare-en-new.md 里写的「Looker Studio」（后者在 "
-        "products-gcp.json 里查不到这个名字）。",
+        "「Amazon Quick」、再改名成「AWS Quick」的；GCP 一侧用的是 "
+        "Looker，不是 cloud-compare-en-new.md 里写的「Looker Studio」"
+        "（后者在 products-gcp.json 里查不到这个名字）。",
     },
     {
         "id": "analytics-data-sharing",
@@ -4345,18 +4364,21 @@ GROUPS = [
         "confidence": "medium",
         "products": {
             "aws": ["AWS Application Discovery Service"],
-            "azure": ["Azure Migrate"],
+            "azure": [],
             "gcp": [],
         },
         "notes": "Matches the Application Discovery Service row in "
-        "cloud-compare-en-new.md; GCP's Cloud Asset Inventory (already "
+        "cloud-compare-en-new.md; Azure Migrate no longer appears in "
+        "products-azure.json after the 2026-12-07 data refresh, so the "
+        "Azure side is left empty. GCP's Cloud Asset Inventory (already "
         "referenced under mgmt-cloud-asset-inventory) is a general "
         "resource inventory, not a migration-discovery product, so it "
         "isn't reused here.",
         "notes-cn": "对应 cloud-compare-en-new.md 的 Application "
-        "Discovery Service 行；GCP 的 Cloud Asset Inventory（已经在 "
-        "mgmt-cloud-asset-inventory 里引用过）是通用资源清单，不是迁移"
-        "发现产品，这里不复用。",
+        "Discovery Service 行；2026-12-07 数据更新后 Azure Migrate 已不在 "
+        "products-azure.json 里，Azure 一侧留空。GCP 的 Cloud Asset "
+        "Inventory（已经在 mgmt-cloud-asset-inventory 里引用过）是通用"
+        "资源清单，不是迁移发现产品，这里不复用。",
     },
     {
         "id": "mig-mainframe-modernization",
@@ -4383,16 +4405,20 @@ GROUPS = [
         "confidence": "medium",
         "products": {
             "aws": ["AWS Migration Hub"],
-            "azure": ["Azure Migrate"],
+            "azure": [],
             "gcp": [],
             "alibaba": ["Cloud Migration Hub"],
         },
-        "notes": "Azure Migrate is reused from mig-app-discovery since "
-        "Azure bundles discovery and migration tracking into one "
-        "unified platform rather than splitting them like AWS does.",
-        "notes-cn": "Azure Migrate 在 mig-app-discovery 里也被引用了，"
+        "notes": "Azure Migrate used to be reused here from "
+        "mig-app-discovery since Azure bundles discovery and migration "
+        "tracking into one unified platform rather than splitting them "
+        "like AWS does; it no longer appears in products-azure.json "
+        "after the 2026-12-07 data refresh, so the Azure side is left "
+        "empty.",
+        "notes-cn": "Azure Migrate 原本从 mig-app-discovery 复用到这里，"
         "因为 Azure 把发现和迁移跟踪打包进了同一个统一平台，不像 AWS "
-        "拆成了不同产品。",
+        "拆成了不同产品；2026-12-07 数据更新后它已不在 "
+        "products-azure.json 里，Azure 一侧留空。",
     },
     {
         "id": "mig-data-transfer-device",
@@ -4501,22 +4527,25 @@ GROUPS = [
         "confidence": "medium",
         "products": {
             "aws": ["AWS Transform MGN"],
-            "azure": ["Azure Migrate"],
+            "azure": [],
             "gcp": [],
         },
         "notes": "Matches the Application Migration Service row in "
         "cloud-compare-en-new.md; AWS's product was renamed from "
         "\"AWS Application Migration Service (MGN)\" to \"AWS Transform "
-        "MGN\". Azure Migrate is reused a third time from "
-        "mig-app-discovery / mig-migration-center. GCP's \"Migrate for "
-        "Compute Engine\" doesn't appear as a standalone product in "
+        "MGN\". Azure Migrate used to be reused a third time from "
+        "mig-app-discovery / mig-migration-center, but no longer appears "
+        "in products-azure.json after the 2026-12-07 data refresh, so "
+        "the Azure side is left empty. GCP's \"Migrate for Compute "
+        "Engine\" doesn't appear as a standalone product in "
         "products-gcp.json — another instance of this data source's "
         "known gaps for well-known GCP products.",
         "notes-cn": "对应 cloud-compare-en-new.md 的 Application "
         "Migration Service 行；AWS 这个产品是从「AWS Application "
         "Migration Service (MGN)」改名成「AWS Transform MGN」的。Azure "
-        "Migrate 在 mig-app-discovery / mig-migration-center 里也被"
-        "第三次引用了。GCP 的「Migrate for Compute Engine」在 "
+        "Migrate 原本在 mig-app-discovery / mig-migration-center 里被"
+        "第三次引用，但 2026-12-07 数据更新后已不在 products-azure.json "
+        "里，Azure 一侧留空。GCP 的「Migrate for Compute Engine」在 "
         "products-gcp.json 里不是独立产品——又一个这份数据源对知名 GCP "
         "产品覆盖不全的例子。",
     },

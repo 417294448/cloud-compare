@@ -1,8 +1,8 @@
 {
   "source": "https://azure.microsoft.com/en-us/products",
   "module": "Browse all Azure products (by category)",
-  "fetchedAt": "2026-09-04",
-  "totalProducts": 206,
+  "fetchedAt": "2026-12-07",
+  "totalProducts": 203,
   "products": [
     {
       "name": "AI Anomaly Detector",
@@ -76,6 +76,16 @@
       "id": "automation"
     },
     {
+      "name": "Azure Adaptive Virtual Patching",
+      "categories": [
+        "Networking",
+        "Security"
+      ],
+      "description": "Help protect your Azure resources before a software patch is deployed.",
+      "link": "https://azure.microsoft.com/en-us/products/adaptive-virtual-patching",
+      "id": "adaptive-virtual-patching"
+    },
+    {
       "name": "Azure Advisor",
       "categories": [
         "Management and governance"
@@ -110,35 +120,6 @@
       "description": "Empower users of all ages and abilities to read and comprehend text.",
       "link": "https://azure.microsoft.com/en-us/products/ai-services/ai-immersive-reader/",
       "id": "ai-immersive-reader"
-    },
-    {
-      "name": "Azure AI Metrics Advisor",
-      "categories": [
-        "AI + machine learning"
-      ],
-      "description": "An AI service that monitors metrics and diagnoses issues.",
-      "link": "https://azure.microsoft.com/en-us/products/ai-services/ai-metrics-advisor/",
-      "id": "ai-metrics-advisor"
-    },
-    {
-      "name": "Azure AI Personalizer",
-      "categories": [
-        "AI + machine learning"
-      ],
-      "description": "Deliver personalized, relevant experiences for each of your users.",
-      "link": "https://azure.microsoft.com/en-us/products/ai-services/ai-personalizer/",
-      "id": "ai-personalizer"
-    },
-    {
-      "name": "Azure AI Search",
-      "categories": [
-        "AI + machine learning",
-        "Mobile",
-        "Web"
-      ],
-      "description": "Connect agents to one unified context layer for data sources, memory and retrieval-augmented generation (RAG) pipelines.",
-      "link": "https://azure.microsoft.com/en-us/products/ai-services/ai-search",
-      "id": "ai-search"
     },
     {
       "name": "Azure AI Video Indexer",
@@ -262,6 +243,16 @@
       "id": "boards"
     },
     {
+      "name": "Azure Catalyst",
+      "categories": [
+        "Management and governance",
+        "Migration"
+      ],
+      "description": "Simplify modernization and unlock AI transformation with a unified platform.",
+      "link": "https://azure.microsoft.com/en-us/products/catalyst",
+      "id": "catalyst"
+    },
+    {
       "name": "Azure Chaos Studio",
       "categories": [
         "Analytics",
@@ -359,15 +350,6 @@
       "description": "Fast, reliable content delivery network with global reach.",
       "link": "https://azure.microsoft.com/en-us/products/cdn/",
       "id": "cdn"
-    },
-    {
-      "name": "Azure Content Understanding in Foundry Tools",
-      "categories": [
-        "AI + machine learning"
-      ],
-      "description": "Accelerate multimodal AI agent development.",
-      "link": "https://azure.microsoft.com/en-us/products/ai-foundry/tools/content-understanding",
-      "id": "content-understanding"
     },
     {
       "name": "Azure Copilot",
@@ -555,11 +537,11 @@
       "id": "dns"
     },
     {
-      "name": "Azure Document Intelligence in Foundry Tools",
+      "name": "Azure Document Intelligence and Content Understanding in Microsoft Foundry",
       "categories": [
         "AI + machine learning"
       ],
-      "description": "Accelerate information extraction from documents.",
+      "description": "Turn documents, images, audio, and video into accurate, verifiable data that powers automation and AI agents.",
       "link": "https://azure.microsoft.com/en-us/products/ai-foundry/tools/document-intelligence",
       "id": "document-intelligence"
     },
@@ -685,6 +667,15 @@
       "description": "Better protect your sensitive information—anytime, anywhere.",
       "link": "https://www.microsoft.com/en-us/security/business/information-protection/microsoft-purview-information-protection",
       "id": "microsoft-purview-information-protection"
+    },
+    {
+      "name": "Azure Infrastructure Resiliency Manager",
+      "categories": [
+        "Management and governance"
+      ],
+      "description": "Define, validate, and achieve infrastructure resiliency goals.",
+      "link": "https://azure.microsoft.com/en-us/products/infrastructure-resiliency-manager",
+      "id": "infrastructure-resiliency-manager"
     },
     {
       "name": "Azure IoT Central",
@@ -871,16 +862,6 @@
       "description": "Add location data and mapping visuals to business applications and solutions.",
       "link": "https://azure.microsoft.com/en-us/products/azure-maps/",
       "id": "azure-maps"
-    },
-    {
-      "name": "Azure Migrate",
-      "categories": [
-        "Management and governance",
-        "Migration"
-      ],
-      "description": "Simplify migration and modernization with a unified platform.",
-      "link": "https://azure.microsoft.com/en-us/products/azure-migrate/",
-      "id": "azure-migrate"
     },
     {
       "name": "Azure Monitor",
@@ -1384,13 +1365,13 @@
       "id": "cdn"
     },
     {
-      "name": "Content Safety in Foundry Control Plane",
+      "name": "Continuous improvement in Microsoft Foundry",
       "categories": [
         "AI + machine learning"
       ],
-      "description": "Automated image, text, and video moderation.",
-      "link": "https://azure.microsoft.com/en-us/products/ai-services/ai-content-safety/",
-      "id": "ai-content-safety"
+      "description": "Build agents that learn from real work and get better the longer they run.",
+      "link": "https://azure.microsoft.com/en-us/products/ai-foundry/observability",
+      "id": "observability"
     },
     {
       "name": "Data Catalog",
@@ -1466,15 +1447,6 @@
       "id": "ai-agent-service"
     },
     {
-      "name": "Foundry Control Plane",
-      "categories": [
-        "AI + machine learning"
-      ],
-      "description": "Observe, control, secure, and govern AI agents across your organization",
-      "link": "https://azure.microsoft.com/en-us/products/ai-foundry/control-plane",
-      "id": "control-plane"
-    },
-    {
       "name": "Foundry IQ",
       "categories": [
         "AI + machine learning"
@@ -1491,6 +1463,15 @@
       "description": "Empowering you to find the best model for every use case.",
       "link": "https://azure.microsoft.com/en-us/products/ai-model-catalog",
       "id": "ai-model-catalog"
+    },
+    {
+      "name": "Foundry Safety",
+      "categories": [
+        "AI + machine learning"
+      ],
+      "description": "Protect AI applications and agents from development through runtime with comprehensive safety controls.",
+      "link": "https://azure.microsoft.com/en-us/products/ai-services/ai-content-safety/",
+      "id": "ai-content-safety"
     },
     {
       "name": "Foundry Tools",
@@ -1710,8 +1691,7 @@
       "name": "Microsoft Playwright Testing",
       "categories": [
         "Developer tools",
-        "DevOps",
-        "Web"
+        "DevOps"
       ],
       "description": "Scalable end-to-end modern web app testing service.",
       "link": "https://azure.microsoft.com/en-us/products/playwright-testing/",
@@ -1751,6 +1731,7 @@
       "name": "Notification Hubs",
       "categories": [
         "Internet of Things",
+        "Mobile",
         "Web"
       ],
       "description": "Send push notifications to any platform from any back end.",
@@ -1765,15 +1746,6 @@
       "description": "Optimize costs and simplify scale, flexibility, app migration, and disaster recovery for your Nutanix workloads.",
       "link": "https://azure.microsoft.com/en-us/products/nutanix",
       "id": "nutanix"
-    },
-    {
-      "name": "Observability in Foundry Control Plane",
-      "categories": [
-        "AI + machine learning"
-      ],
-      "description": "Observe and optimize AI apps and agents with end-to-end monitoring, tracing, and evaluation.",
-      "link": "https://azure.microsoft.com/en-us/products/ai-foundry/observability",
-      "id": "observability"
     },
     {
       "name": "Phi open models",
