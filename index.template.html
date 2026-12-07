@@ -9,6 +9,17 @@
 <!-- 字体表异步加载：Google Fonts 在部分网络（如中国大陆）不稳定，不能阻塞首屏渲染；中文直接用系统字体 -->
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
+<script>
+  // 在首帧渲染前确定主题，避免深色用户看到一闪而过的浅色页面：已保存的选择 > 系统偏好
+  (function () {
+    var theme;
+    try { theme = localStorage.getItem('cpa-theme'); } catch (e) {}
+    if (theme !== 'dark' && theme !== 'light') {
+      theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    }
+    document.documentElement.setAttribute('data-theme', theme);
+  })();
+</script>
 <style>
   :root {
     /* 精密实验室仪器美学：白底 + 深青蓝 accent + 浅冷灰面板 */
@@ -228,11 +239,40 @@
   #search-input::placeholder { color: var(--text-dim); }
   #search-input:focus, #category-select:focus { outline: none; border-color: var(--accent); }
 
+  .filter-meta { margin-left: auto; display: flex; align-items: center; gap: 14px; }
   .result-count {
-    margin-left: auto; font-family: var(--font-mono); font-size: 12px; color: var(--text-dim);
+    font-family: var(--font-mono); font-size: 12px; color: var(--text-dim);
     white-space: nowrap;
   }
   .result-count b { color: var(--text-muted); font-weight: 600; }
+
+  /* 复选型开关：隐藏未映射的单厂商条目 */
+  .toggle-chip {
+    display: inline-flex; align-items: center; gap: 7px;
+    font-family: var(--font-sans); font-size: 12px; font-weight: 600; white-space: nowrap;
+    padding: 6px 12px 6px 10px; border-radius: 999px; cursor: pointer;
+    background: transparent; color: var(--text-muted);
+    border: 1px solid var(--border-strong); transition: all 0.15s;
+  }
+  .toggle-chip::before {
+    content: ''; width: 13px; height: 13px; flex: none; box-sizing: border-box;
+    border: 1.5px solid currentColor; border-radius: 3px;
+  }
+  .toggle-chip:not(.is-active):hover { border-color: var(--text-dim); }
+  .toggle-chip.is-active { color: var(--accent-bright); border-color: var(--accent-border); background: var(--accent-soft); }
+  .toggle-chip.is-active::before {
+    border-color: var(--accent);
+    background: var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2.5 6.2 5 8.5l4.5-5' fill='none' stroke='white' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 11px no-repeat;
+  }
+  .toggle-count { font-family: var(--font-mono); font-weight: 500; color: var(--text-dim); }
+  .toggle-count:empty { display: none; }
+  .link-btn {
+    padding: 0; background: none; border: none; cursor: pointer; white-space: nowrap;
+    font-family: var(--font-sans); font-size: 12px; font-weight: 600; color: var(--accent-bright);
+    text-decoration: underline; text-underline-offset: 3px;
+  }
+  .link-btn[hidden] { display: none; }
+  .empty-row .link-btn { font-size: 13.5px; }
 
   .table-wrap { padding: 0 32px 48px; animation: fade-in 0.4s ease-out; }
   @keyframes fade-in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
@@ -253,6 +293,23 @@
   .th-vendor--gcp { color: var(--accent-gcp); }
   .th-vendor--alibaba { color: var(--accent-alibaba); }
   .vendor-label { display: inline-flex; align-items: center; gap: 6px; }
+  .th-inner { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
+  .col-hide {
+    flex: none; width: 22px; height: 22px; padding: 0; border: none; border-radius: 5px;
+    background: transparent; color: var(--text-dim); cursor: pointer;
+    font-size: 16px; line-height: 1; transition: opacity 0.15s, background 0.15s;
+  }
+  .col-hide:hover { background: var(--bg-hover); color: var(--text-primary); }
+  .col-hide:disabled { visibility: hidden; }
+  /* 有鼠标的设备上悬停表头才显示隐藏按钮；触屏设备常显 */
+  @media (hover: hover) {
+    .col-hide { opacity: 0; }
+    thead th:hover .col-hide, .col-hide:focus-visible { opacity: 1; }
+  }
+  .data-table.hide-aws .col--aws,
+  .data-table.hide-azure .col--azure,
+  .data-table.hide-gcp .col--gcp,
+  .data-table.hide-alibaba .col--alibaba { display: none; }
   .vendor-icon { width: 14px; height: 14px; flex: none; fill: currentColor; display: block; }
   .th-vendor--alibaba .vendor-icon { width: 22px; height: auto; }
 
@@ -277,6 +334,23 @@
   .data-row:hover { background: var(--bg-hover); }
   .data-row:hover td:first-child { box-shadow: inset 3px 0 0 var(--accent); }
   .col-concept .concept-name { font-weight: 600; letter-spacing: -0.005em; }
+
+  /* 置信度：三格信号条，靠格数而不是颜色区分，避免和厂商色混淆 */
+  /* 辅助信息，刻意比概念名小一档、贴近标题，不和标题抢视线 */
+  .conf {
+    display: inline-flex; align-items: center; gap: 5px; margin-top: 3px;
+    font-family: var(--font-mono); font-size: 10px; font-weight: 400; line-height: 1.3;
+    color: var(--text-dim); white-space: nowrap;
+  }
+  .conf-bars { display: inline-flex; align-items: flex-end; gap: 1.5px; height: 8px; }
+  .conf-bars i { width: 2.5px; border-radius: 1px; background: var(--border-strong); }
+  .conf-bars i:nth-child(1) { height: 3px; }
+  .conf-bars i:nth-child(2) { height: 5.5px; }
+  .conf-bars i:nth-child(3) { height: 8px; }
+  .conf--high .conf-bars i,
+  .conf--medium .conf-bars i:nth-child(-n+2),
+  .conf--low .conf-bars i:nth-child(1) { background: var(--accent); }
+  .conf[title] { cursor: help; }
 
   .product { padding-left: 10px; border-left: 2px solid var(--grid-line); margin-bottom: 10px; }
   .product:last-child { margin-bottom: 0; }
@@ -311,7 +385,7 @@
 
   @media (max-width: 1100px) {
     .table-wrap { overflow-x: auto; }
-    .data-table { min-width: 1100px; }
+    .data-table { min-width: calc(240px + var(--visible-vendors, 4) * 215px); }
     .filterbar { top: 0; position: relative; }
     thead th, .category-row td { position: static; }
     .topbar { position: relative; }
@@ -323,7 +397,7 @@
     .filterbar { gap: 12px; padding: 12px 16px; }
     .filter-group { flex-wrap: wrap; }
     .vendor-chips { flex-wrap: wrap; }
-    .result-count { margin-left: 0; }
+    .filter-meta { margin-left: 0; flex-wrap: wrap; }
     .table-wrap { padding: 0 16px 32px; }
     .page-footer { padding: 18px 16px 32px; }
   }
@@ -388,12 +462,18 @@
     <div class="filter-group filter-group--search">
       <input id="search-input" type="search" placeholder="Search products, abbreviations (S3, EKS…), descriptions…" aria-label="Search products, abbreviations (S3, EKS), descriptions" />
     </div>
-    <div id="result-count" class="result-count" role="status" aria-live="polite"></div>
+    <div class="filter-meta">
+      <button type="button" id="unmapped-toggle" class="toggle-chip is-active" aria-pressed="true">
+        <span id="unmapped-toggle-text">Hide unmapped</span><span id="unmapped-hidden-count" class="toggle-count"></span>
+      </button>
+      <button type="button" id="show-all-cols" class="link-btn" hidden></button>
+      <div id="result-count" class="result-count" role="status" aria-live="polite"></div>
+    </div>
   </div>
 
   <main class="table-wrap">
     <table class="data-table">
-      <colgroup>
+      <colgroup id="col-widths">
         <col style="width: 22%">
         <col style="width: 19.5%">
         <col style="width: 19.5%">
@@ -403,29 +483,29 @@
       <thead>
         <tr>
           <th id="col-concept" scope="col">Concept</th>
-          <th class="th-vendor th-vendor--aws" scope="col">
-            <span class="vendor-label">
+          <th class="th-vendor th-vendor--aws col--aws" scope="col">
+            <div class="th-inner"><span class="vendor-label">
               <svg class="vendor-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.763 10.036c0 .296.032.535.088.71.064.176.144.368.256.576.04.063.056.127.056.183 0 .08-.048.16-.152.24l-.503.335a.383.383 0 0 1-.208.072c-.08 0-.16-.04-.239-.112a2.47 2.47 0 0 1-.287-.375 6.18 6.18 0 0 1-.248-.471c-.622.734-1.405 1.101-2.347 1.101-.67 0-1.205-.191-1.596-.574-.391-.384-.59-.894-.59-1.533 0-.678.239-1.23.726-1.644.487-.415 1.133-.623 1.955-.623.272 0 .551.024.846.064.296.04.6.104.918.176v-.583c0-.607-.127-1.03-.375-1.277-.255-.248-.686-.367-1.3-.367-.28 0-.568.031-.863.103-.295.072-.583.16-.862.272a2.287 2.287 0 0 1-.28.104.488.488 0 0 1-.127.023c-.112 0-.168-.08-.168-.247v-.391c0-.128.016-.224.056-.28a.597.597 0 0 1 .224-.167c.279-.144.614-.264 1.005-.36a4.84 4.84 0 0 1 1.246-.151c.95 0 1.644.216 2.091.647.439.43.662 1.085.662 1.963v2.586zm-3.24 1.214c.263 0 .534-.048.822-.144.287-.096.543-.271.758-.51.128-.152.224-.32.272-.512.047-.191.08-.423.08-.694v-.335a6.66 6.66 0 0 0-.735-.136 6.02 6.02 0 0 0-.75-.048c-.535 0-.926.104-1.19.32-.263.215-.39.518-.39.917 0 .375.095.655.295.846.191.2.47.296.838.296zm6.41.862c-.144 0-.24-.024-.304-.08-.064-.048-.12-.16-.168-.311L7.586 5.55a1.398 1.398 0 0 1-.072-.32c0-.128.064-.2.191-.2h.783c.151 0 .255.025.31.08.065.048.113.16.16.312l1.342 5.284 1.245-5.284c.04-.16.088-.264.151-.312a.549.549 0 0 1 .32-.08h.638c.152 0 .256.025.32.08.063.048.12.16.151.312l1.261 5.348 1.381-5.348c.048-.16.104-.264.16-.312a.52.52 0 0 1 .311-.08h.743c.127 0 .2.065.2.2 0 .04-.009.08-.017.128a1.137 1.137 0 0 1-.056.2l-1.923 6.17c-.048.16-.104.263-.168.311a.51.51 0 0 1-.303.08h-.687c-.151 0-.255-.024-.32-.08-.063-.056-.119-.16-.15-.32l-1.238-5.148-1.23 5.14c-.04.16-.087.264-.15.32-.065.056-.177.08-.32.08zm10.256.215c-.415 0-.83-.048-1.229-.143-.399-.096-.71-.2-.918-.32-.128-.071-.215-.151-.247-.223a.563.563 0 0 1-.048-.224v-.407c0-.167.064-.247.183-.247.048 0 .096.008.144.024.048.016.12.048.2.08.271.12.566.215.878.279.319.064.63.096.95.096.502 0 .894-.088 1.165-.264a.86.86 0 0 0 .415-.758.777.777 0 0 0-.215-.559c-.144-.151-.416-.287-.807-.415l-1.157-.36c-.583-.183-1.014-.454-1.277-.813a1.902 1.902 0 0 1-.4-1.158c0-.335.073-.63.216-.886.144-.255.335-.479.575-.654.24-.184.51-.32.83-.415.32-.096.655-.136 1.006-.136.175 0 .359.008.535.032.183.024.35.056.518.088.16.04.312.08.455.127.144.048.256.096.336.144a.69.69 0 0 1 .24.2.43.43 0 0 1 .071.263v.375c0 .168-.064.256-.184.256a.83.83 0 0 1-.303-.096 3.652 3.652 0 0 0-1.532-.311c-.455 0-.815.071-1.062.223-.248.152-.375.383-.375.71 0 .224.08.416.24.567.159.152.454.304.877.44l1.134.358c.574.184.99.44 1.237.767.247.327.367.702.367 1.117 0 .343-.072.655-.207.926-.144.272-.336.511-.583.703-.248.2-.543.343-.886.447-.36.111-.734.167-1.142.167zM21.698 16.207c-2.626 1.94-6.442 2.969-9.722 2.969-4.598 0-8.74-1.7-11.87-4.526-.247-.223-.024-.527.272-.351 3.384 1.963 7.559 3.153 11.877 3.153 2.914 0 6.114-.607 9.06-1.852.439-.2.814.287.383.607zM22.792 14.961c-.336-.43-2.22-.207-3.074-.103-.255.032-.295-.192-.063-.36 1.5-1.053 3.967-.75 4.254-.399.287.36-.08 2.826-1.485 4.007-.215.184-.423.088-.327-.151.32-.79 1.03-2.57.695-2.994z"/></svg>
               AWS
-            </span>
+            </span><button type="button" class="col-hide" data-vendor="aws" aria-label="Hide AWS column" title="Hide AWS column">&times;</button></div>
           </th>
-          <th class="th-vendor th-vendor--azure" scope="col">
-            <span class="vendor-label">
+          <th class="th-vendor th-vendor--azure col--azure" scope="col">
+            <div class="th-inner"><span class="vendor-label">
               <svg class="vendor-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22.379 23.343a1.62 1.62 0 0 0 1.536-2.14v.002L17.35 1.76A1.62 1.62 0 0 0 15.816.657H8.184A1.62 1.62 0 0 0 6.65 1.76L.086 21.204a1.62 1.62 0 0 0 1.536 2.139h4.741a1.62 1.62 0 0 0 1.535-1.103l.977-2.892 4.947 3.675c.28.208.618.32.966.32m-3.084-12.531 3.624 10.739a.54.54 0 0 1-.51.713v-.001h-.03a.54.54 0 0 1-.322-.106l-9.287-6.9h4.853m6.313 7.006c.116-.326.13-.694.007-1.058L9.79 1.76a1.722 1.722 0 0 0-.007-.02h6.034a.54.54 0 0 1 .512.366l6.562 19.445a.54.54 0 0 1-.338.684"/></svg>
               Azure
-            </span>
+            </span><button type="button" class="col-hide" data-vendor="azure" aria-label="Hide Azure column" title="Hide Azure column">&times;</button></div>
           </th>
-          <th class="th-vendor th-vendor--gcp" scope="col">
-            <span class="vendor-label">
+          <th class="th-vendor th-vendor--gcp col--gcp" scope="col">
+            <div class="th-inner"><span class="vendor-label">
               <svg class="vendor-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.19 2.38a9.344 9.344 0 0 0-9.234 6.893c.053-.02-.055.013 0 0-3.875 2.551-3.922 8.11-.247 10.941l.006-.007-.007.03a6.717 6.717 0 0 0 4.077 1.356h5.173l.03.03h5.192c6.687.053 9.376-8.605 3.835-12.35a9.365 9.365 0 0 0-2.821-4.552l-.043.043.006-.05A9.344 9.344 0 0 0 12.19 2.38zm-.358 4.146c1.244-.04 2.518.368 3.486 1.15a5.186 5.186 0 0 1 1.862 4.078v.518c3.53-.07 3.53 5.262 0 5.193h-5.193l-.008.009v-.04H6.785a2.59 2.59 0 0 1-1.067-.23h.001a2.597 2.597 0 1 1 3.437-3.437l3.013-3.012A6.747 6.747 0 0 0 8.11 8.24c.018-.01.04-.026.054-.023a5.186 5.186 0 0 1 3.67-1.69z"/></svg>
               GCP
-            </span>
+            </span><button type="button" class="col-hide" data-vendor="gcp" aria-label="Hide GCP column" title="Hide GCP column">&times;</button></div>
           </th>
-          <th class="th-vendor th-vendor--alibaba" scope="col">
-            <span class="vendor-label">
+          <th class="th-vendor th-vendor--alibaba col--alibaba" scope="col">
+            <div class="th-inner"><span class="vendor-label">
               <svg class="vendor-icon" viewBox="0 0 59.79 37.28" aria-hidden="true"><rect height="4.49" width="19.92" x="19.94" y="16.3"/><path d="M49.84,0H36.66l3.18,4.5,9.61,3a4.15,4.15,0,0,1,2.9,4V25.84h0a4.17,4.17,0,0,1-2.9,4l-9.61,2.94-3.18,4.5H49.84a9.94,9.94,0,0,0,9.95-10V10A10,10,0,0,0,49.84,0Z"/><path d="M10,0H23.14L20,4.5l-9.61,3a4.16,4.16,0,0,0-2.91,4V25.84h0a4.18,4.18,0,0,0,2.91,4L20,32.78l3.18,4.5H10a10,10,0,0,1-10-10V10A10,10,0,0,1,10,0Z"/></svg>
               Alibaba
-            </span>
+            </span><button type="button" class="col-hide" data-vendor="alibaba" aria-label="Hide Alibaba column" title="Hide Alibaba column">&times;</button></div>
           </th>
         </tr>
       </thead>
@@ -443,7 +523,59 @@
   <script>
   var PAYLOAD = /*__DATA__*/;
 
-  var state = { lang: 'en', theme: 'light', category: 'all', vendors: [], query: '' };
+  var VENDORS = ['aws', 'azure', 'gcp', 'alibaba'];
+
+  var state = {
+    lang: 'en',
+    theme: document.documentElement.getAttribute('data-theme') || 'light',
+    category: 'all',
+    vendors: [],
+    query: '',
+    hideUnmapped: true,
+    hiddenCols: []
+  };
+
+  function storageGet(key) {
+    try { return localStorage.getItem(key); } catch (e) { return null; }
+  }
+  function storageSet(key, value) {
+    try { localStorage.setItem(key, value); } catch (e) {}
+  }
+
+  function parseList(value) {
+    return (value || '').split(',').filter(function (v) { return VENDORS.indexOf(v) !== -1; });
+  }
+
+  // 初始状态：筛选条件取自 URL hash（可分享）；语言取 已保存的选择 > 浏览器语言
+  function readInitialState() {
+    var params = new URLSearchParams(location.hash.replace(/^#/, ''));
+    var savedLang = storageGet('cpa-lang');
+    if (savedLang === 'en' || savedLang === 'cn') {
+      state.lang = savedLang;
+    } else {
+      state.lang = /^zh\b/i.test(navigator.language || '') ? 'cn' : 'en';
+    }
+    var cat = params.get('cat');
+    if (cat && PAYLOAD.categories.some(function (c) { return c.name === cat; })) state.category = cat;
+    state.vendors = parseList(params.get('v'));
+    state.query = params.get('q') || '';
+    state.hideUnmapped = params.get('all') !== '1';
+    var hidden = parseList(params.get('hide'));
+    if (hidden.length < VENDORS.length) state.hiddenCols = hidden;
+  }
+
+  // 只写入非默认值，默认状态下 URL 保持干净；用 replaceState 避免每次输入都产生一条历史记录
+  function writeUrlState() {
+    var params = new URLSearchParams();
+    if (state.query) params.set('q', state.query);
+    if (state.category !== 'all') params.set('cat', state.category);
+    if (state.vendors.length) params.set('v', state.vendors.join(','));
+    if (!state.hideUnmapped) params.set('all', '1');
+    if (state.hiddenCols.length) params.set('hide', state.hiddenCols.join(','));
+    var hash = params.toString().replace(/%2C/gi, ',');
+    var url = location.href.split('#')[0] + (hash ? '#' + hash : '');
+    try { history.replaceState(null, '', url); } catch (e) {}
+  }
 
   var UI_STRINGS = {
     en: {
@@ -457,13 +589,28 @@
       searchPlaceholder: 'Search products, abbreviations (S3, EKS…), descriptions…',
       resultCount: function (n, total) { return 'Showing <b>' + n + '</b> of <b>' + total + '</b>'; },
       noResults: 'No matching products. Try clearing a filter.',
+      showUnmappedResults: function (n) { return 'Show ' + n + ' unmapped product' + (n > 1 ? 's' : ''); },
       colConcept: 'Concept',
       noEquivalent: '—',
       themeToggleLabel: 'Toggle color theme',
       homeLabel: 'Back to homepage',
       homeText: 'Home',
       footerSources: 'Product data sources: ',
-      footerFetched: 'fetched '
+      footerFetched: 'fetched ',
+      hideUnmapped: 'Hide unmapped',
+      hideUnmappedTitle: 'Hide single-vendor products that have no curated cross-cloud mapping yet',
+      hideColumn: function (v) { return 'Hide ' + v + ' column'; },
+      showAllCols: function (n) { return 'Show all columns (' + n + ' hidden)'; },
+      conf: {
+        high: { label: 'Direct match', title: 'Products serve the same purpose and are direct counterparts' },
+        medium: { label: 'Partial match', title: 'Capabilities overlap, but scope or granularity differs' },
+        low: { label: 'Loose match', title: 'Only loosely related; some clouds have no clear counterpart' }
+      },
+      unmapped: {
+        label: function (vendor) { return 'Unmapped · ' + vendor + ' only'; },
+        title: 'No curated cross-cloud mapping yet; the concept shown is the product\'s official name'
+      },
+      vendorNames: { aws: 'AWS', azure: 'Azure', gcp: 'GCP', alibaba: 'Alibaba Cloud' }
     },
     cn: {
       eyebrow: 'CLOUD COMPARE',
@@ -476,13 +623,29 @@
       searchPlaceholder: '搜索产品、缩写（如 S3、OSS）、描述…',
       resultCount: function (n, total) { return '共命中 <b>' + n + '</b> / <b>' + total + '</b> 条'; },
       noResults: '没有匹配的产品，试试清空筛选条件。',
+      showUnmappedResults: function (n) { return '显示 ' + n + ' 条未映射产品'; },
       colConcept: '概念',
       noEquivalent: '—',
       themeToggleLabel: '切换深浅主题',
       homeLabel: '回到网站首页',
       homeText: '首页',
       footerSources: '产品数据来源：',
-      footerFetched: '抓取于 '
+      footerFetched: '抓取于 ',
+      hideUnmapped: '隐藏未映射',
+      hideUnmappedTitle: '隐藏尚未整理出跨云对应关系的单厂商产品',
+      hideColumn: function (v) { return '隐藏 ' + v + ' 列'; },
+      showAllCols: function (n) { return '显示全部列（已隐藏 ' + n + ' 列）'; },
+      conf: {
+        high: { label: '直接对应', title: '各家产品定位一致，可视为直接对应' },
+        medium: { label: '部分对应', title: '能力有重叠，但覆盖范围或颗粒度不同' },
+        low: { label: '近似对应', title: '仅大致相关，部分云上没有明确的对应产品' }
+      },
+      unmapped: {
+        // 中英文之间留空格，中文与中文之间不留（"仅 AWS" / "仅阿里云"）
+        label: function (vendor) { return '未映射 · 仅' + (/^[A-Za-z]/.test(vendor) ? ' ' : '') + vendor; },
+        title: '尚未整理出跨云对应关系；概念列显示的是产品官方名称（官方名不翻译）'
+      },
+      vendorNames: { aws: 'AWS', azure: 'Azure', gcp: 'GCP', alibaba: '阿里云' }
     }
   };
 
@@ -542,28 +705,55 @@
     }).join('');
   }
 
+  // 置信度标识；映射数据里的 notes 是写给维护者的（引用内部文件名等），不对用户展示。
+  // 未映射条目的概念列是产品官方名（按约定不翻译），这里标明"未映射 · 仅某厂商"，
+  // 避免中文模式下看起来像漏翻
+  function renderConfidence(row) {
+    var t = currentStrings();
+    var label;
+    var title;
+    if (row.confidence === 'none') {
+      var vendor = VENDORS.filter(function (v) { return row.products[v].length; })[0];
+      label = t.unmapped.label(t.vendorNames[vendor]);
+      title = t.unmapped.title;
+    } else if (t.conf[row.confidence]) {
+      label = t.conf[row.confidence].label;
+      title = t.conf[row.confidence].title;
+    } else {
+      return '';
+    }
+    return (
+      '<div><span class="conf conf--' + row.confidence + '" title="' + escapeHtml(title) + '">' +
+        '<span class="conf-bars" aria-hidden="true"><i></i><i></i><i></i></span>' + escapeHtml(label) +
+      '</span></div>'
+    );
+  }
+
   function renderRow(row, terms) {
     var name = state.lang === 'cn' ? row.nameCn : row.name;
     return (
       '<tr class="data-row" data-id="' + escapeHtml(row.id) + '">' +
         '<td class="col-concept">' +
           '<div class="concept-name">' + highlight(name, terms) + '</div>' +
+          renderConfidence(row) +
         '</td>' +
-        '<td class="col-vendor">' + renderProductCell(row.products.aws, 'aws', terms) + '</td>' +
-        '<td class="col-vendor">' + renderProductCell(row.products.azure, 'azure', terms) + '</td>' +
-        '<td class="col-vendor">' + renderProductCell(row.products.gcp, 'gcp', terms) + '</td>' +
-        '<td class="col-vendor">' + renderProductCell(row.products.alibaba, 'alibaba', terms) + '</td>' +
+        VENDORS.map(function (vendor) {
+          return '<td class="col-vendor col--' + vendor + '">' + renderProductCell(row.products[vendor], vendor, terms) + '</td>';
+        }).join('') +
       '</tr>'
     );
   }
 
-  function renderTable(groups, matchCount, totalCount) {
+  function renderTable(groups, matchCount, totalCount, hiddenCount) {
     var t = currentStrings();
     var tbody = document.getElementById('data-body');
     document.getElementById('result-count').innerHTML = t.resultCount(matchCount, totalCount);
 
     if (!groups.length) {
-      tbody.innerHTML = '<tr class="empty-row"><td colspan="5">' + escapeHtml(t.noResults) + '</td></tr>';
+      var showHidden = hiddenCount
+        ? '<br><button type="button" class="link-btn" data-action="show-unmapped">' + escapeHtml(t.showUnmappedResults(hiddenCount)) + '</button>'
+        : '';
+      tbody.innerHTML = '<tr class="empty-row"><td colspan="5">' + escapeHtml(t.noResults) + showHidden + '</td></tr>';
       return;
     }
 
@@ -583,9 +773,65 @@
   }
 
   function refresh() {
-    var filtered = filterRows(PAYLOAD.rows, { category: state.category, vendors: state.vendors, query: state.query });
+    var filters = { category: state.category, vendors: state.vendors, query: state.query, hideUnmapped: state.hideUnmapped };
+    var filtered = filterRows(PAYLOAD.rows, filters);
+    // 被"隐藏未映射"挡掉的条数：显示在开关上，并在无结果时提供一键放出
+    var hiddenCount = 0;
+    if (state.hideUnmapped) {
+      filters.hideUnmapped = false;
+      hiddenCount = filterRows(PAYLOAD.rows, filters).length - filtered.length;
+    }
+    document.getElementById('unmapped-hidden-count').textContent = hiddenCount ? String(hiddenCount) : '';
     var groups = groupByCategory(filtered, PAYLOAD.categories, state.category);
-    renderTable(groups, filtered.length, PAYLOAD.rows.length);
+    renderTable(groups, filtered.length, PAYLOAD.rows.length, hiddenCount);
+    writeUrlState();
+  }
+
+  var VENDOR_SHORT = { aws: 'AWS', azure: 'Azure', gcp: 'GCP', alibaba: 'Alibaba' };
+
+  function applyColumns() {
+    var t = currentStrings();
+    var table = document.querySelector('.data-table');
+    var visible = VENDORS.filter(function (v) { return state.hiddenCols.indexOf(v) === -1; });
+    VENDORS.forEach(function (v) {
+      table.classList.toggle('hide-' + v, state.hiddenCols.indexOf(v) !== -1);
+    });
+    var vendorWidth = (78 / visible.length).toFixed(3) + '%';
+    document.getElementById('col-widths').innerHTML =
+      '<col style="width: 22%">' + visible.map(function () { return '<col style="width: ' + vendorWidth + '">'; }).join('');
+    document.documentElement.style.setProperty('--visible-vendors', String(visible.length));
+    document.querySelectorAll('.col-hide').forEach(function (btn) {
+      var label = t.hideColumn(VENDOR_SHORT[btn.getAttribute('data-vendor')]);
+      btn.setAttribute('aria-label', label);
+      btn.setAttribute('title', label);
+      // 至少保留一个厂商列
+      btn.disabled = visible.length === 1;
+    });
+    var showAll = document.getElementById('show-all-cols');
+    showAll.hidden = !state.hiddenCols.length;
+    showAll.textContent = t.showAllCols(state.hiddenCols.length);
+  }
+
+  // 让所有控件的外观与 state 一致（初始化、语言切换时调用）
+  function syncControls() {
+    var t = currentStrings();
+    document.querySelectorAll('.lang-btn').forEach(function (b) {
+      var active = b.getAttribute('data-lang') === state.lang;
+      b.classList.toggle('is-active', active);
+      b.setAttribute('aria-pressed', String(active));
+    });
+    document.querySelectorAll('.vendor-chip').forEach(function (chip) {
+      var active = state.vendors.indexOf(chip.getAttribute('data-vendor')) !== -1;
+      chip.classList.toggle('is-active', active);
+      chip.setAttribute('aria-pressed', String(active));
+    });
+    var toggle = document.getElementById('unmapped-toggle');
+    toggle.classList.toggle('is-active', state.hideUnmapped);
+    toggle.setAttribute('aria-pressed', String(state.hideUnmapped));
+    toggle.setAttribute('title', t.hideUnmappedTitle);
+    document.getElementById('unmapped-toggle-text').textContent = t.hideUnmapped;
+    document.getElementById('search-input').value = state.query;
+    document.getElementById('theme-switch').setAttribute('aria-pressed', String(state.theme === 'dark'));
   }
 
   function populateCategorySelect() {
@@ -637,6 +883,7 @@
 
   document.getElementById('theme-switch').addEventListener('click', function () {
     state.theme = state.theme === 'light' ? 'dark' : 'light';
+    storageSet('cpa-theme', state.theme);
     document.documentElement.setAttribute('data-theme', state.theme);
     document.getElementById('theme-switch').setAttribute('aria-pressed', String(state.theme === 'dark'));
   });
@@ -644,13 +891,41 @@
   document.querySelectorAll('.lang-btn').forEach(function (btn) {
     btn.addEventListener('click', function () {
       state.lang = btn.getAttribute('data-lang');
-      document.querySelectorAll('.lang-btn').forEach(function (b) {
-        b.classList.toggle('is-active', b === btn);
-        b.setAttribute('aria-pressed', String(b === btn));
-      });
+      storageSet('cpa-lang', state.lang);
+      syncControls();
       applyStaticText();
+      applyColumns();
       refresh();
     });
+  });
+
+  document.getElementById('unmapped-toggle').addEventListener('click', function () {
+    state.hideUnmapped = !state.hideUnmapped;
+    syncControls();
+    refresh();
+  });
+
+  document.getElementById('data-body').addEventListener('click', function (e) {
+    if (e.target.closest('[data-action="show-unmapped"]')) {
+      state.hideUnmapped = false;
+      syncControls();
+      refresh();
+    }
+  });
+
+  document.querySelectorAll('.col-hide').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var vendor = btn.getAttribute('data-vendor');
+      if (state.hiddenCols.indexOf(vendor) === -1) state.hiddenCols.push(vendor);
+      applyColumns();
+      writeUrlState();
+    });
+  });
+
+  document.getElementById('show-all-cols').addEventListener('click', function () {
+    state.hiddenCols = [];
+    applyColumns();
+    writeUrlState();
   });
 
   document.querySelectorAll('.vendor-chip').forEach(function (chip) {
@@ -694,8 +969,10 @@
     window.addEventListener('resize', syncStickyOffsets);
   }
 
-  document.documentElement.setAttribute('data-theme', state.theme);
+  readInitialState();
+  syncControls();
   applyStaticText();
+  applyColumns();
   refresh();
   syncStickyOffsets();
   </script>

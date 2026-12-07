@@ -14,9 +14,13 @@
 - **4-vendor comparison** — every row shows the matched products across AWS, Azure, GCP, and Alibaba Cloud side by side.
 - **Category browsing** — 35 unified categories spanning compute, database, storage, networking, ML, security, and more.
 - **Vendor filter** — toggle vendor chips to keep only rows that have products on the selected clouds.
-- **Full-text search** — search across product names, concept names, descriptions (both English and Chinese).
-- **Bilingual** — switch between English and 中文 with one click.
-- **Light / dark theme** — independent theme toggle.
+- **Full-text search** — search across product names, concept names, descriptions (both English and Chinese) and common abbreviations (S3, EKS, OSS…); multiple words are AND-ed and matches are highlighted.
+- **Mapping confidence** — each curated row shows whether it is a direct, partial or loose match.
+- **Hide unmapped** — single-vendor products without a curated cross-cloud mapping are hidden by default; one click shows them.
+- **Column hiding** — hide vendor columns to compare just the clouds you care about.
+- **Shareable links** — filters, search and hidden columns are kept in the URL hash.
+- **Bilingual** — switch between English and 中文 with one click; follows the browser language on first visit.
+- **Light / dark theme** — follows the system preference on first visit; your choice is remembered.
 
 **How it's built (don't edit by hand)**
 

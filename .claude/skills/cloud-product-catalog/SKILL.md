@@ -26,6 +26,7 @@ description: 抓取各大云厂商（AWS、Azure、GCP、阿里云等）官方�
 | 阿里云 | ✅ 已实现 | `scripts/fetch_alibabacloud_products.py` | `products-alibabacloud.json`（仓库根目录） |
 | 跨云产品映射 | ✅ 已实现（覆盖 AWS 全部 30 个分类 + 阿里云 13 个一级分类，214 个映射分组；category 已归一为 35 个 canonical 主名） | `scripts/build_mapping.py` | `product-mapping.json`（仓库根目录） |
 | 查询页面 | ✅ 已实现 | `build-index.js`（仓库根目录） | `index.html`（仓库根目录） |
+| 搜索别名 | ✅ 已实现（手工维护） | `product-aliases.json`（仓库根目录） | 构建时并入 `index.html` |
 | 完整性校验 | ✅ 已实现 | `scripts/check_completeness.py` | 命令行报告 |
 
 > **日常维护原则**：后续厂商产品更新走**增量**流程——重跑抓取脚本拿新源
@@ -287,7 +288,9 @@ unmapped 其实都属于后者，容易让人误以为漏了很多，所以拆�
 都同时提供英文原文和 `-cn` 后缀的中文翻译（比如 `name` / `name-cn`），
 方便页面按语种切换显示；产品官方名称和链接不翻译。新增分组或引用新产品时
 要同步在 `DESCRIPTION_CN` 里补中文翻译，漏填时脚本会直接报错，不会静默
-生成缺中文的记录。
+生成缺中文的记录。唯一的例外是 trulyUnmapped 条目：它们的 `name` 就是产品
+官方名，`name-cn` 故意留空，中文模式下概念列照样显示英文官方名，页面靠
+"未映射 · 仅 <厂商>"标识说明这一点——不要为了"补全翻译"去填这个字段。
 
 目前已覆盖 AWS 全部 30 个原生分类 + 阿里云 13 个一级分类，共 214 个映射
 分组。后续若厂商新增产品/分类，按"扩展指南：跨云产品映射"一节的流程在
@@ -337,10 +340,14 @@ OCI/阿里云/IBM Cloud）的多云产品对照表，新增分组前先去那份
     收进 `unmapped.<category>.<vendor>.trulyUnmapped`）。**无论进 GROUP
     还是落入 trulyUnmapped，新增产品都应在 `DESCRIPTION_CN.<vendor>`
     里补中文描述**；trulyUnmapped 虽不强制校验中文，但缺中文时页面在中文
-    模式下会 fallback 到英文名称和描述，体验差。
+    模式下会 fallback 到英文描述，体验差。注意只补描述、不起中文名：
+    trulyUnmapped 的概念列就是产品官方英文名，页面用"未映射 · 仅 <厂商>"
+    标识说明（见"生成查询页面"一节第 11 条）。
    - **消失/改名的产品**：在 GROUPS 里把对应的引用删掉或改成新名——
      `resolve()` 会因为找不到而报错，这是**故意的校验**，强迫你处理
-     而不是留一个死引用。
+     而不是留一个死引用。同时检查 `product-aliases.json`：改名产品要把
+     key 改成新名，并把旧名追加进别名列表（用户往往还按旧名搜）；
+     `node build-index.js` 会对找不到产品的别名条目打印警告。
    - **新出现的分类**：如果新分类没被 `CATEGORY_CANONICAL` 覆盖到，
      会污染 `allCategories`，需要补一条归一规则。
    - **永远以当前 GROUPS 为基础做局部追加/修改**，不要因为一次更新
@@ -422,9 +429,13 @@ node build-index.js
 ```
 
 会从 `product-mapping.json` 重新拍平数据（`groups` 加上
-`unmapped.<category>.<vendor>.trulyUnmapped`，合并成统一的 `rows` 列表）
-并内嵌进 `index.html`——一个零依赖的静态单文件页面，可直接双击用浏览器
-打开，按分类/厂商/关键词查询跨云产品映射，支持中英文切换和浅色/深色主题。
+`unmapped.<category>.<vendor>.trulyUnmapped`，按 id 去重后合并成统一的
+`rows` 列表），并入 `product-aliases.json` 里的别名，内嵌进 `index.html`
+——一个零依赖的静态单文件页面，可直接双击用浏览器打开。页面功能：按分类/
+厂商/关键词（含缩写别名、多词、高亮）查询跨云产品映射，显示映射置信度，
+默认隐藏未映射的单厂商条目，可隐藏厂商列，筛选状态写进 URL hash 便于
+分享，支持中英文切换和浅色/深色主题（首次访问跟随浏览器语言/系统主题，
+之后记住用户选择）。
 
 几个容易踩的点：
 
@@ -450,6 +461,81 @@ node build-index.js
    标签页标题会停留在旧文案。曾踩过的坑：早期版本只给页面内
    `<h1 id="page-title">` 做了双语，漏了 `<title>`，导致切换中文后浏览器
    标签页仍显示英文。
+6. **同一产品只生成一行**：trulyUnmapped 里同一个产品会挂在多个分类下
+   （厂商自己给它打了多个分类标签），`buildRows` 按 id 去重——首次出现
+   的分类作为主分类 `category`，全部分类记进 `categories` 数组。
+   `filterRows` 按分类筛选时匹配 `categories` 里任意一个；`groupByCategory`
+   传入当前选中分类时，把行归到选中分类下而不是主分类。`build-index.js`
+   统计各分类条数、`check_completeness.py` 计算期望行数也都按去重后的口径。
+   曾踩过的坑：去重前同一产品在"全部分类"和搜索结果里出现两次（55 个产品、
+   共 68 行重复）。
+7. **搜索别名在 `product-aliases.json` 手工维护**，不要写进
+   `product-mapping.json`（那是 `build_mapping.py` 的生成产物，手改会被覆盖）。
+   结构是 `{ <vendor>: { <产品官方名>: [别名, ...] } }`，key 必须与
+   `products-*.json` 里的官方名逐字一致。收录三类：常用缩写（EC2/EKS/OSS）、
+   旧名（QuickSight/Dataproc/AppStream 2.0）、阿里云中文官方名（对象存储/
+   负载均衡）。**只收录能确认的**：从产品 link 路径（如 `/composer/`、
+   `/dataplex/`）或公认缩写能确认的才加；无法核实的改名关系（例如 GCP
+   Gemini Enterprise Agent Platform 是否即 Vertex AI）宁可不加。页面上
+   每个产品第一个纯 ASCII 且不在官方名里的别名会常驻显示成徽标，其余别名
+   只在被搜索命中时临时显示——所以把最常用的英文缩写放在列表第一位。
+8. **搜索规则**（`lib/query.js`）：查询按空白拆词，每个词都要命中（可以
+   分别命中不同字段，AND 语义）；1～3 个字符的纯字母数字词只在词首匹配
+   （否则 `oss` 会命中 across/process，曾让 `oss` 返回 53 条），更长的词
+   做子串匹配。命中高亮用 `findMatchRanges()` 在原文上算区间、再分段转义
+   拼 `<mark>`——不要先转义再替换，会破坏实体或引入注入。
+9. **吸顶布局**：顶栏、筛选栏、表头、分类行四层 sticky。
+   - **不能给 `html, body` 设 `height: 100%`**：body 只有一屏高时，sticky
+     元素被限制在 body 内，滚过一屏顶栏/筛选栏就整个滚走（曾踩过的坑）。
+   - 各层 `top` 用 CSS 变量 `--topbar-h` / `--filterbar-h` / `--thead-h`，
+     由 `syncStickyOffsets()` 配合 `ResizeObserver` 实时测量写入，**不要
+     写死像素值**——顶栏加了一行小标题、筛选栏折行、切换语言、字体加载完成
+     都会改变高度（曾因写死 79/133/172px，导致表头被遮住 26～34px）。
+   - 1100px 以下取消吸顶、表格横向滚动；最小宽度由 `--visible-vendors`
+     （当前显示的厂商列数）计算。
+10. **状态保存**：
+    - 筛选条件写进 URL hash（`q` / `cat` / `v` / `hide` / `all=1`），只写
+      非默认值，用 `history.replaceState` 不产生历史记录；加载时由
+      `readInitialState()` 解析，非法值丢弃。新增筛选维度时要同时改
+      `readInitialState()`、`writeUrlState()`、`syncControls()` 三处。
+    - 语言、主题存 localStorage（`cpa-lang` / `cpa-theme`，读写都包了
+      try/catch，隐私模式下不报错）；首次访问分别跟随 `navigator.language`
+      和 `prefers-color-scheme`。主题在 `<head>` 的内联脚本里提前设置，
+      避免深色用户看到浅色页面闪一下。
+11. **隐藏未映射与置信度**：
+    - "隐藏未映射"默认开启，按 `confidence === 'none'` 判断（即 trulyUnmapped
+      条目），**不按"是否有两家以上厂商"判断**——有 52 个人工分组本身就只
+      有一家（比如图数据库只有 Amazon Neptune），它们表达的是"只有这家有"，
+      要保留。开关上显示当前隐藏的条数；无结果但隐藏项里有匹配时，空态里
+      提供"显示 N 条未映射产品"按钮。
+    - 置信度 high/medium/low 显示为三格信号条 + 文字（直接/部分/近似对应），
+      悬停显示含义。用格数而不是颜色区分，避免和厂商色混淆。这一行（含下面
+      的未映射标识）是辅助信息：10px、常规字重、紧贴概念名（间距 3px）、不换行，
+      刻意比概念名小一档，不要放大到和标题抢视线。
+    - 未映射条目（`confidence: none`）显示三格全灰 + "未映射 · 仅 <厂商>"。
+      这类行的概念列就是产品官方英文名（按 `references/mapping.md` 的约定，
+      trulyUnmapped 的 `name-cn` 故意留空、官方名不翻译），不加这个标识的话，
+      中文模式下一列中文概念里夹着英文名，看起来像漏翻了。**不要为了"补翻译"
+      给 trulyUnmapped 起中文名**：AWS/GCP 产品基本没有官方中文名，自己起的
+      名字既搜不到也对不上官方文档。
+    - **映射里的 `notes` 不对用户展示**：190 条 notes 里有 164 条引用内部
+      文件名（cloud-compare-en-new.md、products-aws.json、"本轮试点"等），
+      是写给维护者的；`transform.js` 也不把它放进 payload（省约 110KB）。
+      如果以后要展示配对依据，需要先在 `build_mapping.py` 里另写一份面向
+      用户的说明字段。
+12. **隐藏厂商列**：表头每个厂商列有一个 × 按钮（有鼠标的设备上悬停才
+    显示），对应 `th`/`td` 带 `col--<vendor>` class，表格加
+    `hide-<vendor>` class 后用 CSS 隐藏；`<colgroup id="col-widths">` 由
+    `applyColumns()` 按可见列数重新生成宽度。至少保留一列。
+13. **视觉约束**：
+    - 文字辅助色 `--text-dim` 和浅色主题的厂商色都调到了 WCAG AA
+      （在白底、悬停底色、分类行底色上 ≥4.5:1）；改颜色时要重新算对比度，
+      不要凭眼感调回浅色。
+    - 不引入中文 webfont（Noto Sans SC 体积大，且 Google Fonts 在中国大陆
+      不稳定），中文走系统字体栈；Google Fonts 用 `media="print"` +
+      `onload` 非阻塞加载，加载不到时直接用系统字体显示，不会白屏。
+    - 交互控件要有无障碍属性：切换类按钮带 `aria-pressed` 并在状态变化时
+      同步更新，结果计数是 `aria-live` 区域，表头带 `scope="col"`。
 
 ## 扩展指南：接入第 N 个新厂商到映射和页面
 
@@ -473,7 +559,7 @@ node build-index.js
      精确判断，不依赖分类，所以丢二级是安全的。
 3. `DESCRIPTION_CN.<newvendor>` 给每个被 GROUPS 引用的产品加中文描述，
    缺一条 `resolve()` 就会报错（unmapped 兜底条目允许不翻，但前端中文
-   模式会 fallback 到英文，体验差；建议补全）。
+   模式会 fallback 到英文描述，体验差；建议补全描述，名称保持官方英文名）。
 4. `GROUPS` 里给已有分组加 `"<newvendor>": [...]`。阿里云接入时 100 个
    GROUP 加了 `alibaba` 引用，128 个产品配上了对；剩下 36 个留在
    unmapped（多为该厂商特有，比如中国 ICP 备案、CloudESL 电子价签）。
@@ -482,6 +568,12 @@ node build-index.js
 
 `SOURCE_FILES` 同步加新厂商，否则校验脚本会以为新厂商的产品"不在
 任何源数据里"而报错。
+
+### 二点五、product-aliases.json 需要的改动
+
+加一个 `"<newvendor>": { ... }` 顶层 key（与 `lib/transform.js` 的
+`VENDORS` 同名），收录该厂商产品的常用缩写/旧名；不加也不会报错，只是
+新厂商产品搜不到缩写。
 
 ### 三、lib/transform.js 需要的改动
 
@@ -496,24 +588,27 @@ index.html"几百条。
 
 ### 五、index.template.html 需要的改动（最容易漏的一块）
 
-UI 上要把"三列"改成"四列"，每一处都得改：
+UI 上要把"四列"改成"五列"，每一处都得改：
 
-1. `<colgroup>` 加一列，重新分配宽度（阿里云接入时从
-   `28%+24%×3` 改成 `22%+19.5%×4`），否则 `table-layout: fixed` 失效，
-   最后一列溢出。
-2. `<thead>` 加新的 `<th class="th-vendor th-vendor--<newvendor>">` 列，
-   带上 SVG 图标。
+1. 页面脚本里的 `VENDORS` 数组加新厂商（`renderRow` 按它遍历生成单元格，
+   `applyColumns()` 按它生成 `<colgroup>` 宽度、处理列隐藏，URL 参数
+   `v`/`hide` 的合法值校验也靠它），`VENDOR_SHORT`（列隐藏按钮文案）和
+   `VENDOR_LABELS`（页脚数据来源）各加一项。`<colgroup id="col-widths">`
+   里的静态 `<col>` 只是首屏占位，实际宽度由 `applyColumns()` 按
+   "概念列 22% + 其余均分"重算，不用手工分配。
+2. `<thead>` 加新的 `<th class="th-vendor th-vendor--<newvendor> col--<newvendor>" scope="col">`
+   列，里面是 `<div class="th-inner">`：SVG 图标 + 名称，再加
+   `<button class="col-hide" data-vendor="<newvendor>">` 隐藏按钮。
 3. 厂商筛选 chip 加 `<button class="vendor-chip vendor-chip--<newvendor>"
-   data-vendor="<newvendor>">`。
-4. CSS 加颜色变量 `--accent-<newvendor>`（浅色/深色两套），以及对应的
-   `.vendor-chip--<newvendor>.is-active`、`.th-vendor--<newvendor>`、
-   `.product--<newvendor>` 三个使用点。
-5. `renderRow` 加一个 `renderProductCell(row.products.<newvendor>,
-   '<newvendor>')`。
-6. `colspan="4"` 改成 `colspan="5"`（共两处：空态提示、分类行）。
-7. 小屏媒体查询的 `min-width` 要相应调大（阿里云接入时从 900px 调到
-   1100px），否则在 860-1100px 宽度区间内会被挤压。
-8. 标题类文案同步加上新厂商名，共五处：`<title>`（首屏默认文案）、
+   data-vendor="<newvendor>" aria-pressed="false">`。
+4. CSS 加颜色变量 `--accent-<newvendor>`（浅色/深色两套，浅色那套要满足
+   AA 对比度），以及对应的 `.vendor-chip--<newvendor>.is-active`、
+   `.th-vendor--<newvendor>`、`.product--<newvendor>` 三个使用点；列隐藏
+   规则 `.data-table.hide-<newvendor> .col--<newvendor> { display: none; }`
+   也要加一条。
+5. `colspan="5"` 改成 `colspan="6"`（共两处：空态提示、分类行）。
+6. 小屏 `min-width` 已经按 `--visible-vendors` 自动计算，一般不用改。
+7. 标题类文案同步加上新厂商名，共五处：`<title>`（首屏默认文案）、
    `UI_STRINGS.en.docTitle`、`UI_STRINGS.cn.docTitle`（语言切换时
    `applyStaticText()` 用 `document.title = t.docTitle` 更新标签页标题）、
    `page-subtitle`、`UI_STRINGS.en.subtitle` 和 `UI_STRINGS.cn.subtitle`。
@@ -552,7 +647,9 @@ python .claude/skills/cloud-product-catalog/scripts/check_completeness.py
 3. `product-mapping.json` 引用了源 JSON 里不存在的产品（脏引用）——
    通常是手动改过生成产物，或厂商改了产品名后 `GROUPS` 没同步更新。
 4. `index.html` 内嵌的 rows 数和 `product-mapping.json` 期望的行数
-   不一致——同样提示 mapping 和页面不同步。
+   不一致——同样提示 mapping 和页面不同步。期望行数 = groups 加
+   trulyUnmapped **按 id 去重**后的条数，与 `buildRows` 的去重口径一致；
+   以后改了 `buildRows` 的行生成规则，这里要同步改，否则会误报。
 
 比对方式是产品名归一化（小写 + 非字母数字替换为空格）后做集合运算，能容忍
 标点/空白差异，但改名、缺失、多余引用都会查出来。退出码 0 = 全部一致、

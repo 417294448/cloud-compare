@@ -24,6 +24,8 @@ schema，支撑跨云产品映射与对比页面。所有脚本都是纯命令�
 ```
 products-<vendor>.json  →  product-mapping.json  →  index.html
 （四个源数据，抓取得到）   （映射，脚本+人工分组）   （查询页面，构建产物）
+                                                      ↑
+                              product-aliases.json（搜索别名，手工维护）
 ```
 
 每次运行抓取脚本或 `build_mapping.py` 时，脚本会自动把本次 JSON 变更记录到
@@ -79,6 +81,22 @@ check_completeness 会确认现有页面仍同步），**有变化才重建页�
   的页面改动；有变化才重建。
 - **check_completeness.py 是最后一道关**：每次跑完抓取、build_mapping 或
   build-index 之后都要跑一次，确认源数据 → 映射 → 页面三层一致（退出码 0 = 通过）。
+  期望行数按 id 去重计算（同一产品跨多个分类只生成一行），改 `buildRows` 的
+  行生成规则时要同步改这里。
+- **搜索别名在 `product-aliases.json` 手工维护**：key 必须是产品官方名原文；
+  厂商改名时把 key 改成新名、旧名追加进别名列表；build-index 会对找不到产品
+  的条目报警告。只收录能确认的缩写/旧名，最常用的英文缩写放第一位（会显示成徽标）。
+- **页面开发约束**（详见 skill「生成查询页面」一节）：
+  - 吸顶各层的 `top` 用 CSS 变量 + `ResizeObserver` 实时测量，不要写死像素；
+    不要给 `html, body` 设 `height: 100%`（会让吸顶滚过一屏后失效）。
+  - 筛选状态存 URL hash，语言/主题存 localStorage；新增筛选维度要同时改
+    `readInitialState()`、`writeUrlState()`、`syncControls()`。
+  - "隐藏未映射"按 `confidence === 'none'` 判断，不按厂商数量判断。未映射条目的
+    概念列是产品官方英文名，页面用"未映射 · 仅 <厂商>"标识说明；不要给它们
+    起中文名（官方名不翻译）。
+  - 映射里的 `notes` 是写给维护者的，不要直接展示给用户。
+  - 改颜色要保证 WCAG AA 对比度（≥4.5:1）；不引入中文 webfont，字体非阻塞加载；
+    切换类按钮带 `aria-pressed`。
 - **阿里云抓取要点**：需带完整浏览器请求头（否则被风控返回 punish 页）；产品数据
   在 `<div class="render-container-data" data-data="...">` 的转义 JSON 里，脚本还会
   补扫全页 `<a href=".../product/xxx">` 链接抓配置之外的产品（如 Model Studio）。
