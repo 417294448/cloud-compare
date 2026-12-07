@@ -6,7 +6,9 @@
 <title>Cloud Product Atlas — AWS · Azure · GCP · Alibaba Cloud</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+<!-- 字体表异步加载：Google Fonts 在部分网络（如中国大陆）不稳定，不能阻塞首屏渲染；中文直接用系统字体 -->
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
 <style>
   :root {
     /* 精密实验室仪器美学：白底 + 深青蓝 accent + 浅冷灰面板 */
@@ -20,23 +22,24 @@
     --border-strong: #d3dae0;
     --text-primary: #10151a;
     --text-muted: #4d5a64;
-    --text-dim: #8b98a1;
+    --text-dim: #5f6b75;
     --accent: #0e7490;
     --accent-bright: #0a5c73;
     --accent-deep: #083d4d;
     --accent-soft: rgba(14, 116, 144, 0.09);
     --accent-border: rgba(14, 116, 144, 0.34);
     --accent-glow: rgba(14, 116, 144, 0.14);
-    --accent-aws: #b56a00;
-    --accent-azure: #1f6fd6;
-    --accent-gcp: #1e8e3e;
+    /* 厂商色在白底/悬停底色上均满足 WCAG AA（≥4.5:1） */
+    --accent-aws: #965a00;
+    --accent-azure: #1965c6;
+    --accent-gcp: #18793a;
     --accent-alibaba: #c33d1c;
     --glow-1: var(--accent-glow);
     --glow-2: rgba(181, 106, 0, 0.05);
     --shadow-color: 200, 30%, 40%;
-    --font-display: 'Sora', 'Noto Sans SC', 'PingFang SC', system-ui, sans-serif;
+    --font-display: 'Sora', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, sans-serif;
     --font-mono: 'JetBrains Mono', 'Cascadia Code', Consolas, monospace;
-    --font-sans: 'Manrope', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
+    --font-sans: 'Manrope', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, sans-serif;
   }
   html[data-theme="dark"] {
     --bg: #0b1015;
@@ -49,7 +52,7 @@
     --border-strong: #2a3642;
     --text-primary: #e8edf2;
     --text-muted: #93a1ad;
-    --text-dim: #64727e;
+    --text-dim: #808e9a;
     --accent: #2bb3d4;
     --accent-bright: #5cc8e2;
     --accent-deep: #9adfef;
@@ -68,7 +71,9 @@
   ::-webkit-scrollbar-track { background: var(--bg-soft); }
   ::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 6px; }
   ::-webkit-scrollbar-thumb:hover { background: var(--accent); }
-  html, body { margin: 0; padding: 0; height: 100%; }
+  /* 不能给 body 设 height:100%，否则 body 只有一屏高，顶栏/筛选栏的 sticky 滚过一屏就会失效 */
+  html, body { margin: 0; padding: 0; }
+  body { min-height: 100vh; }
   body {
     background: var(--bg);
     color: var(--text-primary);
@@ -184,7 +189,7 @@
   html[data-theme="dark"] .theme-switch-icon--moon { color: #f4c95d; }
 
   .filterbar {
-    position: sticky; top: 79px; z-index: 25;
+    position: sticky; top: var(--topbar-h, 105px); z-index: 25;
     display: flex; flex-wrap: wrap; align-items: center; gap: 18px;
     padding: 12px 32px; background: var(--bg-header);
     border-bottom: 1px solid var(--grid-line);
@@ -234,7 +239,7 @@
 
   .data-table { width: 100%; border-collapse: collapse; table-layout: fixed; margin-top: 18px; }
   thead th {
-    position: sticky; top: 133px; z-index: 20;
+    position: sticky; top: calc(var(--topbar-h, 105px) + var(--filterbar-h, 61px)); z-index: 20;
     text-align: left; font-family: var(--font-sans); font-size: 12px; font-weight: 600;
     text-transform: uppercase; letter-spacing: 0.04em; color: var(--text-dim);
     padding: 10px 14px; border-bottom: 1px solid var(--border-strong);
@@ -252,7 +257,7 @@
   .th-vendor--alibaba .vendor-icon { width: 22px; height: auto; }
 
   .category-row td {
-    position: sticky; top: 172px; z-index: 10;
+    position: sticky; top: calc(var(--topbar-h, 105px) + var(--filterbar-h, 61px) + var(--thead-h, 40px)); z-index: 10;
     background: var(--bg-tint);
     padding: 12px 14px 7px; border-bottom: 1px solid var(--grid-line);
   }
@@ -303,6 +308,17 @@
     thead th, .category-row td { position: static; }
     .topbar { position: relative; }
   }
+  @media (max-width: 640px) {
+    .topbar { flex-wrap: wrap; padding: 16px 16px 14px; }
+    .brand { min-width: 0; }
+    .brand h1 { font-size: 19px; }
+    .filterbar { gap: 12px; padding: 12px 16px; }
+    .filter-group { flex-wrap: wrap; }
+    .vendor-chips { flex-wrap: wrap; }
+    .result-count { margin-left: 0; }
+    .table-wrap { padding: 0 16px 32px; }
+    .page-footer { padding: 18px 16px 32px; }
+  }
 </style>
 </head>
 <body>
@@ -334,8 +350,8 @@
         </svg>
       </button>
       <div class="lang-toggle" role="group" aria-label="Language">
-        <button type="button" class="lang-btn is-active" data-lang="en">EN</button>
-        <button type="button" class="lang-btn" data-lang="cn">中文</button>
+        <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" class="lang-btn" data-lang="cn" aria-pressed="false">中文</button>
       </div>
       <a id="home-link" class="home-link" href="https://www.cloudproduct.top/" aria-label="Back to homepage">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -354,17 +370,17 @@
     </div>
     <div class="filter-group">
       <span id="vendor-label">Has product on</span>
-      <div class="vendor-chips">
-        <button type="button" class="vendor-chip vendor-chip--aws" data-vendor="aws">AWS</button>
-        <button type="button" class="vendor-chip vendor-chip--azure" data-vendor="azure">Azure</button>
-        <button type="button" class="vendor-chip vendor-chip--gcp" data-vendor="gcp">GCP</button>
-        <button type="button" class="vendor-chip vendor-chip--alibaba" data-vendor="alibaba">Alibaba</button>
+      <div class="vendor-chips" role="group" aria-labelledby="vendor-label">
+        <button type="button" class="vendor-chip vendor-chip--aws" data-vendor="aws" aria-pressed="false">AWS</button>
+        <button type="button" class="vendor-chip vendor-chip--azure" data-vendor="azure" aria-pressed="false">Azure</button>
+        <button type="button" class="vendor-chip vendor-chip--gcp" data-vendor="gcp" aria-pressed="false">GCP</button>
+        <button type="button" class="vendor-chip vendor-chip--alibaba" data-vendor="alibaba" aria-pressed="false">Alibaba</button>
       </div>
     </div>
     <div class="filter-group filter-group--search">
-      <input id="search-input" type="search" placeholder="Search products, concepts, descriptions…" />
+      <input id="search-input" type="search" placeholder="Search products, concepts, descriptions…" aria-label="Search products, concepts, descriptions" />
     </div>
-    <div id="result-count" class="result-count"></div>
+    <div id="result-count" class="result-count" role="status" aria-live="polite"></div>
   </div>
 
   <main class="table-wrap">
@@ -378,26 +394,26 @@
       </colgroup>
       <thead>
         <tr>
-          <th id="col-concept">Concept</th>
-          <th class="th-vendor th-vendor--aws">
+          <th id="col-concept" scope="col">Concept</th>
+          <th class="th-vendor th-vendor--aws" scope="col">
             <span class="vendor-label">
               <svg class="vendor-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.763 10.036c0 .296.032.535.088.71.064.176.144.368.256.576.04.063.056.127.056.183 0 .08-.048.16-.152.24l-.503.335a.383.383 0 0 1-.208.072c-.08 0-.16-.04-.239-.112a2.47 2.47 0 0 1-.287-.375 6.18 6.18 0 0 1-.248-.471c-.622.734-1.405 1.101-2.347 1.101-.67 0-1.205-.191-1.596-.574-.391-.384-.59-.894-.59-1.533 0-.678.239-1.23.726-1.644.487-.415 1.133-.623 1.955-.623.272 0 .551.024.846.064.296.04.6.104.918.176v-.583c0-.607-.127-1.03-.375-1.277-.255-.248-.686-.367-1.3-.367-.28 0-.568.031-.863.103-.295.072-.583.16-.862.272a2.287 2.287 0 0 1-.28.104.488.488 0 0 1-.127.023c-.112 0-.168-.08-.168-.247v-.391c0-.128.016-.224.056-.28a.597.597 0 0 1 .224-.167c.279-.144.614-.264 1.005-.36a4.84 4.84 0 0 1 1.246-.151c.95 0 1.644.216 2.091.647.439.43.662 1.085.662 1.963v2.586zm-3.24 1.214c.263 0 .534-.048.822-.144.287-.096.543-.271.758-.51.128-.152.224-.32.272-.512.047-.191.08-.423.08-.694v-.335a6.66 6.66 0 0 0-.735-.136 6.02 6.02 0 0 0-.75-.048c-.535 0-.926.104-1.19.32-.263.215-.39.518-.39.917 0 .375.095.655.295.846.191.2.47.296.838.296zm6.41.862c-.144 0-.24-.024-.304-.08-.064-.048-.12-.16-.168-.311L7.586 5.55a1.398 1.398 0 0 1-.072-.32c0-.128.064-.2.191-.2h.783c.151 0 .255.025.31.08.065.048.113.16.16.312l1.342 5.284 1.245-5.284c.04-.16.088-.264.151-.312a.549.549 0 0 1 .32-.08h.638c.152 0 .256.025.32.08.063.048.12.16.151.312l1.261 5.348 1.381-5.348c.048-.16.104-.264.16-.312a.52.52 0 0 1 .311-.08h.743c.127 0 .2.065.2.2 0 .04-.009.08-.017.128a1.137 1.137 0 0 1-.056.2l-1.923 6.17c-.048.16-.104.263-.168.311a.51.51 0 0 1-.303.08h-.687c-.151 0-.255-.024-.32-.08-.063-.056-.119-.16-.15-.32l-1.238-5.148-1.23 5.14c-.04.16-.087.264-.15.32-.065.056-.177.08-.32.08zm10.256.215c-.415 0-.83-.048-1.229-.143-.399-.096-.71-.2-.918-.32-.128-.071-.215-.151-.247-.223a.563.563 0 0 1-.048-.224v-.407c0-.167.064-.247.183-.247.048 0 .096.008.144.024.048.016.12.048.2.08.271.12.566.215.878.279.319.064.63.096.95.096.502 0 .894-.088 1.165-.264a.86.86 0 0 0 .415-.758.777.777 0 0 0-.215-.559c-.144-.151-.416-.287-.807-.415l-1.157-.36c-.583-.183-1.014-.454-1.277-.813a1.902 1.902 0 0 1-.4-1.158c0-.335.073-.63.216-.886.144-.255.335-.479.575-.654.24-.184.51-.32.83-.415.32-.096.655-.136 1.006-.136.175 0 .359.008.535.032.183.024.35.056.518.088.16.04.312.08.455.127.144.048.256.096.336.144a.69.69 0 0 1 .24.2.43.43 0 0 1 .071.263v.375c0 .168-.064.256-.184.256a.83.83 0 0 1-.303-.096 3.652 3.652 0 0 0-1.532-.311c-.455 0-.815.071-1.062.223-.248.152-.375.383-.375.71 0 .224.08.416.24.567.159.152.454.304.877.44l1.134.358c.574.184.99.44 1.237.767.247.327.367.702.367 1.117 0 .343-.072.655-.207.926-.144.272-.336.511-.583.703-.248.2-.543.343-.886.447-.36.111-.734.167-1.142.167zM21.698 16.207c-2.626 1.94-6.442 2.969-9.722 2.969-4.598 0-8.74-1.7-11.87-4.526-.247-.223-.024-.527.272-.351 3.384 1.963 7.559 3.153 11.877 3.153 2.914 0 6.114-.607 9.06-1.852.439-.2.814.287.383.607zM22.792 14.961c-.336-.43-2.22-.207-3.074-.103-.255.032-.295-.192-.063-.36 1.5-1.053 3.967-.75 4.254-.399.287.36-.08 2.826-1.485 4.007-.215.184-.423.088-.327-.151.32-.79 1.03-2.57.695-2.994z"/></svg>
               AWS
             </span>
           </th>
-          <th class="th-vendor th-vendor--azure">
+          <th class="th-vendor th-vendor--azure" scope="col">
             <span class="vendor-label">
               <svg class="vendor-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22.379 23.343a1.62 1.62 0 0 0 1.536-2.14v.002L17.35 1.76A1.62 1.62 0 0 0 15.816.657H8.184A1.62 1.62 0 0 0 6.65 1.76L.086 21.204a1.62 1.62 0 0 0 1.536 2.139h4.741a1.62 1.62 0 0 0 1.535-1.103l.977-2.892 4.947 3.675c.28.208.618.32.966.32m-3.084-12.531 3.624 10.739a.54.54 0 0 1-.51.713v-.001h-.03a.54.54 0 0 1-.322-.106l-9.287-6.9h4.853m6.313 7.006c.116-.326.13-.694.007-1.058L9.79 1.76a1.722 1.722 0 0 0-.007-.02h6.034a.54.54 0 0 1 .512.366l6.562 19.445a.54.54 0 0 1-.338.684"/></svg>
               Azure
             </span>
           </th>
-          <th class="th-vendor th-vendor--gcp">
+          <th class="th-vendor th-vendor--gcp" scope="col">
             <span class="vendor-label">
               <svg class="vendor-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.19 2.38a9.344 9.344 0 0 0-9.234 6.893c.053-.02-.055.013 0 0-3.875 2.551-3.922 8.11-.247 10.941l.006-.007-.007.03a6.717 6.717 0 0 0 4.077 1.356h5.173l.03.03h5.192c6.687.053 9.376-8.605 3.835-12.35a9.365 9.365 0 0 0-2.821-4.552l-.043.043.006-.05A9.344 9.344 0 0 0 12.19 2.38zm-.358 4.146c1.244-.04 2.518.368 3.486 1.15a5.186 5.186 0 0 1 1.862 4.078v.518c3.53-.07 3.53 5.262 0 5.193h-5.193l-.008.009v-.04H6.785a2.59 2.59 0 0 1-1.067-.23h.001a2.597 2.597 0 1 1 3.437-3.437l3.013-3.012A6.747 6.747 0 0 0 8.11 8.24c.018-.01.04-.026.054-.023a5.186 5.186 0 0 1 3.67-1.69z"/></svg>
               GCP
             </span>
           </th>
-          <th class="th-vendor th-vendor--alibaba">
+          <th class="th-vendor th-vendor--alibaba" scope="col">
             <span class="vendor-label">
               <svg class="vendor-icon" viewBox="0 0 59.79 37.28" aria-hidden="true"><rect height="4.49" width="19.92" x="19.94" y="16.3"/><path d="M49.84,0H36.66l3.18,4.5,9.61,3a4.15,4.15,0,0,1,2.9,4V25.84h0a4.17,4.17,0,0,1-2.9,4l-9.61,2.94-3.18,4.5H49.84a9.94,9.94,0,0,0,9.95-10V10A10,10,0,0,0,49.84,0Z"/><path d="M10,0H23.14L20,4.5l-9.61,3a4.16,4.16,0,0,0-2.91,4V25.84h0a4.18,4.18,0,0,0,2.91,4L20,32.78l3.18,4.5H10a10,10,0,0,1-10-10V10A10,10,0,0,1,10,0Z"/></svg>
               Alibaba
@@ -527,7 +543,7 @@
 
   function refresh() {
     var filtered = filterRows(PAYLOAD.rows, { category: state.category, vendors: state.vendors, query: state.query });
-    var groups = groupByCategory(filtered, PAYLOAD.categories);
+    var groups = groupByCategory(filtered, PAYLOAD.categories, state.category);
     renderTable(groups, filtered.length, PAYLOAD.rows.length);
   }
 
@@ -569,6 +585,7 @@
     document.getElementById('category-label').textContent = t.categoryLabel;
     document.getElementById('vendor-label').textContent = t.vendorLabel;
     document.getElementById('search-input').setAttribute('placeholder', t.searchPlaceholder);
+    document.getElementById('search-input').setAttribute('aria-label', t.searchPlaceholder.replace('…', ''));
     document.getElementById('col-concept').textContent = t.colConcept;
     document.getElementById('theme-switch').setAttribute('aria-label', t.themeToggleLabel);
     document.getElementById('home-link').setAttribute('aria-label', t.homeLabel);
@@ -588,6 +605,7 @@
       state.lang = btn.getAttribute('data-lang');
       document.querySelectorAll('.lang-btn').forEach(function (b) {
         b.classList.toggle('is-active', b === btn);
+        b.setAttribute('aria-pressed', String(b === btn));
       });
       applyStaticText();
       refresh();
@@ -598,6 +616,7 @@
     chip.addEventListener('click', function () {
       var vendor = chip.getAttribute('data-vendor');
       chip.classList.toggle('is-active');
+      chip.setAttribute('aria-pressed', String(chip.classList.contains('is-active')));
       var idx = state.vendors.indexOf(vendor);
       if (chip.classList.contains('is-active') && idx === -1) {
         state.vendors.push(vendor);
@@ -618,9 +637,26 @@
     refresh();
   });
 
+  // 吸顶层的 top 依赖上方各层的实际高度（随语言、折行、字体加载变化），实时测量写入 CSS 变量
+  function syncStickyOffsets() {
+    var rootStyle = document.documentElement.style;
+    rootStyle.setProperty('--topbar-h', document.querySelector('.topbar').offsetHeight + 'px');
+    rootStyle.setProperty('--filterbar-h', document.querySelector('.filterbar').offsetHeight + 'px');
+    rootStyle.setProperty('--thead-h', document.querySelector('.data-table thead').offsetHeight + 'px');
+  }
+  if (typeof ResizeObserver !== 'undefined') {
+    var stickyObserver = new ResizeObserver(syncStickyOffsets);
+    ['.topbar', '.filterbar', '.data-table thead'].forEach(function (sel) {
+      stickyObserver.observe(document.querySelector(sel));
+    });
+  } else {
+    window.addEventListener('resize', syncStickyOffsets);
+  }
+
   document.documentElement.setAttribute('data-theme', state.theme);
   applyStaticText();
   refresh();
+  syncStickyOffsets();
   </script>
   <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "c8bbed9f276e4d2eae5cef264ab382cd"}'></script><!-- End Cloudflare Web Analytics -->
 </body>

@@ -25,7 +25,9 @@ function main() {
   // 按各类目下产品数量降序排列，并过滤掉没有产品的空分类
   const catCounts = {};
   rows.forEach(function (row) {
-    catCounts[row.category] = (catCounts[row.category] || 0) + 1;
+    row.categories.forEach(function (cat) {
+      catCounts[cat] = (catCounts[cat] || 0) + 1;
+    });
   });
   const categories = buildCategories(raw)
     .filter(function (cat) { return catCounts[cat.name] > 0; })
