@@ -1,9 +1,10 @@
 const fs = require('fs');
 const path = require('path');
-const { buildRows, buildCategories } = require('./lib/transform');
+const { buildRows, applyAliases, buildCategories } = require('./lib/transform');
 
 const ROOT = __dirname;
 const DATA_PATH = path.join(ROOT, 'product-mapping.json');
+const ALIASES_PATH = path.join(ROOT, 'product-aliases.json');
 const TEMPLATE_PATH = path.join(ROOT, 'index.template.html');
 const QUERY_LIB_PATH = path.join(ROOT, 'lib', 'query.js');
 const OUTPUT_PATH = path.join(ROOT, 'index.html');
@@ -21,6 +22,11 @@ function escapeScriptClose(str) {
 function main() {
   const raw = JSON.parse(fs.readFileSync(DATA_PATH, 'utf8'));
   const rows = buildRows(raw);
+
+  const unknownAliases = applyAliases(rows, JSON.parse(fs.readFileSync(ALIASES_PATH, 'utf8')));
+  if (unknownAliases.length) {
+    console.warn('product-aliases.json 中有 ' + unknownAliases.length + ' 个条目找不到对应产品（可能已改名）：\n  ' + unknownAliases.join('\n  '));
+  }
 
   // 按各类目下产品数量降序排列，并过滤掉没有产品的空分类
   const catCounts = {};

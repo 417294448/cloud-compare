@@ -36,7 +36,7 @@ Regenerate after any data update:
 node build-index.js
 ```
 
-The template lives in `index.template.html`; data-flattening logic is in `lib/transform.js`; filter/sort logic is in `lib/query.js`. See `.claude/skills/cloud-product-catalog/SKILL.md` for the full maintenance workflow.
+The template lives in `index.template.html`; data-flattening logic is in `lib/transform.js`; filter/sort logic is in `lib/query.js`. Search abbreviations, former names and Chinese product names (e.g. `EKS`, `QuickSight`, `负载均衡`) are hand-maintained in `product-aliases.json`; the build warns about entries whose product name no longer exists. See `.claude/skills/cloud-product-catalog/SKILL.md` for the full maintenance workflow.
 
 ## International Services
 This section provides a comparison of major international cloud service providers, covering service types such as computing, storage, and networking. [View Detailed Information](cloud-compare-en.md)
