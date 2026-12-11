@@ -580,7 +580,7 @@ DESCRIPTION_CN = {
         "AWS Systems Manager Incident Manager": "缓解并恢复影响 AWS 上托管应用的事件",
         "AWS Telco Network Builder": "自动化部署和管理 AWS 上的电信网络",
         "AWS User Notifications": "统一各 AWS 服务的通知体验",
-        "AWS Well-Architected Agent": "由 AI 驱动的云优化服务",
+        "Well-Architected optimization": "由 AI 驱动的云优化服务",
         "AWS Well-Architected Tool": "审查和改进工作负载",
         "Amazon Data Lifecycle Manager": "自动化管理 Amazon EBS 快照和基于 EBS 的 AMI",
         "Amazon Q Developer in chat applications": "AWS 的 ChatOps",

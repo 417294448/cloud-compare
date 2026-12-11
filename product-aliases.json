@@ -60,7 +60,8 @@
     "Amazon Data Lifecycle Manager": ["DLM"],
     "Amazon Interactive Video Service": ["IVS"],
     "Red Hat OpenShift Service on AWS": ["ROSA"],
-    "Amazon Managed Blockchain": ["AMB"]
+    "Amazon Managed Blockchain": ["AMB"],
+    "Well-Architected optimization": ["Well-Architected Agent"]
   },
   "azure": {
     "Azure Kubernetes Service (AKS)": ["K8s"],

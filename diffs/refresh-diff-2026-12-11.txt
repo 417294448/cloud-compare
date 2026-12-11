@@ -1,0 +1,584 @@
+============================================================
+操作: AWS 产品目录抓取
+文件: products-aws.json
+时间: 2026-12-11T23:01:13
+
+变更摘要:
+  新增产品（1 个）: Well-Architected optimization
+  下线/移除产品（1 个）: AWS Well-Architected Agent
+  抓取日期: 2026-12-07 -> 2026-12-11
+--- products-aws.json
++++ products-aws.json
+@@ -1,7 +1,7 @@
+ {
+   "source": "https://docs.aws.amazon.com/",
+   "module": "Product guides & references",
+-  "fetchedAt": "2026-12-07",
++  "fetchedAt": "2026-12-11",
+   "totalProducts": 319,
+   "products": [
+     {
+@@ -2673,229 +2673,229 @@
+       "id": "WAVE"
+     },
+     {
+-      "name": "AWS Well-Architected Agent",
++      "name": "AWS Well-Architected Tool",
++      "categories": [
++        "Management & Governance"
++      ],
++      "description": "Review and improve your workloads",
++      "link": "https://docs.aws.amazon.com/wellarchitected/",
++      "id": "WAT"
++    },
++    {
++      "name": "AWS Wickr",
++      "categories": [
++        "Business Applications"
++      ],
++      "description": "Protect enterprise communications with end-to-end encryption",
++      "link": "https://docs.aws.amazon.com/wickr/",
++      "id": "wickr"
++    },
++    {
++      "name": "AWS X-Ray",
++      "categories": [
++        "Developer Tools"
++      ],
++      "description": "Analyze and debug your applications",
++      "link": "https://docs.aws.amazon.com/xray/",
++      "id": "xray"
++    },
++    {
++      "name": "Claude Platform on AWS",
++      "categories": [
++        "Machine Learning"
++      ],
++      "description": "Access the native Anthropic platform with AWS billing and security",
++      "link": "https://docs.aws.amazon.com/claude-platform/",
++      "id": "ClaudePlatformonAWS"
++    },
++    {
++      "name": "EC2 Image Builder",
++      "categories": [
++        "Compute"
++      ],
++      "description": "Automate lifecycle management of \"golden\" server images",
++      "link": "https://docs.aws.amazon.com/imagebuilder/",
++      "id": "IB"
++    },
++    {
++      "name": "Elastic Load Balancing",
++      "categories": [
++        "Networking & Content Delivery"
++      ],
++      "description": "Distribute incoming traffic across multiple targets",
++      "link": "https://docs.aws.amazon.com/elasticloadbalancing/",
++      "id": "elb"
++    },
++    {
++      "name": "FreeRTOS",
++      "categories": [
++        "Internet of Things (IoT)"
++      ],
++      "description": "Real-time operating system for microcontrollers",
++      "link": "https://docs.aws.amazon.com/freertos/",
++      "id": "freertosota"
++    },
++    {
++      "name": "Kiro",
++      "categories": [
++        "Developer Tools"
++      ],
++      "description": "AI coding with spec-driven development",
++      "link": "https://kiro.dev/docs/",
++      "id": null
++    },
++    {
++      "name": "Oracle Database@AWS",
++      "categories": [
++        "Database"
++      ],
++      "description": "Access Oracle Exadata infrastructure managed by OCI inside AWS data centers",
++      "link": "https://docs.aws.amazon.com/odb/",
++      "id": "odb"
++    },
++    {
++      "name": "Porting Assistant for .NET",
++      "categories": [
++        "Developer Tools"
++      ],
++      "description": "Port Microsoft .NET Framework applications to .NET Core",
++      "link": "https://docs.aws.amazon.com/portingassistant/",
++      "id": "EC"
++    },
++    {
++      "name": "Red Hat OpenShift Service on AWS",
++      "categories": [
++        "Containers"
++      ],
++      "description": "Managed OpenShift in the cloud",
++      "link": "https://docs.aws.amazon.com/rosa/",
++      "id": "rosa"
++    },
++    {
++      "name": "Research and Engineering Studio on AWS",
++      "categories": [
++        "Compute HPC"
++      ],
++      "description": "Create and manage portals for research collaboration",
++      "link": "https://docs.aws.amazon.com/res/",
++      "id": null
++    },
++    {
++      "name": "Savings Plans",
++      "categories": [
++        "Cloud Financial Management"
++      ],
++      "description": "Save on compute usage with flexible pricing",
++      "link": "https://docs.aws.amazon.com/savingsplans/",
++      "id": "savings-plans"
++    },
++    {
++      "name": "SDK for Rust",
++      "categories": [
++        "Developer Tools"
++      ],
++      "description": "Develop applications with Rust-specific APIs and libraries",
++      "link": "https://docs.aws.amazon.com/sdk-for-rust/",
++      "id": null
++    },
++    {
++      "name": "SDK for SAP ABAP",
++      "categories": [
++        "Developer Tools"
++      ],
++      "description": "Develop applications with a client library of modules",
++      "link": "https://docs.aws.amazon.com/sdk-for-sapabap/",
++      "id": "abap-sdk"
++    },
++    {
++      "name": "SDK for Swift",
++      "categories": [
++        "Developer Tools"
++      ],
++      "description": "Develop applications with Swift-specific APIs and libraries",
++      "link": "https://docs.aws.amazon.com/sdk-for-swift/",
++      "id": null
++    },
++    {
++      "name": "SDKs and Tools Reference Guide",
++      "categories": [
++        "Developer Tools"
++      ],
++      "description": "Find information applicable to multiple SDKs and tools",
++      "link": "https://docs.aws.amazon.com/sdkref/latest/guide/overview.html",
++      "id": null
++    },
++    {
++      "name": "Security Documentation",
++      "categories": [
++        "Security, Identity, & Compliance"
++      ],
++      "description": "Security documentation by category",
++      "link": "https://docs.aws.amazon.com/security/",
++      "id": null
++    },
++    {
++      "name": "Service Quotas",
++      "categories": [
++        "Management & Governance"
++      ],
++      "description": "View and manage your AWS workload quotas easily and at scale",
++      "link": "https://docs.aws.amazon.com/servicequotas/",
++      "id": "servicequotas"
++    },
++    {
++      "name": "Service Quotas reference",
++      "categories": [
++        "General Reference"
++      ],
++      "description": "View the AWS workload quotas for AWS services",
++      "link": "https://docs.aws.amazon.com/general/latest/gr/aws_service_limits.html",
++      "id": null
++    },
++    {
++      "name": "Tag Editor",
++      "categories": [
++        "Management & Governance"
++      ],
++      "description": "Add, edit, or delete tags on multiple AWS resources",
++      "link": "https://docs.aws.amazon.com/ARG/",
++      "id": null
++    },
++    {
++      "name": "Tagging AWS Resources",
++      "categories": [
++        "General Reference"
++      ],
++      "description": "Assign metadata to your AWS resources in the form of tags",
++      "link": "https://docs.aws.amazon.com/tag-editor/latest/userguide/tagging.html",
++      "id": null
++    },
++    {
++      "name": "Toolkit for .NET Refactoring",
++      "categories": [
++        "Developer Tools"
++      ],
++      "description": "Reduce time and effort to refactor legacy .NET apps for AWS Cloud",
++      "link": "https://docs.aws.amazon.com/tk-dotnet-refactoring/",
++      "id": null
++    },
++    {
++      "name": "Toolkit for Visual Studio",
++      "categories": [
++        "Developer Tools"
++      ],
++      "description": "Plugin for the Visual Studio integrated development environment (IDE)",
++      "link": "https://docs.aws.amazon.com/aws-toolkit-visual-studio/",
++      "id": "TVS"
++    },
++    {
++      "name": "Well-Architected optimization",
+       "categories": [
+         "Management & Governance"
+       ],
+       "description": "AI-powered cloud optimization service",
+       "link": "https://docs.aws.amazon.com/wellarchitected/",
+       "id": "gaudi-coin"
+-    },
+-    {
+-      "name": "AWS Well-Architected Tool",
+-      "categories": [
+-        "Management & Governance"
+-      ],
+-      "description": "Review and improve your workloads",
+-      "link": "https://docs.aws.amazon.com/wellarchitected/",
+-      "id": "WAT"
+-    },
+-    {
+-      "name": "AWS Wickr",
+-      "categories": [
+-        "Business Applications"
+-      ],
+-      "description": "Protect enterprise communications with end-to-end encryption",
+-      "link": "https://docs.aws.amazon.com/wickr/",
+-      "id": "wickr"
+-    },
+-    {
+-      "name": "AWS X-Ray",
+-      "categories": [
+-        "Developer Tools"
+-      ],
+-      "description": "Analyze and debug your applications",
+-      "link": "https://docs.aws.amazon.com/xray/",
+-      "id": "xray"
+-    },
+-    {
+-      "name": "Claude Platform on AWS",
+-      "categories": [
+-        "Machine Learning"
+-      ],
+-      "description": "Access the native Anthropic platform with AWS billing and security",
+-      "link": "https://docs.aws.amazon.com/claude-platform/",
+-      "id": "ClaudePlatformonAWS"
+-    },
+-    {
+-      "name": "EC2 Image Builder",
+-      "categories": [
+-        "Compute"
+-      ],
+-      "description": "Automate lifecycle management of \"golden\" server images",
+-      "link": "https://docs.aws.amazon.com/imagebuilder/",
+-      "id": "IB"
+-    },
+-    {
+-      "name": "Elastic Load Balancing",
+-      "categories": [
+-        "Networking & Content Delivery"
+-      ],
+-      "description": "Distribute incoming traffic across multiple targets",
+-      "link": "https://docs.aws.amazon.com/elasticloadbalancing/",
+-      "id": "elb"
+-    },
+-    {
+-      "name": "FreeRTOS",
+-      "categories": [
+-        "Internet of Things (IoT)"
+-      ],
+-      "description": "Real-time operating system for microcontrollers",
+-      "link": "https://docs.aws.amazon.com/freertos/",
+-      "id": "freertosota"
+-    },
+-    {
+-      "name": "Kiro",
+-      "categories": [
+-        "Developer Tools"
+-      ],
+-      "description": "AI coding with spec-driven development",
+-      "link": "https://kiro.dev/docs/",
+-      "id": null
+-    },
+-    {
+-      "name": "Oracle Database@AWS",
+-      "categories": [
+-        "Database"
+-      ],
+-      "description": "Access Oracle Exadata infrastructure managed by OCI inside AWS data centers",
+-      "link": "https://docs.aws.amazon.com/odb/",
+-      "id": "odb"
+-    },
+-    {
+-      "name": "Porting Assistant for .NET",
+-      "categories": [
+-        "Developer Tools"
+-      ],
+-      "description": "Port Microsoft .NET Framework applications to .NET Core",
+-      "link": "https://docs.aws.amazon.com/portingassistant/",
+-      "id": "EC"
+-    },
+-    {
+-      "name": "Red Hat OpenShift Service on AWS",
+-      "categories": [
+-        "Containers"
+-      ],
+-      "description": "Managed OpenShift in the cloud",
+-      "link": "https://docs.aws.amazon.com/rosa/",
+-      "id": "rosa"
+-    },
+-    {
+-      "name": "Research and Engineering Studio on AWS",
+-      "categories": [
+-        "Compute HPC"
+-      ],
+-      "description": "Create and manage portals for research collaboration",
+-      "link": "https://docs.aws.amazon.com/res/",
+-      "id": null
+-    },
+-    {
+-      "name": "Savings Plans",
+-      "categories": [
+-        "Cloud Financial Management"
+-      ],
+-      "description": "Save on compute usage with flexible pricing",
+-      "link": "https://docs.aws.amazon.com/savingsplans/",
+-      "id": "savings-plans"
+-    },
+-    {
+-      "name": "SDK for Rust",
+-      "categories": [
+-        "Developer Tools"
+-      ],
+-      "description": "Develop applications with Rust-specific APIs and libraries",
+-      "link": "https://docs.aws.amazon.com/sdk-for-rust/",
+-      "id": null
+-    },
+-    {
+-      "name": "SDK for SAP ABAP",
+-      "categories": [
+-        "Developer Tools"
+-      ],
+-      "description": "Develop applications with a client library of modules",
+-      "link": "https://docs.aws.amazon.com/sdk-for-sapabap/",
+-      "id": "abap-sdk"
+-    },
+-    {
+-      "name": "SDK for Swift",
+-      "categories": [
+-        "Developer Tools"
+-      ],
+-      "description": "Develop applications with Swift-specific APIs and libraries",
+-      "link": "https://docs.aws.amazon.com/sdk-for-swift/",
+-      "id": null
+-    },
+-    {
+-      "name": "SDKs and Tools Reference Guide",
+-      "categories": [
+-        "Developer Tools"
+-      ],
+-      "description": "Find information applicable to multiple SDKs and tools",
+-      "link": "https://docs.aws.amazon.com/sdkref/latest/guide/overview.html",
+-      "id": null
+-    },
+-    {
+-      "name": "Security Documentation",
+-      "categories": [
+-        "Security, Identity, & Compliance"
+-      ],
+-      "description": "Security documentation by category",
+-      "link": "https://docs.aws.amazon.com/security/",
+-      "id": null
+-    },
+-    {
+-      "name": "Service Quotas",
+-      "categories": [
+-        "Management & Governance"
+-      ],
+-      "description": "View and manage your AWS workload quotas easily and at scale",
+-      "link": "https://docs.aws.amazon.com/servicequotas/",
+-      "id": "servicequotas"
+-    },
+-    {
+-      "name": "Service Quotas reference",
+-      "categories": [
+-        "General Reference"
+-      ],
+-      "description": "View the AWS workload quotas for AWS services",
+-      "link": "https://docs.aws.amazon.com/general/latest/gr/aws_service_limits.html",
+-      "id": null
+-    },
+-    {
+-      "name": "Tag Editor",
+-      "categories": [
+-        "Management & Governance"
+-      ],
+-      "description": "Add, edit, or delete tags on multiple AWS resources",
+-      "link": "https://docs.aws.amazon.com/ARG/",
+-      "id": null
+-    },
+-    {
+-      "name": "Tagging AWS Resources",
+-      "categories": [
+-        "General Reference"
+-      ],
+-      "description": "Assign metadata to your AWS resources in the form of tags",
+-      "link": "https://docs.aws.amazon.com/tag-editor/latest/userguide/tagging.html",
+-      "id": null
+-    },
+-    {
+-      "name": "Toolkit for .NET Refactoring",
+-      "categories": [
+-        "Developer Tools"
+-      ],
+-      "description": "Reduce time and effort to refactor legacy .NET apps for AWS Cloud",
+-      "link": "https://docs.aws.amazon.com/tk-dotnet-refactoring/",
+-      "id": null
+-    },
+-    {
+-      "name": "Toolkit for Visual Studio",
+-      "categories": [
+-        "Developer Tools"
+-      ],
+-      "description": "Plugin for the Visual Studio integrated development environment (IDE)",
+-      "link": "https://docs.aws.amazon.com/aws-toolkit-visual-studio/",
+-      "id": "TVS"
+     }
+   ]
+ }
+
+============================================================
+操作: Azure 产品目录抓取
+文件: products-azure.json
+时间: 2026-12-11T23:01:42
+
+变更摘要:
+  抓取日期: 2026-12-07 -> 2026-12-11
+--- products-azure.json
++++ products-azure.json
+@@ -1,7 +1,7 @@
+ {
+   "source": "https://azure.microsoft.com/en-us/products",
+   "module": "Browse all Azure products (by category)",
+-  "fetchedAt": "2026-12-07",
++  "fetchedAt": "2026-12-11",
+   "totalProducts": 203,
+   "products": [
+     {
+
+============================================================
+操作: 阿里云产品目录抓取
+文件: products-alibabacloud.json
+时间: 2026-12-11T23:02:27
+
+变更摘要:
+  抓取日期: 2026-12-07 -> 2026-12-11
+--- products-alibabacloud.json
++++ products-alibabacloud.json
+@@ -1,7 +1,7 @@
+ {
+   "source": "https://www.alibabacloud.com/en/product",
+   "module": "Alibaba Cloud product catalog",
+-  "fetchedAt": "2026-12-07",
++  "fetchedAt": "2026-12-11",
+   "totalProducts": 165,
+   "products": [
+     {
+
+============================================================
+操作: 跨云产品映射重建
+文件: product-mapping.json
+时间: 2026-12-11T23:03:44
+
+变更摘要:
+  生成时间: 2026-12-07 -> 2026-12-11
+--- product-mapping.json
++++ product-mapping.json
+@@ -1,6 +1,6 @@
+ {
+   "taxonomy": "aws",
+-  "generatedAt": "2026-12-07",
++  "generatedAt": "2026-12-11",
+   "pilotCategories": [
+     "AWS Management Console",
+     "Analytics",
+@@ -14233,29 +14233,6 @@
+             "notes-cn": "尚未找到确认的跨云对应产品。"
+           },
+           {
+-            "id": "unmapped-aws-aws-well-architected-agent",
+-            "category": "Management & Governance",
+-            "category-cn": "管理与治理",
+-            "name": "AWS Well-Architected Agent",
+-            "name-cn": "",
+-            "confidence": "none",
+-            "products": {
+-              "aws": [
+-                {
+-                  "name": "AWS Well-Architected Agent",
+-                  "link": "https://docs.aws.amazon.com/wellarchitected/",
+-                  "description": "AI-powered cloud optimization service",
+-                  "description-cn": "由 AI 驱动的云优化服务"
+-                }
+-              ],
+-              "azure": [],
+-              "gcp": [],
+-              "alibaba": []
+-            },
+-            "notes": "No confirmed cross-cloud counterpart found yet.",
+-            "notes-cn": "尚未找到确认的跨云对应产品。"
+-          },
+-          {
+             "id": "unmapped-aws-aws-well-architected-tool",
+             "category": "Management & Governance",
+             "category-cn": "管理与治理",
+@@ -14361,6 +14338,29 @@
+                   "link": "https://docs.aws.amazon.com/ARG/",
+                   "description": "Add, edit, or delete tags on multiple AWS resources",
+                   "description-cn": "批量添加、编辑或删除 AWS 资源标签"
++                }
++              ],
++              "azure": [],
++              "gcp": [],
++              "alibaba": []
++            },
++            "notes": "No confirmed cross-cloud counterpart found yet.",
++            "notes-cn": "尚未找到确认的跨云对应产品。"
++          },
++          {
++            "id": "unmapped-aws-well-architected-optimization",
++            "category": "Management & Governance",
++            "category-cn": "管理与治理",
++            "name": "Well-Architected optimization",
++            "name-cn": "",
++            "confidence": "none",
++            "products": {
++              "aws": [
++                {
++                  "name": "Well-Architected optimization",
++                  "link": "https://docs.aws.amazon.com/wellarchitected/",
++                  "description": "AI-powered cloud optimization service",
++                  "description-cn": "由 AI 驱动的云优化服务"
+                 }
+               ],
+               "azure": [],
+
