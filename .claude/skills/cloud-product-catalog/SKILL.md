@@ -24,7 +24,7 @@ description: 抓取各大云厂商（AWS、Azure、GCP、阿里云等）官方�
 | Azure | ✅ 已实现 | `scripts/fetch_azure_products.py` | `products-azure.json`（仓库根目录） |
 | GCP | ✅ 已实现 | `scripts/fetch_gcp_products.py` | `products-gcp.json`（仓库根目录） |
 | 阿里云 | ✅ 已实现 | `scripts/fetch_alibabacloud_products.py` | `products-alibabacloud.json`（仓库根目录） |
-| 跨云产品映射 | ✅ 已实现（覆盖 AWS 全部 30 个分类 + 阿里云 13 个一级分类，214 个映射分组；category 已归一为 35 个 canonical 主名） | `scripts/build_mapping.py` | `product-mapping.json`（仓库根目录） |
+| 跨云产品映射 | ✅ 已实现（覆盖 AWS 全部 30 个分类 + 阿里云 16 个一级分类，215 个映射分组；category 已归一为 35 个 canonical 主名） | `scripts/build_mapping.py` | `product-mapping.json`（仓库根目录） |
 | 查询页面 | ✅ 已实现 | `build-index.js`（仓库根目录） | `index.html`（仓库根目录） |
 | 搜索别名 | ✅ 已实现（手工维护） | `product-aliases.json`（仓库根目录） | 构建时并入 `index.html` |
 | 完整性校验 | ✅ 已实现 | `scripts/check_completeness.py` | 命令行报告 |
@@ -90,7 +90,7 @@ python .claude/skills/cloud-product-catalog/scripts/fetch_gcp_products.py
 
 会请求 `https://docs.cloud.google.com/` 首页内嵌的 `<devsite-catalog>`
 产品目录组件所调用的后端接口（用官方 `docType:Product` 过滤），输出
-`products-gcp.json`，213 个产品、14 个分类。
+`products-gcp.json`，219 个产品、14 个分类。
 
 这是 GCP 抓取的第三版实现，前两版都踩过坑后放弃了：第一版抓
 `cloud.google.com/products` 营销页的"Browse by category"模块，覆盖不全
@@ -118,51 +118,41 @@ python .claude/skills/cloud-product-catalog/scripts/fetch_alibabacloud_products.
 ```
 
 会请求 `https://www.alibabacloud.com/en/product`（阿里云国际站产品列表页），
-解析出全部产品，输出 `products-alibabacloud.json`（165 个产品，13 个分类）。
+解析出全部产品，输出 `products-alibabacloud.json`（182 个产品，16 个一级分类）。
 
 **实现要点**（改动脚本前务必先理解，否则容易被反爬拦下）：
 
 1. **反爬惩罚页**：这个 URL 直接 `curl` 会被阿里云风控拦下，返回一个只有
-   `<punish-component />` 的 SPA 骨架页（约 92KB），看不到任何真实数据。
-   必须同时满足两个条件才能拿到正常页面（约 180KB）：
-   - 带完整的浏览器请求头（User-Agent、Accept、Accept-Language、
-     Accept-Encoding、Referer、Sec-Fetch-* 等），缺关键字段会被识别成爬虫；
-   - 跟随 302 重定向到 `?_p_lc=1` 这个带参数的 URL（urllib 默认会跟）。
+   `<punish-component />` 的 SPA 骨架页，看不到任何真实数据。必须带完整的
+   浏览器请求头（User-Agent、Accept、Accept-Language、Referer、Sec-Fetch-*
+   等），并跟随 302 重定向到 `?_p_lc=1` 这个带参数的 URL（urllib 默认会跟）。
    拿到正常页面后，`<title>` 应该是 "Alibaba Cloud Products and Cloud
-   Computing Services"，如果不是说明被风控了。
+   Computing Services"，如果不是说明被风控了。请求头用 gzip/deflate 即可，
+   不需要额外依赖 brotli。
 
-2. **数据不在 DOM 里**：正常页面里的产品数据不是渲染后的 DOM，而是整份
-   配置以 HTML 转义的 JSON 形式塞在一个
-   `<div class="J_tb_lazyload render-container-data" data-data="...">`
-   的属性里。需要先正则取出 `data-data` 的值，再做 HTML 实体反转义
-   （`&quot;` → `"` 等），最后 `json.loads` 解析。
+2. **2026-12 改版后的页面结构**：产品列表从原来的 `data-data` 配置 JSON
+   改成了服务端渲染的 DOM 结构，每个产品卡片在：
+   ```
+   <section class="..._category">
+     <h3 class="..._categoryTitle">Computing ...</h3>
+     <section class="..._group">
+       <h4 class="..._groupTitle">Cloud Server</h4>
+       <a class="..._productCard" href=".../product/ecs">
+         <h5 class="..._productTitle">Elastic Compute Service (ECS)</h5>
+         <p class="..._productDescription">...</p>
+       </a>
+     </section>
+   </section>
+   ```
+   类名带构建时生成的哈希前缀（如 `_96383ce..._categoryTitle`），脚本只
+   匹配下划线后的语义后缀。一级分类和二级分组名都收进 `categories` 数组；
+   `Apsara Stack` 分类下没有二级分组标题，此时只记一级分类。
 
-3. **JSON 结构**：解析出来的是 `{nav, content, ...}`，产品实际在
-   `content[].productCard[].cardList[]` 里，一级分类在 `FirstLevelHead`，
-   二级分类在 `cardTitle`，两个都收进 `categories` 数组。
+3. **URL 归一化与合并**：产品链接统一去掉 `/en/product/` 前缀、`?_p_lc=1`
+   查询参数和尾部斜杠；同一产品挂在多个分类下时按产品名合并，`categories`
+   存成数组——和 AWS/Azure/GCP 脚本的处理方式一致。
 
-4. **URL 两种格式**：`url` 字段混合了相对路径（`product/ecs`）和绝对路径
-   （`https://www.alibabacloud.com/product/polardb`），脚本统一补全为绝对路径。
-
-5. **教育培训条目过滤**：原页面混了 25 条 ACA/ACP/ACE 认证培训课程
-   （"ACA Big Data Certification"、"Alibaba Cloud Certification Course - ..."
-   等），它们链接到 `edu.alibabacloud.com` 教育站点而不是产品页，跨云映射
-   用不上。脚本按域名（`https://edu.alibabacloud.com/`）整体过滤——比按
-   名称关键词稳定，阿里云新出认证课程时不会被漏掉。过滤后 "Alibaba Cloud
-   Academy" 一级分类整体为空，最终剩 13 个真实产品分类。
-
-6. **data-data 之外的产品**：那份配置 JSON 只是"重点推荐产品"的策划清单，
-   并不全——像 Model Studio 只出现在页脚的 `<a href=".../product/modelstudio">`
-   导航链接里，配置数据中没有。脚本在解析完 data-data 后，会再扫一遍全页
-   `<a href=".../product/xxx">` 链接，把配置之外的产品补进来（排除教育站点、
-   分类入口页、锚文本=分类名的导航链接）。补充的产品简介从各自产品页的
-   `<meta name="description">` 抓取；分类因产品页不暴露归属，默认
-   `["Uncategorized"]`，已知明确归属的用脚本顶部的 `CATEGORY_OVERRIDES`
-   手动指定（如 Model Studio → Artificial Intelligence）。注意 DashVector
-   这类产品虽有独立产品页，但根本没出现在列表页 HTML 里，仍抓不到——
-   要覆盖这类长尾产品需另换数据源（sitemap / 帮助文档产品列表），尚未实现。
-
-只用 Python 标准库（`urllib`、`re`、`html`、`json`），不依赖第三方包。
+只用 Python 标准库（`urllib`、`re`、`html`、`json`、`gzip`），不依赖第三方包。
 
 ## 统一输出 Schema
 
@@ -292,7 +282,7 @@ unmapped 其实都属于后者，容易让人误以为漏了很多，所以拆�
 官方名，`name-cn` 故意留空，中文模式下概念列照样显示英文官方名，页面靠
 "未映射 · 仅 <厂商>"标识说明这一点——不要为了"补全翻译"去填这个字段。
 
-目前已覆盖 AWS 全部 30 个原生分类 + 阿里云 13 个一级分类，共 214 个映射
+目前已覆盖 AWS 全部 30 个原生分类 + 阿里云 16 个一级分类，共 215 个映射
 分组。后续若厂商新增产品/分类，按"扩展指南：跨云产品映射"一节的流程在
 `GROUPS` 里追加条目即可，不用改脚本逻辑。
 
@@ -304,8 +294,8 @@ Learning" vs Azure "AI + machine learning" vs GCP "AI and ML" vs 阿里云
 上的分类里的产品会以单厂商条目的形式出现在 `unmapped.<category>.<vendor>.
 trulyUnmapped` 里，不会因为还没写分组就从文件里消失。这批兜底条目不强制
 要求中文翻译（`GROUPS` 里精心配对的产品翻译要求不变）。跑过验证：四份
-`products-*.json` 里合计 890 个产品（AWS 308 + Azure 204 + GCP 213 +
-阿里云 165），全部能在 `product-mapping.json` 里查到，0 缺失。
+`products-*.json` 里合计 922 个产品（AWS 318 + Azure 203 + GCP 219 +
+阿里云 182），全部能在 `product-mapping.json` 里查到，0 缺失。
 
 仓库根目录下的 `cloud-compare-en-new.md` 是一份人工维护、覆盖更全（还有
 OCI/阿里云/IBM Cloud）的多云产品对照表，新增分组前先去那份文档里查一下
@@ -351,7 +341,7 @@ OCI/阿里云/IBM Cloud）的多云产品对照表，新增分组前先去那份
    - **新出现的分类**：如果新分类没被 `CATEGORY_CANONICAL` 覆盖到，
      会污染 `allCategories`，需要补一条归一规则。
    - **永远以当前 GROUPS 为基础做局部追加/修改**，不要因为一次更新
-     就把现有 214 个 GROUP 全部推翻重配——既浪费已积累的人工判断，
+     就把现有 215 个 GROUP 全部推翻重配——既浪费已积累的人工判断，
      也会让 git diff 完全不可读。
 
 4. **重新生成 + 校验**：

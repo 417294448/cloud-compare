@@ -97,9 +97,11 @@ check_completeness 会确认现有页面仍同步），**有变化才重建页�
   - 映射里的 `notes` 是写给维护者的，不要直接展示给用户。
   - 改颜色要保证 WCAG AA 对比度（≥4.5:1）；不引入中文 webfont，字体非阻塞加载；
     切换类按钮带 `aria-pressed`。
-- **阿里云抓取要点**：需带完整浏览器请求头（否则被风控返回 punish 页）；产品数据
-  在 `<div class="render-container-data" data-data="...">` 的转义 JSON 里，脚本还会
-  补扫全页 `<a href=".../product/xxx">` 链接抓配置之外的产品（如 Model Studio）。
+- **阿里云抓取要点**：需带完整浏览器请求头（否则被风控返回 punish 页）；
+  2026-12 改版后产品列表为服务端渲染 DOM（`_category` → `_categoryTitle` →
+  `_groupTitle` → `_productCard` → `_productTitle` / `_productDescription`，
+  类名带哈希前缀，按语义后缀匹配），不再使用旧的 `render-container-data`
+  data-data JSON。
 
 ## 参考文档（按需查阅）
 

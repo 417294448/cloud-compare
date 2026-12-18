@@ -1,63 +1,117 @@
 {
   "source": "https://www.alibabacloud.com/en/product",
   "module": "Alibaba Cloud product catalog",
-  "fetchedAt": "2026-12-11",
-  "totalProducts": 165,
+  "fetchedAt": "2026-12-18",
+  "totalProducts": 182,
   "products": [
-    {
-      "name": "ACK One",
-      "categories": [
-        "Container & Middleware",
-        "Container"
-      ],
-      "description": "Provides a control plane to allow users to manage Kubernetes clusters that run based on different infrastructure resources",
-      "link": "https://www.alibabacloud.com/product/ack-one",
-      "id": "ack-one"
-    },
     {
       "name": "ActionTrail",
       "categories": [
-        "Security",
-        "Cloud Security",
-        "Developer Services",
-        "Corporate IT Governance"
+        "Migration & O&M Management",
+        "Cloud Management"
       ],
       "description": "Maintain security and compliance",
       "link": "https://www.alibabacloud.com/product/actiontrail",
       "id": "actiontrail"
     },
     {
-      "name": "AIRec",
+      "name": "Agent Sandbox",
       "categories": [
-        "Analytics",
-        "Intelligent Search and Recommendation"
+        "AI and Agents",
+        "Agent Development and Services",
+        "Computing",
+        "Sandbox"
       ],
-      "description": "A high-quality personalized recommendation service for your applications",
-      "link": "https://www.alibabacloud.com/product/airec",
-      "id": "airec"
+      "description": "Secure, isolated runtime for AI agents",
+      "link": "https://www.alibabacloud.com/product/sandbox",
+      "id": "sandbox"
     },
     {
-      "name": "Alibaba Cloud CDN",
+      "name": "AgentCore",
       "categories": [
-        "Networking & CDN",
-        "CDN and Edge"
+        "AI and Agents",
+        "Agent Development and Services"
       ],
-      "description": "Speed up file distribution to end-users",
-      "link": "https://www.alibabacloud.com/product/content-delivery-network",
-      "id": "content-delivery-network"
+      "description": "Orchestrate, secure, and optimize every AI agent on a unified platform.",
+      "link": "https://www.alibabacloud.com/product/agentcore",
+      "id": "agentcore"
     },
     {
-      "name": "Alibaba Cloud DNS",
+      "name": "Agentic Cloud Governance Center (ACGC)",
       "categories": [
-        "Enterprise Applications & Cloud Communication",
-        "Domains & Website"
+        "Migration & O&M Management",
+        "Cloud Management"
+      ],
+      "description": "Set up and manage an Alibaba Cloud multi-account environment in one-stop mode",
+      "link": "https://www.alibabacloud.com/product/cloud_governance_center",
+      "id": "cloud_governance_center"
+    },
+    {
+      "name": "Agentic Operations Platform STAROps",
+      "categories": [
+        "AI and Agents",
+        "Agent Applications and Digital Workers",
+        "Migration & O&M Management",
+        "O&M and Monitoring"
+      ],
+      "description": "From reactive to autonomous, ensuring 24/7 business continuity and stability",
+      "link": "https://www.alibabacloud.com/product/starops",
+      "id": "starops"
+    },
+    {
+      "name": "AgentLoop",
+      "categories": [
+        "AI and Agents",
+        "Agent Development and Services",
+        "Middleware",
+        "Applications Integration"
+      ],
+      "description": "An agent self-evolution platform that makes your agents smarter and more attuned to users.",
+      "link": "https://www.alibabacloud.com/product/agentloop",
+      "id": "agentloop"
+    },
+    {
+      "name": "AI Guardrails",
+      "categories": [
+        "Security",
+        "AI Security"
+      ],
+      "description": "Provide multimodal moderation and protection services for AI applications and UGC content",
+      "link": "https://www.alibabacloud.com/product/content-moderation",
+      "id": "content-moderation"
+    },
+    {
+      "name": "AI-Native Database Service (AIDBS)",
+      "categories": [
+        "Database",
+        "AI-Native Database"
+      ],
+      "description": "All-in-one platform for building enterprise-grade, data-centric AI Agents",
+      "link": "https://www.alibabacloud.com/product/ai-native-database-service",
+      "id": "ai-native-database-service"
+    },
+    {
+      "name": "Alibaba Cloud DevOps",
+      "categories": [
+        "Developer Tools",
+        "Apsara DevOps"
+      ],
+      "description": "Alibaba Cloud DevOps for the Cloud-Native Era",
+      "link": "https://www.alibabacloud.com/product/devops",
+      "id": "devops"
+    },
+    {
+      "name": "Alibaba Cloud DNS (DNS)",
+      "categories": [
+        "Domain Names and Websites",
+        "Domain Names and ICP Filing Services"
       ],
       "description": "Manage your DNS settings",
       "link": "https://www.alibabacloud.com/product/dns",
       "id": "dns"
     },
     {
-      "name": "Alibaba Cloud PrivateZone",
+      "name": "Alibaba Cloud DNS PrivateZone",
       "categories": [
         "Networking & CDN",
         "Cloud Network"
@@ -67,104 +121,50 @@
       "id": "private-zone"
     },
     {
-      "name": "Alibaba Cloud Service Mesh",
+      "name": "Alibaba Cloud Linux",
       "categories": [
-        "Elastic Computing",
-        "Container Service",
-        "Container & Middleware",
-        "Container"
+        "Computing",
+        "Operating System"
       ],
-      "description": "Unified traffic management for microservices across multiple clusters",
-      "link": "https://www.alibabacloud.com/product/servicemesh",
-      "id": "servicemesh"
+      "description": "Provides a stable, reliable, and high-performance environment for your applications.",
+      "link": "https://www.alibabacloud.com/product/alibaba-cloud-linux-2",
+      "id": "alibaba-cloud-linux-2"
     },
     {
-      "name": "Alibaba Cloud ZStack",
+      "name": "Alibaba Cloud Model Studio",
       "categories": [
-        "Hybrid Cloud",
-        "Private Cloud"
+        "AI and Agents",
+        "Model Services"
       ],
-      "description": "A next-generation open-source hybrid cloud solution",
-      "link": "https://www.alibabacloud.com/product/zstack",
-      "id": "zstack"
-    },
-    {
-      "name": "Alibaba eKYC",
-      "categories": [
-        "Enterprise Applications & Cloud Communication",
-        "Application Services"
-      ],
-      "description": "Quickly deploy a custom eKYC solution to meet delivery requirements",
-      "link": "https://www.alibabacloud.com/product/ekyc",
-      "id": "ekyc"
+      "description": "Supercharge your AI journey effortlessly with industry-leading GenAI models",
+      "link": "https://www.alibabacloud.com/product/modelstudio",
+      "id": "modelstudio"
     },
     {
       "name": "Alibaba Mail",
       "categories": [
-        "Enterprise Applications & Cloud Communication",
-        "Corporate Office Collaboration"
+        "Enterprise Services & Cloud Communication",
+        "Enterprise Collaboration"
       ],
       "description": "A public cloud-based email service",
       "link": "https://www.alibabacloud.com/product/alibaba-mail",
       "id": "alibaba-mail"
     },
     {
-      "name": "AlibabaMQ for Apache RocketMQ",
-      "categories": [
-        "Container & Middleware",
-        "Message Queue"
-      ],
-      "description": "A distributed message queue service",
-      "link": "https://www.alibabacloud.com/product/mq",
-      "id": "mq"
-    },
-    {
-      "name": "AliwareMQ for IoT",
-      "categories": [
-        "Container & Middleware",
-        "Message Queue"
-      ],
-      "description": "Message service for IoT and mobile devices",
-      "link": "https://www.alibabacloud.com/product/mqtt",
-      "id": "mqtt"
-    },
-    {
-      "name": "AnalyticDB for MySQL",
+      "name": "AnalyticDB",
       "categories": [
         "Database",
         "Data Warehouse"
       ],
-      "description": "An optimized real-time data warehouse",
-      "link": "https://www.alibabacloud.com/product/analyticdb-for-mysql",
-      "id": "analyticdb-for-mysql"
-    },
-    {
-      "name": "AnalyticDB for PostgreSQL",
-      "categories": [
-        "Database",
-        "Data Warehouse"
-      ],
-      "description": "An online warehousing service",
-      "link": "https://www.alibabacloud.com/product/hybriddb-postgresql",
-      "id": "hybriddb-postgresql"
-    },
-    {
-      "name": "Anti-Bot Service",
-      "categories": [
-        "Security",
-        "Business Security"
-      ],
-      "description": "Bot defense reduces automated attacks",
-      "link": "https://www.alibabacloud.com/products/antibot",
-      "id": "antibot"
+      "description": "Real-time MySQL, PostgreSQL-compatible data warehouse with seamless AI integration capabilities",
+      "link": "https://www.alibabacloud.com/product/analyticdb",
+      "id": "analyticdb"
     },
     {
       "name": "Anti-DDoS",
       "categories": [
         "Security",
-        "Cloud Security",
-        "Hybrid Cloud",
-        "Hybrid Cloud Security"
+        "Cloud Security"
       ],
       "description": "Protect against high volume DDoS attacks",
       "link": "https://www.alibabacloud.com/product/ddos",
@@ -173,68 +173,50 @@
     {
       "name": "API Gateway",
       "categories": [
-        "Enterprise Applications & Cloud Communication",
-        "Application Services"
+        "Middleware",
+        "Applications Integration"
       ],
       "description": "Open your data and service to users",
       "link": "https://www.alibabacloud.com/product/api-gateway",
       "id": "api-gateway"
     },
     {
-      "name": "Application Configuration Management",
+      "name": "App Streaming",
       "categories": [
-        "Container & Middleware",
-        "Micro Services"
+        "Computing",
+        "Alibaba Cloud Workspace",
+        "End User Computing"
       ],
-      "description": "Centralized app configurations managing",
-      "link": "https://www.alibabacloud.com/product/acm",
-      "id": "acm"
+      "description": "Secure, easy-to-use, and efficient cloud application management and use",
+      "link": "https://www.alibabacloud.com/product/appstreaming",
+      "id": "appstreaming"
     },
     {
-      "name": "Application High availability",
+      "name": "Application High Availability Service (AHAS)",
       "categories": [
-        "Container & Middleware",
-        "Applications"
-      ],
-      "description": "Guarantees application high availability",
-      "link": "https://www.alibabacloud.com/product/ahas",
-      "id": "ahas"
-    },
-    {
-      "name": "Application High Availability Service",
-      "categories": [
-        "Developer Services"
+        "Middleware",
+        "Micro Services Tools & Platform"
       ],
       "description": "Guarantees application high availability",
       "link": "https://www.alibabacloud.com/product/ahas",
       "id": "ahas"
     },
     {
-      "name": "Application Real-Time Monitoring Service",
+      "name": "Application Real-Time Monitoring Service (ARMS)",
       "categories": [
-        "Container & Middleware",
-        "Applications",
-        "Developer Services"
+        "Middleware",
+        "Observability",
+        "Migration & O&M Management",
+        "O&M and Monitoring"
       ],
       "description": "Build business monitoring capabilities",
       "link": "https://www.alibabacloud.com/product/arms",
       "id": "arms"
     },
     {
-      "name": "Apsara File Storage NAS",
-      "categories": [
-        "Storage",
-        "Essential Storage Service"
-      ],
-      "description": "File storage for ECS, HPC, Container",
-      "link": "https://www.alibabacloud.com/product/nas",
-      "id": "nas"
-    },
-    {
       "name": "Apsara Stack",
       "categories": [
-        "Hybrid Cloud",
-        "Private Cloud"
+        "Apsara Stack"
       ],
       "description": "Build Alibaba Cloud services on-premises",
       "link": "https://www.alibabacloud.com/product/apsarastack",
@@ -271,98 +253,110 @@
       "id": "apsaradb-for-mongodb"
     },
     {
-      "name": "ApsaraDB for MyBase",
+      "name": "ApsaraDB for SelectDB",
       "categories": [
         "Database",
-        "Dedicated Cluster"
+        "Data Warehouse"
       ],
-      "description": "Solution for autonomous and controllable database service cluster on Alibaba Cloud",
-      "link": "https://www.alibabacloud.com/product/cddc",
-      "id": "cddc"
+      "description": "Next-generation cloud-native real-time data warehouse based on Apache Doris",
+      "link": "https://www.alibabacloud.com/product/selectdb",
+      "id": "selectdb"
     },
     {
-      "name": "ApsaraDB for OceanBase",
-      "categories": [
-        "Database",
-        "Relational Database"
-      ],
-      "description": "Financial-grade database: high stability, high scalability, and high performance",
-      "link": "https://www.alibabacloud.com/product/oceanbase",
-      "id": "oceanbase"
-    },
-    {
-      "name": "ApsaraDB for Redis",
-      "categories": [
-        "Database",
-        "NoSQL Database"
-      ],
-      "description": "In-memory database caching",
-      "link": "https://www.alibabacloud.com/product/apsaradb-for-redis",
-      "id": "apsaradb-for-redis"
-    },
-    {
-      "name": "ApsaraDB RDS for MariaDB",
+      "name": "ApsaraDB RDS",
       "categories": [
         "Database",
         "Relational Database"
       ],
-      "description": "Capable and fully managed database",
-      "link": "https://www.alibabacloud.com/product/apsaradb-for-rds-mariadb",
-      "id": "apsaradb-for-rds-mariadb"
+      "description": "Store and manage your business data, with automated monitoring and backups",
+      "link": "https://www.alibabacloud.com/product/apsaradb-rds",
+      "id": "apsaradb-rds"
     },
     {
-      "name": "ApsaraDB RDS for MySQL",
+      "name": "ApsaraMQ for Confluent",
       "categories": [
-        "Database",
-        "Relational Database"
+        "Middleware",
+        "ApsaraMQ"
       ],
-      "description": "Featured stable and capable with MySQL",
-      "link": "https://www.alibabacloud.com/product/apsaradb-for-rds-mysql",
-      "id": "apsaradb-for-rds-mysql"
+      "description": "An enterprise-class fully managed real-time data streaming platform",
+      "link": "https://www.alibabacloud.com/product/confluent",
+      "id": "confluent"
     },
     {
-      "name": "ApsaraDB RDS for PostgreSQL",
+      "name": "ApsaraMQ for Kafka",
       "categories": [
-        "Database",
-        "Relational Database"
+        "Middleware",
+        "ApsaraMQ"
       ],
-      "description": "Get low latency with high concurrency",
-      "link": "https://www.alibabacloud.com/product/apsaradb-for-rds-postgresql",
-      "id": "apsaradb-for-rds-postgresql"
+      "description": "Fully-managed and out-of-the-box Message Queue service powered by Apache Kafka",
+      "link": "https://www.alibabacloud.com/product/kafka",
+      "id": "kafka"
     },
     {
-      "name": "ApsaraDB RDS for SQL Server",
+      "name": "ApsaraMQ for MQTT",
       "categories": [
-        "Database",
-        "Relational Database"
+        "Middleware",
+        "ApsaraMQ"
       ],
-      "description": "Flexible version control and lower costs",
-      "link": "https://www.alibabacloud.com/product/apsaradb-for-rds-sql-server",
-      "id": "apsaradb-for-rds-sql-server"
+      "description": "Message service for IoT and mobile devices",
+      "link": "https://www.alibabacloud.com/product/mqtt",
+      "id": "mqtt"
     },
     {
-      "name": "ApsaraVideo for Media Processing",
+      "name": "ApsaraMQ for RabbitMQ",
       "categories": [
-        "Media Services",
-        "Media Technology"
+        "Middleware",
+        "ApsaraMQ"
       ],
-      "description": "A transcoding multimedia cloud service",
-      "link": "https://www.alibabacloud.com/product/mts",
-      "id": "mts"
+      "description": "An out-of-the-box fully managed RabbitMQ service",
+      "link": "https://www.alibabacloud.com/product/rabbitmq",
+      "id": "rabbitmq"
+    },
+    {
+      "name": "ApsaraMQ for RocketMQ",
+      "categories": [
+        "Middleware",
+        "ApsaraMQ"
+      ],
+      "description": "A distributed message queue service",
+      "link": "https://www.alibabacloud.com/product/mq",
+      "id": "mq"
     },
     {
       "name": "ApsaraVideo Live",
       "categories": [
-        "Media Services"
+        "Media Services",
+        "Video Services"
       ],
       "description": "Live streaming platform for audio & video",
       "link": "https://www.alibabacloud.com/product/apsaravideo-for-live",
       "id": "apsaravideo-for-live"
     },
     {
+      "name": "ApsaraVideo Media Processing (MPS)",
+      "categories": [
+        "Media Services",
+        "Media Processing and Content Production"
+      ],
+      "description": "A transcoding multimedia cloud service",
+      "link": "https://www.alibabacloud.com/product/mts",
+      "id": "mts"
+    },
+    {
+      "name": "ApsaraVideo Real-time Communication",
+      "categories": [
+        "Media Services",
+        "Video Services"
+      ],
+      "description": "Quickly build an ultra-low-latency, interactive, HD live audio-video platform.",
+      "link": "https://www.alibabacloud.com/product/interactive_streaming",
+      "id": "interactive_streaming"
+    },
+    {
       "name": "ApsaraVideo VOD",
       "categories": [
-        "Media Services"
+        "Media Services",
+        "Video Services"
       ],
       "description": "An all-in-one VOD solution",
       "link": "https://www.alibabacloud.com/product/apsaravideo-for-vod",
@@ -371,87 +365,127 @@
     {
       "name": "Auto Scaling",
       "categories": [
-        "Elastic Computing",
-        "Elastic Orchestration"
+        "Migration & O&M Management",
+        "O&M and Monitoring"
       ],
       "description": "Auto Scaling automatically adjusts computing resources based on your business cycle",
       "link": "https://www.alibabacloud.com/product/auto-scaling",
       "id": "auto-scaling"
     },
     {
+      "name": "Backup and Disaster Recovery Center（BDRC）",
+      "categories": [
+        "Storage",
+        "Storage Data Service"
+      ],
+      "description": "Enhance data security and regulatory compliance with our enterprise-level, cost-effective BDRC solution.",
+      "link": "https://www.alibabacloud.com/product/bdrc",
+      "id": "bdrc"
+    },
+    {
       "name": "Bastionhost",
       "categories": [
         "Security",
-        "Cloud Security"
+        "Identity and Data Security"
       ],
       "description": "A system O&M and operation audit platform",
       "link": "https://www.alibabacloud.com/product/bastionhost",
       "id": "bastionhost"
     },
     {
-      "name": "Batch Compute",
+      "name": "Beebot",
       "categories": [
-        "Elastic Computing",
-        "HPC"
+        "AI and Agents",
+        "Agent Applications and Digital Workers"
       ],
-      "description": "Large-scale batch processing",
-      "link": "https://www.alibabacloud.com/product/batch-compute",
-      "id": "batch-compute"
+      "description": "Chatbot platform for smart interactions",
+      "link": "https://www.alibabacloud.com/product/beebot",
+      "id": "beebot"
     },
     {
-      "name": "Blockchain as a Service",
-      "categories": [
-        "Enterprise Applications & Cloud Communication",
-        "Blockchain"
-      ],
-      "description": "Secure and stable blockchain platform",
-      "link": "https://www.alibabacloud.com/product/baas",
-      "id": "baas"
-    },
-    {
-      "name": "Certificate Management Service(Original SSL Certificate)",
+      "name": "Captcha",
       "categories": [
         "Security",
-        "Cloud Security"
+        "Business Security and Security Services"
       ],
-      "description": "Apply, buy, and manage SSL certificates",
+      "description": "Provides authentication service to tell Computers and Humans Apart.",
+      "link": "https://www.alibabacloud.com/product/captcha",
+      "id": "captcha"
+    },
+    {
+      "name": "CDN",
+      "categories": [
+        "Networking & CDN",
+        "CDN"
+      ],
+      "description": "Speed up file distribution to end-users",
+      "link": "https://www.alibabacloud.com/product/content-delivery-network",
+      "id": "content-delivery-network"
+    },
+    {
+      "name": "Certificate Management Service (Original SSL Certificate)",
+      "categories": [
+        "Security",
+        "Identity and Data Security"
+      ],
+      "description": "Create a safe and secure connection between your website and users",
       "link": "https://www.alibabacloud.com/product/certificates",
       "id": "certificates"
     },
     {
-      "name": "ChatAPP",
+      "name": "Chat App Message Service",
       "categories": [
-        "Enterprise Applications & Cloud Communication",
+        "Enterprise Services & Cloud Communication",
         "Cloud Communication"
       ],
-      "description": "A messaging API to reach global users via WhatsApps",
+      "description": "A messaging API to reach global users via WhatsApp",
       "link": "https://www.alibabacloud.com/product/chatapp",
       "id": "chatapp"
     },
     {
+      "name": "Cloud Agent Catalog",
+      "categories": [
+        "Developer Tools",
+        "API & SDK"
+      ],
+      "description": "Offers secure, compliant, and ready-to-use multi-scenario Agent Skills",
+      "link": "https://skills.alibabacloud.com",
+      "id": "skills"
+    },
+    {
       "name": "Cloud Architect Design Tools (CADT)",
       "categories": [
-        "Developer Services",
-        "Corporate IT Governance"
+        "Migration & O&M Management",
+        "Cloud Management"
       ],
       "description": "Build cloud architecture on a web graphical interface without writing code",
       "link": "https://www.alibabacloud.com/product/cadt",
       "id": "cadt"
     },
     {
-      "name": "Cloud Config",
+      "name": "Cloud Backup",
       "categories": [
-        "Security",
-        "Cloud Security",
-        "Developer Services",
-        "Corporate IT Governance"
+        "Storage",
+        "Storage Data Service",
+        "Migration & O&M Management",
+        "Backup & Migration"
       ],
-      "description": "Configuration trace and compliance audit",
-      "link": "https://www.alibabacloud.com/products/cloud-config",
-      "id": "cloud-config"
+      "description": "A BaaS solution that protects your data",
+      "link": "https://www.alibabacloud.com/product/hybrid-backup-recovery",
+      "id": "hybrid-backup-recovery"
     },
     {
-      "name": "Cloud Enterprise Network",
+      "name": "Cloud Data Transfer (CDT)",
+      "categories": [
+        "Networking & CDN",
+        "Cloud Network"
+      ],
+      "description": "Unified billing for Internet data transfers and cross-region data transfers",
+      "link": "https://www.alibabacloud.com/product/cloud_data_transfer",
+      "id": "cloud_data_transfer"
+    },
+    {
+      "name": "Cloud Enterprise Network (CEN)",
       "categories": [
         "Networking & CDN",
         "Cross Region Network"
@@ -464,38 +498,57 @@
       "name": "Cloud Firewall",
       "categories": [
         "Security",
-        "Cloud Security",
-        "Hybrid Cloud",
-        "Hybrid Cloud Security"
+        "Cloud Security"
       ],
       "description": "The first defense of network security",
       "link": "https://www.alibabacloud.com/product/cloud-firewall",
       "id": "cloud-firewall"
     },
     {
-      "name": "Cloud Governance Center",
+      "name": "Cloud Migration Hub (CMH)",
       "categories": [
-        "Developer Services",
-        "Corporate IT Governance"
-      ],
-      "description": "Set up and manage an Alibaba Cloud multi-account environment in one-stop mode",
-      "link": "https://www.alibabacloud.com/product/cloud_governance_center",
-      "id": "cloud_governance_center"
-    },
-    {
-      "name": "Cloud Migration Hub",
-      "categories": [
-        "Developer Services",
-        "Backup, Migration and Disaster Recovery"
+        "Migration & O&M Management",
+        "Backup & Migration"
       ],
       "description": "One-stop automatic, intelligent tool to perform migration to Alibaba Cloud",
       "link": "https://www.alibabacloud.com/product/cloud-migration-hub",
       "id": "cloud-migration-hub"
     },
     {
+      "name": "Cloud Monitor",
+      "categories": [
+        "Migration & O&M Management",
+        "O&M and Monitoring"
+      ],
+      "description": "Real-time cloud monitoring service",
+      "link": "https://www.alibabacloud.com/product/cloud-monitor",
+      "id": "cloud-monitor"
+    },
+    {
+      "name": "Cloud Parallel File Storage (CPFS)",
+      "categories": [
+        "Storage",
+        "Essential Storage Service"
+      ],
+      "description": "A fully-managed and scalable parallel file system",
+      "link": "https://www.alibabacloud.com/product/cpfs",
+      "id": "cpfs"
+    },
+    {
+      "name": "Cloud Phone",
+      "categories": [
+        "Computing",
+        "Alibaba Cloud Workspace",
+        "End User Computing"
+      ],
+      "description": "Stable and secure cloud virtual phone that is easy for O&M and operations",
+      "link": "https://www.alibabacloud.com/product/cloud_phone",
+      "id": "cloud_phone"
+    },
+    {
       "name": "Cloud Shell",
       "categories": [
-        "Developer Services",
+        "Developer Tools",
         "API & SDK"
       ],
       "description": "Use CLI to manage cloud resources",
@@ -503,143 +556,146 @@
       "id": "cloud-shell"
     },
     {
-      "name": "Cloud Storage Gateway",
+      "name": "Cloud Storage Gateway (CSG)",
       "categories": [
         "Storage",
-        "Hybrid Cloud Storage"
+        "Data Transport & Tools"
       ],
       "description": "Seamless connection to the cloud storage",
       "link": "https://www.alibabacloud.com/product/cloud-storage-gateway",
       "id": "cloud-storage-gateway"
     },
     {
-      "name": "CloudAP",
+      "name": "CloudConfig",
       "categories": [
-        "Enterprise Applications & Cloud Communication",
-        "Application Services"
+        "Migration & O&M Management",
+        "Cloud Management"
       ],
-      "description": "Integrate Wi-Fi and IoT networks quickly and use CloudAC for management",
-      "link": "https://www.alibabacloud.com/product/cloudap",
-      "id": "cloudap"
+      "description": "Configuration trace and compliance audit",
+      "link": "https://www.alibabacloud.com/product/cloud-config",
+      "id": "cloud-config"
     },
     {
-      "name": "CloudESL",
+      "name": "CloudFlow",
       "categories": [
-        "Enterprise Applications & Cloud Communication",
-        "Application Services"
+        "Serverless",
+        "Applications Integration"
       ],
-      "description": "A smart ESL system for efficient and data-driven operations of retail stores",
-      "link": "https://www.alibabacloud.com/product/cloudesl",
-      "id": "cloudesl"
+      "description": "A serverless cloud service that orchestrates distributed tasks",
+      "link": "https://www.alibabacloud.com/product/serverless-workflow",
+      "id": "serverless-workflow"
     },
     {
-      "name": "CloudMonitor",
+      "name": "CloudOps Orchestration Service",
       "categories": [
-        "Developer Services"
+        "Migration & O&M Management",
+        "O&M and Monitoring"
       ],
-      "description": "Real-time cloud monitoring service",
-      "link": "https://www.alibabacloud.com/product/cloud-monitor",
-      "id": "cloud-monitor"
+      "description": "Automated operations and maintenance service to manage and execute O&M tasks",
+      "link": "https://www.alibabacloud.com/product/oos",
+      "id": "oos"
     },
     {
       "name": "CloudQuotation",
       "categories": [
-        "Enterprise Applications & Cloud Communication",
-        "Application Services"
+        "Enterprise Services & Cloud Communication",
+        "Enterprise Cloud Services"
       ],
       "description": "Delivers stable, premium access to quotation data at ultra-low latency.",
-      "link": "https://www.alibabacloud.com/product/cloudqoutation",
-      "id": "cloudqoutation"
+      "link": "https://www.alibabacloud.com/product/cloudquotation",
+      "id": "cloudquotation"
     },
     {
       "name": "Compute Nest",
       "categories": [
-        "Elastic Computing",
-        "Cloud Server"
+        "Computing",
+        "Application Hosting"
       ],
       "description": "An application management service for service providers and customers",
       "link": "https://www.alibabacloud.com/product/compute-nest",
       "id": "compute-nest"
     },
     {
-      "name": "Container Registry",
+      "name": "Container Compute Service (ACS)",
       "categories": [
-        "Elastic Computing",
-        "Container Service",
-        "Container & Middleware",
+        "Computing",
+        "Serverless Computing",
         "Container",
-        "Developer Services",
-        "Warehouse Service"
+        "Containers Services"
+      ],
+      "description": "A cloud computing service that provides container compute resources that comply with the container specifications of Kubernetes",
+      "link": "https://www.alibabacloud.com/product/acs",
+      "id": "acs"
+    },
+    {
+      "name": "Container Registry (ACR)",
+      "categories": [
+        "Container",
+        "Containers Services"
       ],
       "description": "A secure image hosting platform",
       "link": "https://www.alibabacloud.com/product/container-registry",
       "id": "container-registry"
     },
     {
-      "name": "Container Service for Kubernetes",
+      "name": "Container Service for Kubernetes (ACK)",
       "categories": [
-        "Elastic Computing",
-        "Container Service",
-        "Hybrid Cloud",
-        "Hybrid Cloud Application",
-        "Container & Middleware",
-        "Container"
+        "Container",
+        "Containers Services"
       ],
-      "description": "A certified Kubernetes platform",
+      "description": "Run and scale containerized applications on managed Kubernetes infrastructure",
       "link": "https://www.alibabacloud.com/product/kubernetes",
       "id": "kubernetes"
     },
     {
-      "name": "Content Moderation",
+      "name": "DashVector",
       "categories": [
-        "Security",
-        "Business Security"
+        "Analytics Computing",
+        "Data Computing & Analytics"
       ],
-      "description": "Image and video content moderation",
-      "link": "https://www.alibabacloud.com/product/content-moderation",
-      "id": "content-moderation"
-    },
-    {
-      "name": "Data Encryption Service",
-      "categories": [
-        "Security",
-        "Data Security"
-      ],
-      "description": "Provides cloud hosted hardware security modules (HSMs) for cloud users",
-      "link": "https://www.alibabacloud.com/product/cloudhsm",
-      "id": "cloudhsm"
+      "description": "A high-performance vector retrieval service with low-code APIs and cost-effectiveness",
+      "link": "https://www.alibabacloud.com/product/dashvector",
+      "id": "dashvector"
     },
     {
       "name": "Data Integration",
       "categories": [
-        "Analytics",
-        "Data Search and Analytics"
+        "Analytics Computing",
+        "Data Development & Services"
       ],
       "description": "Real-time & Offline Data Synchronization",
       "link": "https://www.alibabacloud.com/product/data-integration",
       "id": "data-integration"
     },
     {
-      "name": "Data Lake Formation",
+      "name": "Data Lake Formation (DLF)",
       "categories": [
-        "Analytics",
-        "Data Computing"
+        "Analytics Computing",
+        "Data Lakes"
       ],
       "description": "A key component of the cloud-native data lake framework",
       "link": "https://www.alibabacloud.com/product/datalake-formation",
       "id": "datalake-formation"
     },
     {
-      "name": "Data Management",
+      "name": "Data Management (DMS)",
       "categories": [
         "Database",
-        "Utility & Tools",
-        "Hybrid Cloud",
-        "Hybrid Cloud Data Connectivity"
+        "Database Management Tools"
       ],
-      "description": "An integrated data management solution",
-      "link": "https://www.alibabacloud.com/products/data-management-service",
+      "description": "A DevOps platform for SQL with enterprise-grade features like data backup, orchestration, and Online DDL",
+      "link": "https://www.alibabacloud.com/product/data-management-service",
       "id": "data-management-service"
+    },
+    {
+      "name": "Data Security Center (Original SDDP)",
+      "categories": [
+        "Security",
+        "Identity and Data Security"
+      ],
+      "description": "A security service that protects sensitive data",
+      "link": "https://www.alibabacloud.com/product/sddp",
+      "id": "sddp"
     },
     {
       "name": "Data Transfer Plan",
@@ -652,12 +708,12 @@
       "id": "data-transfer-plan"
     },
     {
-      "name": "Data Transmission Service",
+      "name": "Data Transmission Service (DTS)",
       "categories": [
         "Database",
-        "Utility & Tools",
-        "Hybrid Cloud",
-        "Hybrid Cloud Data Connectivity"
+        "Database Management Tools",
+        "Migration & O&M Management",
+        "Backup & Migration"
       ],
       "description": "Data migration and data synchronization",
       "link": "https://www.alibabacloud.com/product/data-transmission-service",
@@ -667,45 +723,27 @@
       "name": "Data Transport",
       "categories": [
         "Storage",
-        "Data Transport",
-        "Developer Services",
-        "Backup, Migration and Disaster Recovery"
+        "Data Transport & Tools"
       ],
       "description": "Migrate massive data to Alibaba Cloud",
       "link": "https://www.alibabacloud.com/product/data-transport",
       "id": "data-transport"
     },
     {
-      "name": "Database Autonomy Service",
+      "name": "Database Autonomy Service (DAS)",
       "categories": [
         "Database",
-        "Utility & Tools",
-        "Hybrid Cloud",
-        "Hybrid Cloud Data Connectivity"
+        "Database Management Tools"
       ],
       "description": "A self-perception, repair, optimization, and security database service",
       "link": "https://www.alibabacloud.com/product/das",
       "id": "das"
     },
     {
-      "name": "Database Backup",
-      "categories": [
-        "Database",
-        "Utility & Tools",
-        "Hybrid Cloud",
-        "Hybrid Cloud Data Connectivity",
-        "Developer Services",
-        "Backup, Migration and Disaster Recovery"
-      ],
-      "description": "A reliable and secure data backup service",
-      "link": "https://www.alibabacloud.com/product/database-backup",
-      "id": "database-backup"
-    },
-    {
       "name": "DataHub",
       "categories": [
-        "Analytics",
-        "Data Search and Analytics"
+        "Analytics Computing",
+        "Data Development & Services"
       ],
       "description": "Provide you with the functions of Publish and Subscribe for streaming data",
       "link": "https://www.alibabacloud.com/product/datahub",
@@ -714,18 +752,18 @@
     {
       "name": "Dataphin",
       "categories": [
-        "Analytics",
-        "Data Development"
+        "Analytics Computing",
+        "Data Development & Services"
       ],
-      "description": "Full path data creation and management",
+      "description": "Integrated Platform for Data Development, Governance, and Operations",
       "link": "https://www.alibabacloud.com/product/dataphin",
       "id": "dataphin"
     },
     {
       "name": "DataV",
       "categories": [
-        "Analytics",
-        "Big Data Application and Visualization"
+        "Analytics Computing",
+        "Data Application and Visualization"
       ],
       "description": "Insightful big data visualization",
       "link": "https://www.alibabacloud.com/product/datav",
@@ -734,37 +772,17 @@
     {
       "name": "DataWorks",
       "categories": [
-        "Analytics",
-        "Data Development"
+        "Analytics Computing",
+        "Data Development & Services"
       ],
-      "description": "A full data warehouse at only half cost",
+      "description": "All-in-One Intelligent Data Development & Governance Platform",
       "link": "https://www.alibabacloud.com/product/ide",
       "id": "ide"
     },
     {
-      "name": "DBStack",
-      "categories": [
-        "Database",
-        "Relational Database"
-      ],
-      "description": "ApsaraDB platform deployed on any infrastructure, all under your ownership",
-      "link": "https://www.alibabacloud.com/product/dbstack",
-      "id": "dbstack"
-    },
-    {
-      "name": "Dedicated DingTalk",
-      "categories": [
-        "Enterprise Applications & Cloud Communication",
-        "Corporate Office Collaboration"
-      ],
-      "description": "Customize, Integrate, and Secure Your Mobile Workspace",
-      "link": "https://www.alibabacloud.com/solutions/dingtalk/dedicated-dingtalk",
-      "id": "dedicated-dingtalk"
-    },
-    {
       "name": "Dedicated Host",
       "categories": [
-        "Elastic Computing",
+        "Computing",
         "Cloud Server"
       ],
       "description": "Your dedicated host on the cloud",
@@ -772,22 +790,42 @@
       "id": "dedicated-host"
     },
     {
+      "name": "DingTalk Enterprise",
+      "categories": [
+        "Enterprise Services & Cloud Communication",
+        "Enterprise Collaboration"
+      ],
+      "description": "Create an Exclusive Digital Platform for Enterprises",
+      "link": "https://www.alibabacloud.com/product/dingtalk-enterprise",
+      "id": "dingtalk-enterprise"
+    },
+    {
       "name": "Direct Mail",
       "categories": [
-        "Enterprise Applications & Cloud Communication",
-        "Application Services"
+        "Enterprise Services & Cloud Communication",
+        "Enterprise Collaboration"
       ],
       "description": "A simple and efficient email service",
       "link": "https://www.alibabacloud.com/product/directmail",
       "id": "directmail"
     },
     {
-      "name": "Domains",
+      "name": "Distributed Cloud Container Platform for Kubernetes",
       "categories": [
-        "Enterprise Applications & Cloud Communication",
-        "Domains & Website"
+        "Container",
+        "Containers Services"
       ],
-      "description": "Join the 20 million on Alibaba Cloud",
+      "description": "Provides a control plane to allow users to manage Kubernetes clusters that run based on different infrastructure resources",
+      "link": "https://www.alibabacloud.com/product/ack-one",
+      "id": "ack-one"
+    },
+    {
+      "name": "Domain Names and Website",
+      "categories": [
+        "Domain Names and Websites",
+        "Domain Names and ICP Filing Services"
+      ],
+      "description": "Get the perfect domain name to suit your every need",
       "link": "https://www.alibabacloud.com/domain",
       "id": "domain"
     },
@@ -798,33 +836,23 @@
         "Storage Data Service"
       ],
       "description": "Build Your Enterprise Storage Space Easily",
-      "link": "https://www.alibabacloud.com/product/drive_and_photo_service",
-      "id": "drive_and_photo_service"
-    },
-    {
-      "name": "Dynamic Content Delivery Network",
-      "categories": [
-        "Networking & CDN",
-        "CDN and Edge"
-      ],
-      "description": "Provide dynamic acceleration abilities",
-      "link": "https://www.alibabacloud.com/product/dcdn",
-      "id": "dcdn"
+      "link": "https://www.alibabacloud.com/product/drive-and-photo-service",
+      "id": "drive-and-photo-service"
     },
     {
       "name": "E-MapReduce",
       "categories": [
-        "Analytics",
-        "Data Computing"
+        "Analytics Computing",
+        "Data Lakes"
       ],
-      "description": "Big Data processing service",
+      "description": "All-in-one open-source big data processing engine",
       "link": "https://www.alibabacloud.com/product/emapreduce",
       "id": "emapreduce"
     },
     {
       "name": "ECS Bare Metal Instance",
       "categories": [
-        "Elastic Computing",
+        "Computing",
         "Cloud Server"
       ],
       "description": "Elastic bare metal computing service",
@@ -832,17 +860,37 @@
       "id": "ebm"
     },
     {
+      "name": "Edge Network Acceleration (ENA)",
+      "categories": [
+        "Computing",
+        "Edge Computing"
+      ],
+      "description": "Establish High-Speed Dedicated Networks (Leased line) for Enterprises Quickly",
+      "link": "https://www.alibabacloud.com/product/ena",
+      "id": "ena"
+    },
+    {
       "name": "Edge Node Service (ENS)",
       "categories": [
-        "Networking & CDN",
-        "CDN and Edge"
+        "Computing",
+        "Edge Computing"
       ],
       "description": "Provide a one-stop experience for you to purchase elastic computing power resources that are near to end users and distributed in all regions",
       "link": "https://www.alibabacloud.com/product/edge-node-service",
       "id": "edge-node-service"
     },
     {
-      "name": "Elastic Block Storage",
+      "name": "Edge Security Acceleration(ESA)",
+      "categories": [
+        "Networking & CDN",
+        "CDN"
+      ],
+      "description": "Quickly implements the acceleration, security, and computing based on stable network transmission and high-performance node engines",
+      "link": "https://www.alibabacloud.com/product/esa",
+      "id": "esa"
+    },
+    {
+      "name": "Elastic Block Storage (EBS)",
       "categories": [
         "Storage",
         "Essential Storage Service"
@@ -852,32 +900,33 @@
       "id": "disk"
     },
     {
-      "name": "Elastic Compute Service",
+      "name": "Elastic Compute Service (ECS)",
       "categories": [
-        "Elastic Computing",
+        "Computing",
         "Cloud Server"
       ],
-      "description": "High-performing virtual servers",
+      "description": "Host websites anywhere and scale enterprise workloads",
       "link": "https://www.alibabacloud.com/product/ecs",
       "id": "ecs"
     },
     {
-      "name": "Elastic Container Instance",
+      "name": "Elastic Container Instance (ECI)",
       "categories": [
-        "Elastic Computing",
-        "Container Service",
-        "Container & Middleware",
-        "Container"
+        "Computing",
+        "Serverless Computing",
+        "Container",
+        "Containers Services"
       ],
       "description": "A serverless container instance service",
       "link": "https://www.alibabacloud.com/product/elastic-container-instance",
       "id": "elastic-container-instance"
     },
     {
-      "name": "Elastic Desktop Service",
+      "name": "Elastic Desktop Service (EDS)",
       "categories": [
-        "Elastic Computing",
-        "Cloud Server"
+        "Computing",
+        "Alibaba Cloud Workspace",
+        "End User Computing"
       ],
       "description": "A secure, efficient, and easy-to-use cloud-based desktop service",
       "link": "https://www.alibabacloud.com/product/cloud-desktop",
@@ -886,17 +935,19 @@
     {
       "name": "Elastic GPU Service",
       "categories": [
-        "Elastic Computing",
-        "Cloud Server"
+        "AI and Agents",
+        "Intelligent Computing and Model Training",
+        "Computing",
+        "AI Computing"
       ],
       "description": "Powerful parallel computing capabilities",
-      "link": "https://www.alibabacloud.com/product/gpu",
-      "id": "gpu"
+      "link": "https://www.alibabacloud.com/product/heterogeneous_computing",
+      "id": "heterogeneous_computing"
     },
     {
-      "name": "Elastic High Performance Computing",
+      "name": "Elastic High Performance Computing (E-HPC)",
       "categories": [
-        "Elastic Computing",
+        "Computing",
         "HPC"
       ],
       "description": "High-performing public computing service",
@@ -904,60 +955,30 @@
       "id": "ehpc"
     },
     {
-      "name": "Elastic IP Address",
+      "name": "Elastic IP Address (EIP)",
       "categories": [
         "Networking & CDN",
         "Cloud Network"
       ],
-      "description": "An independent public IP resource",
+      "description": "Manage your public IPs independently to improve internet network quality",
       "link": "https://www.alibabacloud.com/product/eip",
       "id": "eip"
     },
     {
       "name": "Elasticsearch",
       "categories": [
-        "Analytics",
-        "Data Computing"
+        "Analytics Computing",
+        "Data Computing & Analytics"
       ],
-      "description": "Search and analytics with Elasticsearch",
+      "description": "Designed for search and analytics, twice as cost-efficient as open-source, powered with lastest enterprise features AI search and AI assistant.",
       "link": "https://www.alibabacloud.com/product/elasticsearch",
       "id": "elasticsearch"
     },
     {
-      "name": "EMAS HTTPDNS",
+      "name": "Enterprise Distributed Application Service (EDAS)",
       "categories": [
-        "Developer Services"
-      ],
-      "description": "An anti-hijacking, high-precision, and low-latency domain name resolution service for apps",
-      "link": "https://www.alibabacloud.com/product/emas/httpdns",
-      "id": "httpdns"
-    },
-    {
-      "name": "EMAS Mobile Testing",
-      "categories": [
-        "Developer Services"
-      ],
-      "description": "Cloud platform that provides device testing services for enterprises and mobile developers 24/7",
-      "link": "https://www.alibabacloud.com/product/mobile-testing",
-      "id": "mobile-testing"
-    },
-    {
-      "name": "Energy Expert",
-      "categories": [
-        "Enterprise Applications & Cloud Communication",
-        "Application Services"
-      ],
-      "description": "Help enterprises measure and analyze their carbon emissions and product carbon footprints",
-      "link": "https://www.alibabacloud.com/product/energy-expert",
-      "id": "energy-expert"
-    },
-    {
-      "name": "Enterprise Distributed Application Service",
-      "categories": [
-        "Hybrid Cloud",
-        "Hybrid Cloud Application",
-        "Container & Middleware",
-        "Micro Services"
+        "Middleware",
+        "Micro Services Tools & Platform"
       ],
       "description": "App deployment and microservice solution",
       "link": "https://www.alibabacloud.com/product/edas",
@@ -966,8 +987,9 @@
     {
       "name": "EventBridge",
       "categories": [
-        "Container & Middleware",
-        "Message Queue"
+        "Middleware",
+        "Applications Integration",
+        "Serverless"
       ],
       "description": "A serverless event bus service",
       "link": "https://www.alibabacloud.com/product/eventbridge",
@@ -977,46 +999,45 @@
       "name": "Express Connect",
       "categories": [
         "Networking & CDN",
-        "Hybrid Cloud Network",
-        "Hybrid Cloud"
+        "Hybrid Cloud Network"
       ],
       "description": "Dedicated physical connections",
       "link": "https://www.alibabacloud.com/product/express-connect",
       "id": "express-connect"
     },
     {
+      "name": "File Storage NAS",
+      "categories": [
+        "Storage",
+        "Essential Storage Service"
+      ],
+      "description": "File storage for ECS, HPC, Container",
+      "link": "https://www.alibabacloud.com/product/nas",
+      "id": "nas"
+    },
+    {
       "name": "Fraud Detection",
       "categories": [
         "Security",
-        "Business Security"
+        "Business Security and Security Services"
       ],
       "description": "Real-time analysis and accurate identification of risk management solution",
       "link": "https://www.alibabacloud.com/product/fraud-detection",
       "id": "fraud-detection"
     },
     {
-      "name": "Function Compute",
+      "name": "Function Compute (FC)",
       "categories": [
-        "Elastic Computing",
-        "Serverless",
-        "Container & Middleware"
+        "Computing",
+        "Serverless Computing",
+        "Serverless"
       ],
       "description": "Run your code in serverless environment",
       "link": "https://www.alibabacloud.com/product/function-compute",
       "id": "function-compute"
     },
     {
-      "name": "GameShield",
-      "categories": [
-        "Security",
-        "Business Security"
-      ],
-      "description": "A customizable network security solution",
-      "link": "https://www.alibabacloud.com/products/gameshield",
-      "id": "gameshield"
-    },
-    {
-      "name": "Global Accelerator",
+      "name": "Global Accelerator (GA)",
       "categories": [
         "Networking & CDN",
         "Cross Region Network"
@@ -1026,20 +1047,20 @@
       "id": "ga"
     },
     {
-      "name": "Global Traffic Manager",
+      "name": "Global Traffic Manager (GTM)",
       "categories": [
         "Networking & CDN",
-        "Cloud Network"
+        "Cross Region Network"
       ],
-      "description": "Global acceleration, scheduling, and disaster recovery across IP addresses",
+      "description": "Global acceleration, scheduling, and disaster recovery switch across IP addresses",
       "link": "https://www.alibabacloud.com/product/global-traffic-manager",
       "id": "global-traffic-manager"
     },
     {
       "name": "GoChina ICP Filing Assistant",
       "categories": [
-        "Enterprise Applications & Cloud Communication",
-        "Domains & Website"
+        "Domain Names and Websites",
+        "Domain Names and ICP Filing Services"
       ],
       "description": "Help enterprises navigate the requirements to obtain an ICP filing",
       "link": "https://www.alibabacloud.com/product/icp-filing",
@@ -1048,56 +1069,48 @@
     {
       "name": "Hologres",
       "categories": [
-        "Analytics",
-        "Data Computing"
+        "Analytics Computing",
+        "Data Computing & Analytics"
       ],
       "description": "Real-time analytics compatible with PostgreSQL",
       "link": "https://www.alibabacloud.com/product/hologres",
       "id": "hologres"
     },
     {
-      "name": "Hybrid Backup Recovery",
+      "name": "HTTPDNS",
       "categories": [
-        "Storage",
-        "Storage Data Service",
-        "Hybrid Cloud",
-        "Hybrid Cloud Data Connectivity",
-        "Developer Services",
-        "Backup, Migration and Disaster Recovery"
+        "Developer Tools",
+        "Development & OM"
       ],
-      "description": "A BaaS solution that protects your data",
-      "link": "https://www.alibabacloud.com/product/hybrid-backup-recovery",
-      "id": "hybrid-backup-recovery"
-    },
-    {
-      "name": "Hybrid Cloud Distributed Storage",
-      "categories": [
-        "Storage",
-        "Hybrid Cloud Storage",
-        "Hybrid Cloud",
-        "Hybrid Cloud Data Connectivity"
-      ],
-      "description": "Provides scalable and reliable distributed block and object storage services.",
-      "link": "https://www.alibabacloud.com/product/hybrid-cloud-distributed-storage",
-      "id": "hybrid-cloud-distributed-storage"
+      "description": "An anti-hijacking, high-precision, and low-latency domain name resolution service for apps",
+      "link": "https://www.alibabacloud.com/product/emas/httpdns",
+      "id": "emas"
     },
     {
       "name": "Hybrid Cloud Storage",
       "categories": [
         "Storage",
-        "Hybrid Cloud Storage",
-        "Hybrid Cloud",
-        "Hybrid Cloud Data Connectivity"
+        "Hybrid Cloud Storage"
       ],
       "description": "Enterprise-level cloud storage array",
       "link": "https://www.alibabacloud.com/product/storage-array",
       "id": "storage-array"
     },
     {
-      "name": "IDaaS",
+      "name": "ID Verification",
       "categories": [
         "Security",
-        "Identity Management"
+        "Business Security and Security Services"
+      ],
+      "description": "Provides highly secure, convenient, and flexible ID verification.",
+      "link": "https://www.alibabacloud.com/product/id-verification",
+      "id": "id-verification"
+    },
+    {
+      "name": "Identity as a Service (IDaaS)",
+      "categories": [
+        "Security",
+        "Identity and Data Security"
       ],
       "description": "Provides account, authentication, authorization, application, and audit features",
       "link": "https://www.alibabacloud.com/product/identity-as-a-service-idaas",
@@ -1106,49 +1119,122 @@
     {
       "name": "Image Search",
       "categories": [
-        "Artificial Intelligence"
+        "AI and Agents",
+        "Agent Applications and Digital Workers"
       ],
       "description": "High-precision visual search solution",
       "link": "https://www.alibabacloud.com/product/imagesearch",
       "id": "imagesearch"
     },
     {
-      "name": "Intelligent Service Robot",
+      "name": "IMS - MediaConnect",
       "categories": [
-        "Enterprise Applications & Cloud Communication",
-        "Intelligent Services"
+        "Media Services",
+        "Media Processing and Content Production"
       ],
-      "description": "Chatbot platform for smart interactions",
-      "link": "https://www.alibabacloud.com/product/bot",
-      "id": "bot"
+      "description": "Reliable, low-latency video transport across the globe",
+      "link": "https://www.alibabacloud.com/product/mediaconnect",
+      "id": "mediaconnect"
+    },
+    {
+      "name": "IMS - MediaConvert",
+      "categories": [
+        "Media Services",
+        "Media Processing and Content Production"
+      ],
+      "description": "Broadcast-grade media transcoding",
+      "link": "https://www.alibabacloud.com/product/mediaconvert",
+      "id": "mediaconvert"
+    },
+    {
+      "name": "IMS - MediaLive",
+      "categories": [
+        "Media Services",
+        "Media Processing and Content Production"
+      ],
+      "description": "Live transcoding for streaming to any device",
+      "link": "https://www.alibabacloud.com/product/medialive",
+      "id": "medialive"
+    },
+    {
+      "name": "IMS - MediaPackage",
+      "categories": [
+        "Media Services",
+        "Media Processing and Content Production"
+      ],
+      "description": "Packaging and origination service for live and VOD content",
+      "link": "https://www.alibabacloud.com/product/mediapackage",
+      "id": "mediapackage"
+    },
+    {
+      "name": "IMS - MediaWeaver",
+      "categories": [
+        "Media Services",
+        "Media Processing and Content Production"
+      ],
+      "description": "Content monetization service",
+      "link": "https://www.alibabacloud.com/product/mediaweaver",
+      "id": "mediaweaver"
+    },
+    {
+      "name": "Intelligent Computing Service PAI-Lingjun",
+      "categories": [
+        "AI and Agents",
+        "Intelligent Computing and Model Training"
+      ],
+      "description": "A comprehensive AI computing platform for high-performance computing tasks, such as foundation model training",
+      "link": "https://www.alibabacloud.com/product/pai-lingjun",
+      "id": "pai-lingjun"
+    },
+    {
+      "name": "Intelligent Media Management",
+      "categories": [
+        "Storage",
+        "Storage Data Service"
+      ],
+      "description": "Processes a large amount of data, including images, videos, audios, and documents",
+      "link": "https://www.alibabacloud.com/product/imm",
+      "id": "imm"
+    },
+    {
+      "name": "Intelligent Media Services (IMS)",
+      "categories": [
+        "Media Services",
+        "Media Processing and Content Production"
+      ],
+      "description": "Intelligent service set on multimedia audio and video one-stop cloud",
+      "link": "https://www.alibabacloud.com/product/ims",
+      "id": "ims"
     },
     {
       "name": "Intelligent Speech Interaction",
       "categories": [
-        "Artificial Intelligence"
+        "AI and Agents",
+        "Agent Applications and Digital Workers"
       ],
       "description": "Speech recognition & synthesis platform",
       "link": "https://www.alibabacloud.com/product/intelligent-speech-interaction",
       "id": "intelligent-speech-interaction"
     },
     {
-      "name": "IoT Platform",
-      "categories": [
-        "Internet of Things"
-      ],
-      "description": "A one-stop IoT management platform",
-      "link": "https://www.alibabacloud.com/product/iot",
-      "id": "iot"
-    },
-    {
-      "name": "Key Management Service",
+      "name": "Key Management Service (KMS)",
       "categories": [
         "Security",
-        "Data Security"
+        "Identity and Data Security"
       ],
       "description": "Create and manage encryption keys",
       "link": "https://www.alibabacloud.com/product/kms",
       "id": "kms"
+    },
+    {
+      "name": "KVCacheStore",
+      "categories": [
+        "Storage",
+        "Essential Storage Service"
+      ],
+      "description": "High-performance KVCacheStore storage service for large model inference scenarios",
+      "link": "https://www.alibabacloud.com/product/kvcachestore",
+      "id": "kvcachestore"
     },
     {
       "name": "Lindorm",
@@ -1161,118 +1247,86 @@
       "id": "lindorm"
     },
     {
-      "name": "Link IoT Edge",
-      "categories": [
-        "Internet of Things"
-      ],
-      "description": "A service platform that extends computing from the cloud to the edge",
-      "link": "https://www.alibabacloud.com/product/linkiotedge",
-      "id": "linkiotedge"
-    },
-    {
-      "name": "Log Service",
-      "categories": [
-        "Storage",
-        "Storage Data Service",
-        "Analytics",
-        "Data Computing",
-        "Developer Services"
-      ],
-      "description": "An all-in-one service for log-type data",
-      "link": "https://www.alibabacloud.com/product/log-service",
-      "id": "log-service"
-    },
-    {
-      "name": "Machine Learning Platform For AI",
-      "categories": [
-        "Artificial Intelligence"
-      ],
-      "description": "An end-to-end machine learning platform",
-      "link": "https://www.alibabacloud.com/product/machine-learning",
-      "id": "machine-learning"
-    },
-    {
       "name": "Machine Translation",
       "categories": [
-        "Artificial Intelligence"
+        "AI and Agents",
+        "NLP"
       ],
       "description": "Bespoken and qualified machine translation",
       "link": "https://www.alibabacloud.com/product/machine-translation",
       "id": "machine-translation"
     },
     {
-      "name": "Managed Security Service",
+      "name": "Managed Security Service (MSS)",
       "categories": [
         "Security",
-        "Security Service"
+        "Business Security and Security Services"
       ],
       "description": "Managed security service on the cloud",
-      "link": "https://www.alibabacloud.com/product/mss",
+      "link": "https://www.alibabacloud.com/product/mss/pricing",
       "id": "mss"
+    },
+    {
+      "name": "Managed Service for Grafana",
+      "categories": [
+        "Middleware",
+        "Observability",
+        "Migration & O&M Management",
+        "O&M and Monitoring"
+      ],
+      "description": "Managed Service for Grafana is a fully managed observability platform.",
+      "link": "https://www.alibabacloud.com/product/grafana",
+      "id": "grafana"
+    },
+    {
+      "name": "Managed Service for OpenTelemetry",
+      "categories": [
+        "Middleware",
+        "Observability",
+        "Migration & O&M Management",
+        "O&M and Monitoring"
+      ],
+      "description": "Easily debug and analyze applications",
+      "link": "https://www.alibabacloud.com/product/tracing-analysis",
+      "id": "tracing-analysis"
+    },
+    {
+      "name": "Managed Service for Prometheus",
+      "categories": [
+        "Middleware",
+        "Observability",
+        "Migration & O&M Management",
+        "O&M and Monitoring"
+      ],
+      "description": "Provides an all-in-one metric monitoring platform that is compatible with the open source Prometheus ecosystem.",
+      "link": "https://www.alibabacloud.com/product/prometheus",
+      "id": "prometheus"
     },
     {
       "name": "MaxCompute",
       "categories": [
-        "Analytics",
-        "Data Computing"
+        "Analytics Computing",
+        "Data Computing & Analytics"
       ],
       "description": "Large-scale data warehousing",
       "link": "https://www.alibabacloud.com/product/maxcompute",
       "id": "maxcompute"
     },
     {
-      "name": "Message Queue for Apache Kafka",
+      "name": "Microservices Engine (MSE)",
       "categories": [
-        "Container & Middleware",
-        "Message Queue"
-      ],
-      "description": "Fully-managed and out-of-the-box Message Queue service powered by Apache Kafka",
-      "link": "https://www.alibabacloud.com/product/kafka",
-      "id": "kafka"
-    },
-    {
-      "name": "Message Queue for RabbitMQ",
-      "categories": [
-        "Container & Middleware",
-        "Message Queue"
-      ],
-      "description": "An out-of-the-box fully managed RabbitMQ service",
-      "link": "https://www.alibabacloud.com/product/rabbitmq",
-      "id": "rabbitmq"
-    },
-    {
-      "name": "Message Service",
-      "categories": [
-        "Container & Middleware",
-        "Message Queue"
-      ],
-      "description": "Send messages between applications",
-      "link": "https://www.alibabacloud.com/product/message-service",
-      "id": "message-service"
-    },
-    {
-      "name": "Microservices Engine",
-      "categories": [
-        "Container & Middleware",
-        "Micro Services"
+        "Middleware",
+        "Micro Services Tools & Platform"
       ],
       "description": "One-stop Platform Compatible with Mainstream Open Source Microservice Ecosystems",
       "link": "https://www.alibabacloud.com/product/microservices-engine",
       "id": "microservices-engine"
     },
     {
-      "name": "Model Studio",
-      "categories": [
-        "Artificial Intelligence"
-      ],
-      "description": "Model Studio, Alibaba Cloud's model service platform, offers Qwen models with API access, fine-tuning, and dedicated deployment, accelerating enterprise AI adoption.",
-      "link": "https://www.alibabacloud.com/product/modelstudio",
-      "id": "modelstudio"
-    },
-    {
       "name": "mPaaS",
       "categories": [
-        "Developer Services"
+        "Developer Tools",
+        "Development & OM"
       ],
       "description": "Help enterprises build high-quality, stable mobile apps",
       "link": "https://www.alibabacloud.com/product/mpaas",
@@ -1299,28 +1353,19 @@
       "id": "network-intelligent-service"
     },
     {
-      "name": "Object Storage Service",
+      "name": "Object Storage Service (OSS)",
       "categories": [
         "Storage",
         "Essential Storage Service"
       ],
-      "description": "Store, backup and archive your data",
-      "link": "https://www.alibabacloud.com/product/oss",
-      "id": "oss"
-    },
-    {
-      "name": "Offline Visual Intelligence Software Packages",
-      "categories": [
-        "Artificial Intelligence"
-      ],
-      "description": "Offline SDKs for visual production, such as image segmentation, video segmentation, and character recognition.",
-      "link": "https://www.alibabacloud.com/product/ivpd",
-      "id": "ivpd"
+      "description": "Store large amounts of data in the cloud and access it anywhere, anytime",
+      "link": "https://www.alibabacloud.com/product/object-storage-service",
+      "id": "object-storage-service"
     },
     {
       "name": "OpenAPI Explorer",
       "categories": [
-        "Developer Services",
+        "Developer Tools",
         "API & SDK"
       ],
       "description": "Do more with your API calls and requests",
@@ -1328,36 +1373,63 @@
       "id": "openapiexplorer"
     },
     {
+      "name": "OpenAPI Portal",
+      "categories": [
+        "Developer Tools",
+        "API & SDK"
+      ],
+      "description": "All-in-one platform provides API documentation, debugging tools, SDKs, and sample code",
+      "link": "https://next.api.alibabacloud.com/home",
+      "id": "home"
+    },
+    {
       "name": "OpenSearch",
       "categories": [
-        "Analytics",
-        "Intelligent Search and Recommendation"
+        "AI and Agents",
+        "AI Search"
       ],
       "description": "One-stop platform for intelligent search service development",
       "link": "https://www.alibabacloud.com/product/opensearch",
       "id": "opensearch"
     },
     {
-      "name": "Operation Orchestration Service",
+      "name": "OpenTrek",
       "categories": [
-        "Elastic Computing",
-        "Elastic Orchestration"
+        "Apsara Stack"
       ],
-      "description": "Automated operations and maintenance service to manage and execute O&M tasks",
-      "link": "https://www.alibabacloud.com/product/oos",
-      "id": "oos"
+      "description": "End-to-end Development Platform for Enterprise Agents",
+      "link": "https://www.alibabacloud.com/product/opentrek",
+      "id": "opentrek"
     },
     {
       "name": "Penetration Test",
       "categories": [
         "Security",
-        "Security Service",
-        "Hybrid Cloud",
-        "Hybrid Cloud Security"
+        "Business Security and Security Services"
       ],
       "description": "Simulates attacks to test your system security in full scale and in depth",
       "link": "https://www.alibabacloud.com/product/penetration-test",
       "id": "penetration-test"
+    },
+    {
+      "name": "Phone Number Verification Service",
+      "categories": [
+        "Enterprise Services & Cloud Communication",
+        "Cloud Communication"
+      ],
+      "description": "A multi-channel user verification solution in single API",
+      "link": "https://www.alibabacloud.com/product/verify",
+      "id": "verify"
+    },
+    {
+      "name": "Platform for AI (PAI)",
+      "categories": [
+        "AI and Agents",
+        "Intelligent Computing and Model Training"
+      ],
+      "description": "Perform end-to-end AI engineering tasks",
+      "link": "https://www.alibabacloud.com/product/machine-learning",
+      "id": "machine-learning"
     },
     {
       "name": "PolarDB",
@@ -1365,19 +1437,9 @@
         "Database",
         "Relational Database"
       ],
-      "description": "A next-generation relational database",
+      "description": "Build high-performance apps with cloud-native elasticity and scalability",
       "link": "https://www.alibabacloud.com/product/polardb",
       "id": "polardb"
-    },
-    {
-      "name": "PolarDB-X",
-      "categories": [
-        "Database",
-        "Relational Database"
-      ],
-      "description": "Be scalable for big relational databases",
-      "link": "https://www.alibabacloud.com/product/polardb-x",
-      "id": "polardb-x"
     },
     {
       "name": "PrivateLink",
@@ -1390,41 +1452,80 @@
       "id": "private-link"
     },
     {
+      "name": "Qoder",
+      "categories": [
+        "AI and Agents",
+        "AI Coding and Productivity"
+      ],
+      "description": "Intelligent coding assistant, available for enterprise-dedicated deployment.",
+      "link": "https://www.alibabacloud.com/product/qoder",
+      "id": "qoder"
+    },
+    {
+      "name": "Quick Audience",
+      "categories": [
+        "Analytics Computing",
+        "Data Application and Visualization"
+      ],
+      "description": "An omni-channel consumer operations platform that helps enterprises achieve user growth",
+      "link": "https://www.alibabacloud.com/product/quickaudience",
+      "id": "quickaudience"
+    },
+    {
       "name": "Quick BI",
       "categories": [
-        "Analytics",
-        "Big Data Application and Visualization"
+        "Analytics Computing",
+        "Data Application and Visualization"
       ],
-      "description": "Analytics & visualization for big data",
+      "description": "AI-Native business intelligence platform for analytics and visualization workflows",
       "link": "https://www.alibabacloud.com/product/quickbi",
       "id": "quickbi"
     },
     {
+      "name": "Quick Tracking",
+      "categories": [
+        "Analytics Computing",
+        "Data Application and Visualization"
+      ],
+      "description": "Help enterprises achieve global data collection, user growth, and experience improvemen",
+      "link": "https://www.alibabacloud.com/product/quicktracking",
+      "id": "quicktracking"
+    },
+    {
+      "name": "Quota Center",
+      "categories": [
+        "Migration & O&M Management",
+        "Cloud Management"
+      ],
+      "description": "View and manage quotas of Alibaba Cloud services in a centralized manner",
+      "link": "https://www.alibabacloud.com/product/quota_center",
+      "id": "quota_center"
+    },
+    {
       "name": "Real-Time Streaming",
       "categories": [
-        "Media Services"
+        "Media Services",
+        "Video Services"
       ],
       "description": "Live streaming service that provides ultra-low latency and high concurrency",
       "link": "https://www.alibabacloud.com/product/apsaravideo-for-live/rts",
-      "id": "rts"
+      "id": "apsaravideo-for-live"
     },
     {
       "name": "Realtime Compute for Apache Flink",
       "categories": [
-        "Analytics",
-        "Data Computing"
+        "Analytics Computing",
+        "Data Computing & Analytics"
       ],
-      "description": "A platform for real-time data processing",
+      "description": "A one-stop, high-performance platform that enables real-time big data processing based on Apache Flink",
       "link": "https://www.alibabacloud.com/product/realtime-compute",
       "id": "realtime-compute"
     },
     {
-      "name": "Resource Access Management",
+      "name": "Resource Access Management (RAM)",
       "categories": [
-        "Security",
-        "Identity Management",
-        "Developer Services",
-        "Corporate IT Governance"
+        "Migration & O&M Management",
+        "Cloud Management"
       ],
       "description": "Authorize and manage resource access",
       "link": "https://www.alibabacloud.com/product/ram",
@@ -1433,67 +1534,75 @@
     {
       "name": "Resource Management",
       "categories": [
-        "Developer Services",
-        "Corporate IT Governance"
+        "Migration & O&M Management",
+        "Cloud Management"
       ],
       "description": "Organize and manage all your resources by using directories, folders, accounts, and groups in a hierarchical manner",
       "link": "https://www.alibabacloud.com/product/resource_management",
       "id": "resource_management"
     },
     {
-      "name": "Resource Orchestration Service",
+      "name": "Resource Orchestration Service (ROS)",
       "categories": [
-        "Elastic Computing",
-        "Elastic Orchestration"
+        "Developer Tools",
+        "API & SDK"
       ],
       "description": "Simplify the Operations and Management (O&M) of your computing resources",
       "link": "https://www.alibabacloud.com/product/ros",
       "id": "ros"
     },
     {
-      "name": "Robotic Process Automation",
+      "name": "Robotic Process Automation (RPA)",
       "categories": [
-        "Enterprise Applications & Cloud Communication",
-        "Corporate Office Collaboration"
+        "Enterprise Services & Cloud Communication",
+        "Enterprise Cloud Services"
       ],
       "description": "Automated business processes to improve enterprise efficiency",
       "link": "https://www.alibabacloud.com/product/rpa",
       "id": "rpa"
     },
     {
-      "name": "Secure Content Delivery",
+      "name": "Salesforce on Alibaba Cloud",
+      "categories": [
+        "Enterprise Services & Cloud Communication",
+        "Enterprise Cloud Services"
+      ],
+      "description": "The world's leading customer relationship management (CRM) platform",
+      "link": "https://www.alibabacloud.com/product/salesforce",
+      "id": "salesforce"
+    },
+    {
+      "name": "SDK Center",
+      "categories": [
+        "Developer Tools",
+        "API & SDK"
+      ],
+      "description": "Ailbaba Cloud SDK catalog",
+      "link": "https://next.api.alibabacloud.com/api-tools/sdk",
+      "id": "api-tools"
+    },
+    {
+      "name": "Secure Access Service Edge (SASE)",
       "categories": [
         "Security",
         "Cloud Security"
       ],
-      "description": "Speed up your website and application by Alibaba Cloud secure DCDN",
-      "link": "https://www.alibabacloud.com/solutions/content-delivery/secure-dcdn",
-      "id": "secure-dcdn"
+      "description": "A workplace security management platform for the AI era",
+      "link": "https://www.alibabacloud.com/product/sase",
+      "id": "sase"
     },
     {
       "name": "Security Center",
       "categories": [
         "Security",
-        "Cloud Security",
-        "Hybrid Cloud",
-        "Hybrid Cloud Security"
+        "Cloud Security"
       ],
-      "description": "Round the clock security and protection",
+      "description": "Run lightweight apps instantly and cost-effectively",
       "link": "https://www.alibabacloud.com/product/security-center",
       "id": "security-center"
     },
     {
-      "name": "Sensitive Data Discovery & Protection",
-      "categories": [
-        "Security",
-        "Data Security"
-      ],
-      "description": "A security service that protects sensitive data",
-      "link": "https://www.alibabacloud.com/product/sddp",
-      "id": "sddp"
-    },
-    {
-      "name": "Server Load Balancer",
+      "name": "Server Load Balancer (SLB)",
       "categories": [
         "Networking & CDN",
         "Cloud Network"
@@ -1503,20 +1612,10 @@
       "id": "server-load-balancer"
     },
     {
-      "name": "Serverless Workflow",
+      "name": "Serverless App Engine (SAE)",
       "categories": [
-        "Elastic Computing",
-        "Serverless",
-        "Container & Middleware"
-      ],
-      "description": "A serverless cloud service that orchestrates distributed tasks",
-      "link": "https://www.alibabacloud.com/product/serverless-workflow",
-      "id": "serverless-workflow"
-    },
-    {
-      "name": "Severless Application Engine",
-      "categories": [
-        "Elastic Computing",
+        "Computing",
+        "Application Hosting",
         "Serverless"
       ],
       "description": "A serverless PaaS for cost-effective and efficient application hosting",
@@ -1524,9 +1623,21 @@
       "id": "severless-application-engine"
     },
     {
-      "name": "Short Message Service",
+      "name": "Service Mesh (ASM)",
       "categories": [
-        "Enterprise Applications & Cloud Communication",
+        "Container",
+        "Containers Services",
+        "Middleware",
+        "Micro Services Tools & Platform"
+      ],
+      "description": "Unified traffic management for microservices across multiple clusters",
+      "link": "https://www.alibabacloud.com/product/servicemesh",
+      "id": "servicemesh"
+    },
+    {
+      "name": "Short Message Service (SMS)",
+      "categories": [
+        "Enterprise Services & Cloud Communication",
         "Cloud Communication"
       ],
       "description": "A messaging service for business",
@@ -1534,9 +1645,9 @@
       "id": "short-message-service"
     },
     {
-      "name": "Simple Application Server",
+      "name": "Simple Application Server (SAS)",
       "categories": [
-        "Elastic Computing",
+        "Computing",
         "Cloud Server"
       ],
       "description": "All-in-one services for fast deployment",
@@ -1544,11 +1655,34 @@
       "id": "swas"
     },
     {
-      "name": "Smart Access Gateway",
+      "name": "Simple Log Service (SLS)",
+      "categories": [
+        "Storage",
+        "Storage Data Service",
+        "Migration & O&M Management",
+        "O&M and Monitoring"
+      ],
+      "description": "An all-in-one service for log-type data",
+      "link": "https://www.alibabacloud.com/product/log-service",
+      "id": "log-service"
+    },
+    {
+      "name": "Simple Message Queue (formerly MNS)",
+      "categories": [
+        "Middleware",
+        "ApsaraMQ",
+        "Serverless",
+        "Applications Integration"
+      ],
+      "description": "Send messages between applications",
+      "link": "https://www.alibabacloud.com/product/message-service",
+      "id": "message-service"
+    },
+    {
+      "name": "Smart Access Gateway (SAG)",
       "categories": [
         "Networking & CDN",
-        "Hybrid Cloud Network",
-        "Hybrid Cloud"
+        "Hybrid Cloud Network"
       ],
       "description": "Connect enterprise networks to cloud",
       "link": "https://www.alibabacloud.com/product/smart-access-gateway",
@@ -1557,15 +1691,15 @@
     {
       "name": "SOFAStack™",
       "categories": [
-        "Enterprise Applications & Cloud Communication",
-        "Application Services"
+        "Enterprise Services & Cloud Communication",
+        "Enterprise Cloud Services"
       ],
       "description": "Financial-grade one-stop high-availability application R&D and O&M platform based on a cloud-native distributed architecture",
       "link": "https://www.alibabacloud.com/product/sofastack",
       "id": "sofastack"
     },
     {
-      "name": "Storage Capacity Unit",
+      "name": "Storage Capacity Unit (SCU)",
       "categories": [
         "Storage",
         "Essential Storage Service"
@@ -1575,20 +1709,18 @@
       "id": "scu"
     },
     {
-      "name": "Super Computing Cluster",
+      "name": "SuperApp Business Application Platform",
       "categories": [
-        "Elastic Computing",
-        "HPC"
+        "Developer Tools",
+        "Development & OM"
       ],
-      "description": "Parallel computing on a RDMA network",
-      "link": "https://www.alibabacloud.com/product/scc",
-      "id": "scc"
+      "description": "Build SuperApps and corresponding ecosystems on a full-stack platform",
+      "link": "https://www.alibabacloud.com/product/superapp",
+      "id": "superapp"
     },
     {
       "name": "Tablestore",
       "categories": [
-        "Database",
-        "NoSQL Database",
         "Storage",
         "Essential Storage Service"
       ],
@@ -1597,48 +1729,37 @@
       "id": "table-store"
     },
     {
-      "name": "Tair",
+      "name": "Tair (Redis® OSS-Compatible)",
       "categories": [
         "Database",
         "NoSQL Database"
       ],
-      "description": "Redis-compatible, high-performance in-memory cache with Persistent Memory (PMEM)",
+      "description": "Cache and key-value database compatible with Redis® OSS",
       "link": "https://www.alibabacloud.com/product/tair",
       "id": "tair"
     },
     {
-      "name": "Time Series Database",
+      "name": "Transit Router (TR)",
       "categories": [
-        "Database",
-        "NoSQL Database"
+        "Networking & CDN",
+        "Cross Region Network"
       ],
-      "description": "An IoT database with millions of IOPS",
-      "link": "https://www.alibabacloud.com/product/hitsdb",
-      "id": "hitsdb"
+      "description": "A core router for the region where the transit router is deployed.",
+      "link": "https://www.alibabacloud.com/product/transit_router",
+      "id": "transit_router"
     },
     {
-      "name": "Time Series Database for InfluxDB®️",
+      "name": "Vector Retrieval Service for Milvus",
       "categories": [
-        "Database",
-        "NoSQL Database"
+        "Analytics Computing",
+        "Data Computing & Analytics"
       ],
-      "description": "A low-cost, highly available and scalable online time series database",
-      "link": "https://www.alibabacloud.com/product/hitsdb_influxdb",
-      "id": "hitsdb_influxdb"
+      "description": "A cloud-native, fully managed vector search engine with enhanced performance, stability, availability, and management capabilities.",
+      "link": "https://www.alibabacloud.com/product/milvus",
+      "id": "milvus"
     },
     {
-      "name": "Tracing Analysis",
-      "categories": [
-        "Container & Middleware",
-        "Applications",
-        "Developer Services"
-      ],
-      "description": "Easily debug and analyze applications",
-      "link": "https://www.alibabacloud.com/product/tracing-analysis",
-      "id": "tracing-analysis"
-    },
-    {
-      "name": "Virtual Private Cloud",
+      "name": "Virtual Private Cloud (VPC)",
       "categories": [
         "Networking & CDN",
         "Cloud Network"
@@ -1648,23 +1769,42 @@
       "id": "vpc"
     },
     {
-      "name": "VPN Gateway",
+      "name": "Voice Service (VS)",
+      "categories": [
+        "Enterprise Services & Cloud Communication",
+        "Cloud Communication"
+      ],
+      "description": "One-stop cloud service for global voice communication",
+      "link": "https://www.alibabacloud.com/product/vms",
+      "id": "vms"
+    },
+    {
+      "name": "VPN Gateway (VPN)",
       "categories": [
         "Networking & CDN",
-        "Hybrid Cloud Network",
-        "Hybrid Cloud"
+        "Hybrid Cloud Network"
       ],
       "description": "Connect securely to VPC",
       "link": "https://www.alibabacloud.com/product/vpn-gateway",
       "id": "vpn-gateway"
     },
     {
-      "name": "Web Application Firewall",
+      "name": "Wanxiaozhi AI Builder",
+      "categories": [
+        "AI and Agents",
+        "AI Coding and Productivity",
+        "Domain Names and Websites",
+        "Domain Names and ICP Filing Services"
+      ],
+      "description": "AI-powered, zero-code website builder with one-click deployment for quick launch",
+      "link": "https://www.alibabacloud.com/product/wanxiaozhi",
+      "id": "wanxiaozhi"
+    },
+    {
+      "name": "Web Application Firewall (WAF)",
       "categories": [
         "Security",
-        "Cloud Security",
-        "Hybrid Cloud",
-        "Hybrid Cloud Security"
+        "Cloud Security"
       ],
       "description": "Secure your web applications",
       "link": "https://www.alibabacloud.com/product/web-application-firewall",
@@ -1673,18 +1813,28 @@
     {
       "name": "WHOIS",
       "categories": [
-        "Enterprise Applications & Cloud Communication",
-        "Domains & Website"
+        "Domain Names and Websites",
+        "Domain Names and ICP Filing Services"
       ],
       "description": "Search WHOIS database to look up domain",
-      "link": "https://www.alibabacloud.com/whois",
+      "link": "https://www.alibabacloud.com/whois/home",
       "id": "whois"
+    },
+    {
+      "name": "WonderClip",
+      "categories": [
+        "AI and Agents",
+        "AI Coding and Productivity"
+      ],
+      "description": "Full-cycle AI video creation platform, from concept to final cut.",
+      "link": "https://www.alibabacloud.com/product/wonderclip",
+      "id": "wonderclip"
     },
     {
       "name": "YiDA",
       "categories": [
-        "Enterprise Applications & Cloud Communication",
-        "Corporate Office Collaboration"
+        "Enterprise Services & Cloud Communication",
+        "Enterprise Collaboration"
       ],
       "description": "Low-code SaaS for Developing Enterprise Applications",
       "link": "https://www.alibabacloud.com/product/yida",
@@ -1693,12 +1843,22 @@
     {
       "name": "ZOLOZ Real ID",
       "categories": [
-        "Enterprise Applications & Cloud Communication",
-        "Application Services"
+        "Enterprise Services & Cloud Communication",
+        "Enterprise Cloud Services"
       ],
       "description": "A digital and remote online solution for eKYC",
       "link": "https://www.alibabacloud.com/product/real-id",
       "id": "real-id"
+    },
+    {
+      "name": "ZOLOZ SMART AML",
+      "categories": [
+        "Enterprise Services & Cloud Communication",
+        "Enterprise Cloud Services"
+      ],
+      "description": "Comprehensive, Intelligent Detecting, Big Data-Driven Anti Money Laundering (AML) Solution",
+      "link": "https://www.alibabacloud.com/product/smart-aml",
+      "id": "smart-aml"
     }
   ]
 }

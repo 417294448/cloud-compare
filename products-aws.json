@@ -1,8 +1,8 @@
 {
   "source": "https://docs.aws.amazon.com/",
   "module": "Product guides & references",
-  "fetchedAt": "2026-12-11",
-  "totalProducts": 319,
+  "fetchedAt": "2026-12-18",
+  "totalProducts": 318,
   "products": [
     {
       "name": "Agent Toolkit for AWS",
@@ -2183,15 +2183,6 @@
       "description": "Get help executing your enterprise cloud computing initiatives",
       "link": "https://aws.amazon.com/professional-services/",
       "id": null
-    },
-    {
-      "name": "AWS Proton",
-      "categories": [
-        "Management & Governance"
-      ],
-      "description": "Automate management for container and serverless deployments",
-      "link": "https://docs.aws.amazon.com/proton/",
-      "id": "ARW"
     },
     {
       "name": "AWS Quick",

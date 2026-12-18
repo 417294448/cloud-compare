@@ -219,6 +219,55 @@ CATEGORY_CANONICAL = {
     "Identity Management": "Security, Identity, & Compliance",
     "Security Service": "Security, Identity, & Compliance",
     "Analytics": "Analytics",
+    # 2026-12 阿里云产品页改版后的新分类（一级 + 二级导航分类）
+    "AI Coding and Productivity": "Machine Learning",
+    "AI Computing": "Machine Learning",
+    "AI Search": "Machine Learning",
+    "AI Security": "Security, Identity, & Compliance",
+    "AI and Agents": "Machine Learning",
+    "AI-Native Database": "Database",
+    "Agent Applications and Digital Workers": "Machine Learning",
+    "Agent Development and Services": "Machine Learning",
+    "Alibaba Cloud Workspace": "End User Computing",
+    "Analytics Computing": "Analytics",
+    "Application Hosting": "Compute",
+    "Applications Integration": "Application Integration",
+    "Apsara DevOps": "Developer Tools",
+    "Apsara Stack": "Hybrid & Multicloud",
+    "ApsaraMQ": "Application Integration",
+    "Backup & Migration": "Migration & Transfer",
+    "Business Security and Security Services": "Security, Identity, & Compliance",
+    "CDN": "Networking & Content Delivery",
+    "Cloud Management": "Management & Governance",
+    "Computing": "Compute",
+    "Containers Services": "Containers",
+    "Data Application and Visualization": "Analytics",
+    "Data Computing & Analytics": "Analytics",
+    "Data Development & Services": "Analytics",
+    "Data Lakes": "Analytics",
+    "Data Transport & Tools": "Migration & Transfer",
+    "Database Management Tools": "Database",
+    "Development & OM": "Developer Tools",
+    "Domain Names and ICP Filing Services": "Networking & Content Delivery",
+    "Domain Names and Websites": "Networking & Content Delivery",
+    "Edge Computing": "Compute",
+    "Enterprise Cloud Services": "Business Applications",
+    "Enterprise Collaboration": "Business Applications",
+    "Enterprise Services & Cloud Communication": "Business Applications",
+    "Identity and Data Security": "Security, Identity, & Compliance",
+    "Intelligent Computing and Model Training": "Machine Learning",
+    "Media Processing and Content Production": "Media Services",
+    "Micro Services Tools & Platform": "Containers",
+    "Middleware": "Application Integration",
+    "Migration & O&M Management": "Management & Governance",
+    "Model Services": "Machine Learning",
+    "NLP": "Machine Learning",
+    "O&M and Monitoring": "Management & Governance",
+    "Observability": "Management & Governance",
+    "Operating System": "Compute",
+    "Sandbox": "Compute",
+    "Serverless Computing": "Serverless",
+    "Video Services": "Media Services",
 }
 
 # CATEGORY_LABELS_CN 的 key 是 canonical 主名（不再是原始名）。
@@ -920,7 +969,7 @@ DESCRIPTION_CN = {
         "Agent Assist": "利用 Google ML 技术，在客服与客户交互时实时提供辅助信息。",
         "Agent Platform Vision": "AI 驱动的视频数据摄取、分析与存储平台，支持快速构建和部署应用。",
         "Agent Registry": "用于发现和注册 Agent 及 MCP 服务器的集中式目录。",
-        "Agent Studio overview": "Agent Studio 概览：发现模型、工程化提示词并在 Agent Platform 中构建 AI Agent。",
+        "Studio overview": "Studio 概览：发现模型、配置系统指令与参数、并排对比响应，并在 Gemini platform 中构建 Agent 与 Web 应用。",
         "Anti Money Laundering AI": "基于客户数据和训练标签构建定制化反洗钱风险模型的 ML 引擎。",
         "Cloud Speech-to-Text documentation": "在应用中使用 Google 语音识别技术将音频转写为文字的文档。",
         "Cloud TPU": "Google 自研 ASIC 芯片，用于加速机器学习工作负载。",
@@ -930,8 +979,10 @@ DESCRIPTION_CN = {
         "Enterprise Knowledge Graph": "整合、标准化孤岛数据，将其转化为可用的组织知识。",
         "Gemini Cloud Assist": "覆盖应用设计、部署、监控、排障到性能与成本优化的全生命周期 AI 助手。",
         "Gemini Code Assist Standard and Enterprise overview": "Gemini Code Assist 概览：以 AI 辅助开发团队构建、部署和运维应用。",
+        "Gemini - Enterprise, Enterprise Plus, and Pay-as-you-go plans": "Gemini Enterprise、Enterprise Plus 与按量付费方案的文档。",
         "Gemini Enterprise": "基于 Google 级搜索与 Gemini 能力的云端 AI Agent 套件，重塑知识工作。",
-        "Gemini Enterprise Agent Platform": "面向平台与安全管理员的中央控制台，用于构建、扩展、监控和治理 AI Agent 全生命周期。",
+        "Gemini Team - Standard and Premium plans": "Gemini Team 标准版与高级版方案的文档。",
+        "Gemini platform": "面向平台与安全管理员的中央控制台，用于构建、扩展、监控和治理 AI Agent 全生命周期。",
         "Gemini for Google Cloud": "嵌入 Cloud Console 的大语言模型接口，提供代码辅助、代码生成与对话能力。",
         "Google Cloud Contact Center as a Service": "AI 驱动的一体化联络中心平台，与 CRM 协同提供统一的客户旅程视图。",
         "TensorFlow Enterprise": "为关键 AI 工作负载提供企业级支持、优化性能与托管服务。",
@@ -1017,170 +1068,187 @@ DESCRIPTION_CN = {
         "Web Risk": "让客户端应用对照 Google 持续更新的不安全网址列表检查 URL。",
     },
     "alibaba": {
-        "ACK One": "提供控制面，管理跨裸金属和云的 Kubernetes 集群",
-        "AIRec": "为应用提供高质量个性化推荐",
+        "AI Guardrails": "图像和视频内容审核",
+        "AI-Native Database Service (AIDBS)": "面向企业级数据中心化 AI Agent 的一体化平台",
         "API Gateway": "向用户开放数据与服务",
         "ActionTrail": "维护安全与合规",
-        "Alibaba Cloud CDN": "加速文件分发到终端用户",
-        "Alibaba Cloud DNS": "管理 DNS 设置",
-        "Alibaba Cloud PrivateZone": "私有域名管理服务",
-        "Alibaba Cloud Service Mesh": "跨多集群的微服务统一流量管理",
-        "Alibaba Cloud ZStack": "下一代开源混合云解决方案",
+        "Agent Sandbox": "面向 AI Agent 的安全隔离运行环境",
+        "AgentCore": "在统一平台上编排、保护并优化每个 AI Agent",
+        "AgentLoop": "让 Agent 更智能、更贴合用户需求的自进化平台",
+        "Agentic Cloud Governance Center (ACGC)": "一站式设置和管理阿里云多账号环境",
+        "Agentic Operations Platform STAROps": "从被动响应迈向自主运维，保障业务全天候连续稳定",
+        "Alibaba Cloud DNS (DNS)": "管理 DNS 设置",
+        "Alibaba Cloud DNS PrivateZone": "私有域名管理服务",
+        "Alibaba Cloud DevOps": "面向云原生时代的一站式 DevOps 平台",
+        "Alibaba Cloud Linux": "为应用提供稳定、可靠、高性能的运行环境",
+        "Alibaba Cloud Model Studio": "一站式大模型开发与应用构建平台",
         "Alibaba Mail": "基于公有云的邮件服务",
-        "Alibaba eKYC": "快速部署自定义 eKYC 解决方案以满足交付要求",
-        "AlibabaMQ for Apache RocketMQ": "分布式消息队列服务",
-        "AliwareMQ for IoT": "面向 IoT 和移动设备的消息服务",
-        "AnalyticDB for MySQL": "优化的实时数仓",
-        "AnalyticDB for PostgreSQL": "在线数据仓库服务",
-        "Anti-Bot Service": "Bot 防御，减少自动化攻击",
+        "AnalyticDB": "兼容 MySQL/PostgreSQL 的实时数仓",
         "Anti-DDoS": "防护大流量 DDoS 攻击",
-        "Application Configuration Management": "集中管理应用配置",
-        "Application High Availability Service": "保障应用高可用",
-        "Application High availability": "保障应用高可用",
-        "Application Real-Time Monitoring Service": "构建业务监控能力",
-        "Apsara File Storage NAS": "面向 ECS、HPC、容器的文件存储",
+        "App Streaming": "安全易用高效的云应用管理与使用服务",
+        "Application High Availability Service (AHAS)": "保障应用高可用",
+        "Application Real-Time Monitoring Service (ARMS)": "构建业务监控能力",
         "Apsara Stack": "在本地部署阿里云服务",
-        "ApsaraDB RDS for MariaDB": "功能完备的 MariaDB 托管数据库",
-        "ApsaraDB RDS for MySQL": "稳定可靠的 MySQL 托管数据库",
-        "ApsaraDB RDS for PostgreSQL": "低延迟高并发的 PostgreSQL 托管数据库",
-        "ApsaraDB RDS for SQL Server": "灵活版本与低成本的 SQL Server 托管数据库",
+        "ApsaraDB RDS": "完全托管的云关系型数据库服务，支持自动监控与备份",
         "ApsaraDB for ClickHouse": "兼容开源 ClickHouse 的云原生在线数仓",
         "ApsaraDB for HBase": "深度优化的 NoSQL 数据库，100% 兼容 Apache HBase",
         "ApsaraDB for MongoDB": "面向文档的数据库服务",
-        "ApsaraDB for MyBase": "在阿里云上自主可控的数据库服务集群解决方案",
-        "ApsaraDB for OceanBase": "金融级数据库：高稳定、高扩展、高性能",
-        "ApsaraDB for Redis": "内存数据库缓存",
+        "ApsaraDB for SelectDB": "基于 Apache Doris 的下一代云原生实时数仓",
+        "ApsaraMQ for Confluent": "企业级全托管实时数据流平台",
+        "ApsaraMQ for Kafka": "基于 Apache Kafka 的全托管开箱即用消息队列",
+        "ApsaraMQ for MQTT": "面向 IoT 和移动设备的消息服务",
+        "ApsaraMQ for RabbitMQ": "开箱即用的全托管 RabbitMQ 服务",
+        "ApsaraMQ for RocketMQ": "分布式消息队列服务",
         "ApsaraVideo Live": "音视频直播平台",
+        "ApsaraVideo Media Processing (MPS)": "转码多媒体云服务",
+        "ApsaraVideo Real-time Communication": "快速构建超低延迟、互动式高清音视频直播平台",
         "ApsaraVideo VOD": "一体化视频点播（VOD）解决方案",
-        "ApsaraVideo for Media Processing": "转码多媒体云服务",
         "Auto Scaling": "根据业务周期自动调整计算资源",
+        "Backup and Disaster Recovery Center（BDRC）": "企业级高性价比备份与容灾中心，提升数据安全与合规能力",
         "Bastionhost": "系统运维与操作审计平台（堡垒机）",
-        "Batch Compute": "大规模批处理计算服务",
-        "Blockchain as a Service": "安全稳定的区块链平台",
-        "Certificate Management Service(Original SSL Certificate)": "申请、购买、管理 SSL 证书",
-        "ChatAPP": "通过 WhatsApp 触达全球用户的消息 API",
+        "Beebot": "智能交互聊天机器人平台",
+        "CDN": "加速文件分发到终端用户",
+        "Captcha": "区分人机的验证码认证服务",
+        "Certificate Management Service (Original SSL Certificate)": "申请、购买、管理 SSL 证书",
+        "Chat App Message Service": "通过 WhatsApp 触达全球用户的消息 API",
+        "Cloud Agent Catalog": "提供安全、合规、开箱即用的多场景 Agent Skills",
         "Cloud Architect Design Tools (CADT)": "在 Web 图形界面上构建云架构，无需写代码",
-        "Cloud Config": "配置追踪与合规审计",
-        "Cloud Enterprise Network": "创建企业级全球网络",
+        "Cloud Backup": "保护数据的 BaaS 解决方案",
+        "Cloud Data Transfer (CDT)": "统一计费公网与跨地域数据传输费用",
+        "Cloud Enterprise Network (CEN)": "创建企业级全球网络",
         "Cloud Firewall": "网络安全的第一道防线",
-        "Cloud Governance Center": "一站式设置和管理阿里云多账号环境",
-        "Cloud Migration Hub": "一站式自动化智能迁移上云工具",
+        "Cloud Migration Hub (CMH)": "一站式自动化智能迁移上云工具",
+        "Cloud Monitor": "实时云监控服务",
+        "Cloud Parallel File Storage (CPFS)": "全托管可扩展的并行文件系统",
+        "Cloud Phone": "稳定安全、易于运维的云手机服务",
         "Cloud Shell": "使用 CLI 管理云资源",
-        "Cloud Storage Gateway": "无缝连接到云存储",
-        "CloudAP": "快速集成 Wi-Fi 与 IoT 网络，使用 CloudAC 统一管理",
-        "CloudESL": "智能电子价签系统，帮助零售门店高效数据化运营",
-        "CloudMonitor": "实时云监控服务",
+        "Cloud Storage Gateway (CSG)": "无缝连接到云存储",
+        "CloudConfig": "配置追踪与合规审计",
+        "CloudFlow": "编排分布式任务的 Serverless 云服务",
+        "CloudOps Orchestration Service": "自动化运维服务，管理和执行 O&M 任务",
         "CloudQuotation": "提供稳定、优质的行情数据，超低延迟",
         "Compute Nest": "面向服务商与客户的应用管理服务",
-        "Container Registry": "安全的镜像托管平台",
-        "Container Service for Kubernetes": "认证 Kubernetes 平台（ACK）",
-        "Content Moderation": "图像和视频内容审核",
-        "DBStack": "可部署在任意基础设施上的 ApsaraDB 平台，归您所有",
-        "Data Encryption Service": "为云用户提供云托管硬件安全模块（HSM）",
+        "Container Compute Service (ACS)": "提供符合 Kubernetes 容器规范的容器计算资源",
+        "Container Registry (ACR)": "安全的镜像托管平台",
+        "Container Service for Kubernetes (ACK)": "认证 Kubernetes 平台（ACK）",
+        "DashVector": "高性能、低代码、高性价比的向量检索服务",
         "Data Integration": "实时与离线数据同步",
-        "Data Lake Formation": "云原生数据湖框架的关键组件",
-        "Data Management": "一体化数据管理解决方案",
+        "Data Lake Formation (DLF)": "云原生数据湖框架的关键组件",
+        "Data Management (DMS)": "一体化数据管理解决方案",
+        "Data Security Center (Original SDDP)": "保护敏感数据的安全服务",
         "Data Transfer Plan": "互联网流量使用套餐",
-        "Data Transmission Service": "数据迁移与数据同步",
+        "Data Transmission Service (DTS)": "数据迁移与数据同步",
         "Data Transport": "海量数据迁移到阿里云",
         "DataHub": "提供流式数据的发布与订阅功能",
         "DataV": "富有洞察力的大数据可视化",
         "DataWorks": "半成本的全功能数据仓库",
-        "Database Autonomy Service": "具备自感知、自修复、自优化、自安全能力的数据库服务",
-        "Database Backup": "可靠安全的数据库备份服务",
+        "Database Autonomy Service (DAS)": "具备自感知、自修复、自优化、自安全能力的数据库服务",
         "Dataphin": "全链路数据建设与管理",
-        "Dedicated DingTalk": "定制、集成、保护移动工作空间",
         "Dedicated Host": "云上的专属物理主机",
+        "DingTalk Enterprise": "定制、集成、保护移动工作空间",
         "Direct Mail": "简单高效的邮件服务",
-        "Domains": "加入阿里云上的 2000 万域名用户",
+        "Distributed Cloud Container Platform for Kubernetes": "提供控制面，管理跨裸金属和云的 Kubernetes 集群",
+        "Domain Names and Website": "加入阿里云上的 2000 万域名用户",
         "Drive and Photo Service": "轻松构建企业存储空间",
-        "Dynamic Content Delivery Network": "提供动态加速能力",
         "E-MapReduce": "大数据处理服务",
         "ECS Bare Metal Instance": "弹性裸金属计算服务",
-        "EMAS HTTPDNS": "防劫持、高精度、低延迟的域名解析服务",
-        "EMAS Mobile Testing": "为企业和移动应用提供设备测试的云平台",
+        "Edge Network Acceleration (ENA)": "帮助企业快速建立高速专用网络（专线）",
         "Edge Node Service (ENS)": "一站式弹性算力资源购买体验（边缘节点）",
-        "Elastic Block Storage": "高性能高可靠低延迟的块存储服务",
-        "Elastic Compute Service": "高性能云服务器",
-        "Elastic Container Instance": "Serverless 容器实例服务",
-        "Elastic Desktop Service": "安全高效易用的云桌面服务",
+        "Edge Security Acceleration(ESA)": "基于稳定网络传输与高性能节点引擎实现加速、安全与计算",
+        "Elastic Block Storage (EBS)": "高性能高可靠低延迟的块存储服务",
+        "Elastic Compute Service (ECS)": "高性能云服务器",
+        "Elastic Container Instance (ECI)": "Serverless 容器实例服务",
+        "Elastic Desktop Service (EDS)": "安全高效易用的云桌面服务",
         "Elastic GPU Service": "强大的并行计算能力",
-        "Elastic High Performance Computing": "高性能公共计算服务",
-        "Elastic IP Address": "独立的公网 IP 资源",
+        "Elastic High Performance Computing (E-HPC)": "高性能公共计算服务",
+        "Elastic IP Address (EIP)": "独立的公网 IP 资源",
         "Elasticsearch": "Elasticsearch 搜索与分析",
-        "Energy Expert": "帮助企业测量和分析碳排放与产品碳足迹",
-        "Enterprise Distributed Application Service": "应用部署与微服务解决方案（EDAS）",
+        "Enterprise Distributed Application Service (EDAS)": "应用部署与微服务解决方案（EDAS）",
         "EventBridge": "Serverless 事件总线服务",
         "Express Connect": "专用物理连接（专线）",
+        "File Storage NAS": "面向 ECS、HPC、容器的文件存储",
         "Fraud Detection": "实时分析与精准识别风险的管理解决方案",
-        "Function Compute": "在 Serverless 环境中运行代码",
-        "GameShield": "可定制的网络安全解决方案",
-        "Global Accelerator": "全球加速互联网应用以改善用户体验",
-        "Global Traffic Manager": "跨 IP 地址的全局加速、调度与容灾",
+        "Function Compute (FC)": "在 Serverless 环境中运行代码",
+        "Global Accelerator (GA)": "全球加速互联网应用以改善用户体验",
+        "Global Traffic Manager (GTM)": "跨 IP 地址的全局加速、调度与容灾",
         "GoChina ICP Filing Assistant": "帮助企业办理 ICP 备案",
+        "HTTPDNS": "防劫持、高精度、低延迟的域名解析服务",
         "Hologres": "兼容 PostgreSQL 的实时分析",
-        "Hybrid Backup Recovery": "保护数据的 BaaS 解决方案",
-        "Hybrid Cloud Distributed Storage": "提供可扩展可靠的分布式块存储与对象存储服务",
         "Hybrid Cloud Storage": "企业级混合云存储阵列",
-        "IDaaS": "提供账号、认证、授权、应用与审计能力",
+        "ID Verification": "提供高安全、便捷、灵活的身份证件核验服务",
+        "IMS - MediaConnect": "全球范围可靠、低延迟的视频传输",
+        "IMS - MediaConvert": "广播级媒体转码",
+        "IMS - MediaLive": "面向任意设备推流的直播转码",
+        "IMS - MediaPackage": "直播与点播内容封装与分发",
+        "IMS - MediaWeaver": "内容变现服务",
+        "Identity as a Service (IDaaS)": "提供账号、认证、授权、应用与审计能力",
         "Image Search": "高精度视觉搜索解决方案",
-        "Intelligent Service Robot": "智能交互聊天机器人平台",
+        "Intelligent Computing Service PAI-Lingjun": "面向大模型训练等高性能计算任务的综合 AI 算力平台",
+        "Intelligent Media Management": "处理图片、视频、音频、文档等海量媒体数据",
+        "Intelligent Media Services (IMS)": "多媒体音视频一站式智能服务集",
         "Intelligent Speech Interaction": "语音识别与合成平台",
-        "IoT Platform": "一站式 IoT 管理平台",
-        "Key Management Service": "创建和管理加密密钥（KMS）",
+        "KVCacheStore": "面向大模型推理场景的高性能 KVCacheStore 存储服务",
+        "Key Management Service (KMS)": "创建和管理加密密钥（KMS）",
         "Lindorm": "云原生多模型数据库",
-        "Link IoT Edge": "将计算从云延伸到边缘的服务平台",
-        "Log Service": "面向日志型数据的一体化服务",
-        "Machine Learning Platform For AI": "端到端机器学习平台（PAI）",
         "Machine Translation": "定制化优质机器翻译",
-        "Managed Security Service": "云上的托管安全服务",
+        "Managed Security Service (MSS)": "云端托管安全服务",
+        "Managed Service for Grafana": "全托管的 Grafana 可观测性平台",
+        "Managed Service for OpenTelemetry": "轻松调试和分析应用",
+        "Managed Service for Prometheus": "兼容开源 Prometheus 生态的一体化指标监控平台",
         "MaxCompute": "大规模数据仓库",
-        "Message Queue for Apache Kafka": "基于 Apache Kafka 的全托管开箱即用消息队列",
-        "Message Queue for RabbitMQ": "开箱即用的全托管 RabbitMQ 服务",
-        "Message Service": "在应用之间发送消息",
-        "Microservices Engine": "兼容主流开源微服务生态的一站式平台（MSE）",
-        "Model Studio": "一站式大模型开发与应用构建平台",
+        "Microservices Engine (MSE)": "兼容主流开源微服务生态的一站式平台（MSE）",
         "NAT Gateway": "公网互联网网关",
         "Network Intelligence Service (NIS)": "自助网络运维服务，可视化网络状态",
-        "Object Storage Service": "存储、备份、归档数据（OSS）",
-        "Offline Visual Intelligence Software Packages": "视觉生产离线 SDK（图像分割、视频分割等）",
+        "Object Storage Service (OSS)": "存储、备份、归档数据（OSS）",
         "OpenAPI Explorer": "更好地调用和请求 API",
+        "OpenAPI Portal": "提供 API 文档、调试工具、SDK 与示例代码的一站式平台",
         "OpenSearch": "一站式智能搜索服务开发平台",
-        "Operation Orchestration Service": "自动化运维服务，管理和执行 O&M 任务",
+        "OpenTrek": "面向企业 Agent 的端到端开发平台",
         "Penetration Test": "全方位深度模拟攻击以测试系统安全",
+        "Phone Number Verification Service": "单一 API 实现多渠道用户核验的解决方案",
+        "Platform for AI (PAI)": "端到端机器学习平台（PAI）",
         "PolarDB": "下一代关系型数据库",
-        "PolarDB-X": "可扩展的大型关系型分布式数据库",
         "PrivateLink": "安全、便捷地私网连接到阿里云服务",
+        "Qoder": "面向企业专属部署的智能编程助手",
+        "Quick Audience": "助力企业实现用户增长的全渠道消费者运营平台",
         "Quick BI": "大数据分析与可视化",
+        "Quick Tracking": "帮助企业实现全域数据采集、用户增长与体验提升",
+        "Quota Center": "集中查看与管理阿里云服务配额",
         "Real-Time Streaming": "超低延迟高并发的直播服务",
         "Realtime Compute for Apache Flink": "实时数据处理平台",
-        "Resource Access Management": "授权和管理资源访问（RAM）",
+        "Resource Access Management (RAM)": "授权和管理资源访问（RAM）",
         "Resource Management": "通过目录、文件夹、账号组织管理所有资源",
-        "Resource Orchestration Service": "简化计算资源的运维管理",
-        "Robotic Process Automation": "自动化业务流程，提升企业效率",
+        "Resource Orchestration Service (ROS)": "简化计算资源的运维管理",
+        "Robotic Process Automation (RPA)": "自动化业务流程，提升企业效率",
+        "SDK Center": "阿里云 SDK 目录",
         "SOFAStack™": "基于蚂蚁金融科技的金融级一站式高可用应用研发与运维平台",
-        "Secure Content Delivery": "通过阿里云安全 DCDN 加速网站和应用",
+        "Salesforce on Alibaba Cloud": "全球领先的客户关系管理（CRM）平台",
+        "Secure Access Service Edge (SASE)": "面向 AI 时代的工作场所安全管理平台",
         "Security Center": "全天候安全防护",
-        "Sensitive Data Discovery & Protection": "保护敏感数据的安全服务",
-        "Server Load Balancer": "在资源之间分配流量（SLB）",
-        "Serverless Workflow": "编排分布式任务的 Serverless 云服务",
-        "Severless Application Engine": "Serverless PaaS 应用托管，按需付费",
-        "Short Message Service": "面向企业的短信服务",
-        "Simple Application Server": "轻量应用服务器，一键快速部署",
-        "Smart Access Gateway": "将企业网络连接到云",
-        "Storage Capacity Unit": "通过灵活的存储服务规划与优化存储预算",
-        "Super Computing Cluster": "基于 RDMA 网络的并行计算超算集群",
+        "Server Load Balancer (SLB)": "在资源之间分配流量（SLB）",
+        "Serverless App Engine (SAE)": "Serverless PaaS 应用托管，按需付费",
+        "Service Mesh (ASM)": "跨多集群的微服务统一流量管理",
+        "Short Message Service (SMS)": "面向企业的短信服务",
+        "Simple Application Server (SAS)": "轻量应用服务器，一键快速部署",
+        "Simple Log Service (SLS)": "面向日志型数据的一体化服务",
+        "Simple Message Queue (formerly MNS)": "在应用之间发送消息",
+        "Smart Access Gateway (SAG)": "将企业网络连接到云",
+        "Storage Capacity Unit (SCU)": "通过灵活的存储服务规划与优化存储预算",
+        "SuperApp Business Application Platform": "在全栈平台上构建 SuperApp 及其生态",
         "Tablestore": "NoSQL 表格存储数据库",
-        "Tair": "兼容 Redis 的高性能内存数据库（持久内存 PMEM）",
-        "Time Series Database": "百万级 IOPS 的物联网时序数据库",
-        "Time Series Database for InfluxDB®️": "低成本高可用可扩展的在线时序数据库",
-        "Tracing Analysis": "轻松调试和分析应用",
-        "VPN Gateway": "安全连接到 VPC",
-        "Virtual Private Cloud": "启动私有云网络",
+        "Tair (Redis® OSS-Compatible)": "兼容 Redis OSS 的缓存与键值数据库",
+        "Transit Router (TR)": "部署地域内的核心转发路由器",
+        "VPN Gateway (VPN)": "安全连接到 VPC",
+        "Vector Retrieval Service for Milvus": "云原生全托管向量搜索引擎，增强性能、稳定性、可用性与管理能力",
+        "Virtual Private Cloud (VPC)": "启动私有云网络",
+        "Voice Service (VS)": "面向全球语音通信的一站式云服务",
         "WHOIS": "查询 WHOIS 数据库以检索域名信息",
-        "Web Application Firewall": "保护 Web 应用",
+        "Wanxiaozhi AI Builder": "零代码 AI 建站工具，一键部署快速上线",
+        "Web Application Firewall (WAF)": "保护 Web 应用",
+        "WonderClip": "从构思到成片的 AI 视频创作全周期平台",
         "YiDA": "低代码 SaaS，用于开发企业应用",
         "ZOLOZ Real ID": "数字化远程在线 eKYC 解决方案",
+        "ZOLOZ SMART AML": "综合、智能、大数据驱动的反洗钱（AML）解决方案",
         "mPaaS": "帮助企业构建高质量稳定的移动应用",
     },
 }
@@ -1200,7 +1268,7 @@ GROUPS = [
             "aws": ["Amazon Elastic Compute Cloud"],
             "azure": ["Virtual Machines", "Linux Virtual Machines"],
             "gcp": ["Compute Engine"],
-            "alibaba": ["Elastic Compute Service"],
+            "alibaba": ["Elastic Compute Service (ECS)"],
         },
         "notes": "The flagship virtual machine product of each cloud; the "
         "most direct functional match, matching the Virtual Server row in "
@@ -1218,7 +1286,7 @@ GROUPS = [
             "aws": ["Amazon Lightsail"],
             "azure": [],
             "gcp": [],
-            "alibaba": ["Simple Application Server"],
+            "alibaba": ["Simple Application Server (SAS)"],
         },
         "notes": "cloud-compare-en-new.md groups Lightsail with Azure App "
         "Service/GCP App Engine (Azure/GCP have no dedicated lightweight "
@@ -1244,7 +1312,7 @@ GROUPS = [
             "aws": ["AWS Elastic Beanstalk"],
             "azure": ["App Service", "Static Web Apps", "Azure Spring Apps"],
             "gcp": ["App Engine"],
-            "alibaba": ["Severless Application Engine"],
+            "alibaba": ["Serverless App Engine (SAE)"],
         },
         "notes": "Based on the Application Hosting Platform and Lightweight "
         "Virtual Server rows in cloud-compare-en-new.md — Azure/GCP use "
@@ -1266,7 +1334,6 @@ GROUPS = [
             "aws": ["AWS Batch"],
             "azure": ["Batch"],
             "gcp": ["Batch"],
-            "alibaba": ["Batch Compute"],
         },
         "notes": "",
         "notes-cn": "",
@@ -1281,7 +1348,7 @@ GROUPS = [
             "aws": ["AWS ParallelCluster", "AWS Parallel Computing Service"],
             "azure": [],
             "gcp": ["Cluster Toolkit", "Cluster Director documentation"],
-            "alibaba": ["Elastic High Performance Computing", "Super Computing Cluster"],
+            "alibaba": ["Elastic High Performance Computing (E-HPC)"],
         },
         "notes": "cloud-compare-en-new.md lists Azure CycleCloud as the "
         "counterpart, but it does not appear in products-azure.json "
@@ -1308,7 +1375,7 @@ GROUPS = [
                 "Google Distributed Cloud software only for bare metal",
                 "Google Distributed Cloud software only for VMware",
             ],
-            "alibaba": ["Apsara Stack", "Alibaba Cloud ZStack", "Hybrid Cloud Storage"],
+            "alibaba": ["Apsara Stack", "Hybrid Cloud Storage"],
         },
         "notes": "Corrected against the Hybrid Cloud Service row in "
         "cloud-compare-en-new.md: Outposts was originally mis-grouped "
@@ -1489,7 +1556,7 @@ GROUPS = [
                 "Cloud SQL for PostgreSQL",
                 "Cloud SQL for SQL Server documentation",
             ],
-            "alibaba": ["ApsaraDB RDS for MySQL", "ApsaraDB RDS for PostgreSQL", "ApsaraDB RDS for SQL Server", "ApsaraDB RDS for MariaDB"],
+            "alibaba": ["ApsaraDB RDS"],
         },
         "notes": "Granularity mismatch: AWS uses a single Amazon RDS to "
         "cover multiple engines (MySQL/PostgreSQL/SQL Server, etc.), "
@@ -1510,7 +1577,7 @@ GROUPS = [
             "aws": ["Amazon Aurora", "Amazon Aurora DSQL"],
             "azure": ["Azure HorizonDB"],
             "gcp": ["AlloyDB for PostgreSQL", "AlloyDB Omni", "Spanner", "Spanner Omni"],
-            "alibaba": ["PolarDB", "PolarDB-X", "ApsaraDB for OceanBase"],
+            "alibaba": ["PolarDB"],
         },
         "notes": "This row in cloud-compare-en-new.md groups Aurora with "
         "Cloud Spanner, validating this group's direction; the document "
@@ -1591,7 +1658,7 @@ GROUPS = [
                 "Memorystore for Memcached",
                 "Memorystore for Valkey",
             ],
-            "alibaba": ["ApsaraDB for Redis", "Tair"],
+            "alibaba": ["Tair (Redis® OSS-Compatible)"],
         },
         "notes": "cloud-compare-en-new.md lists Azure Cache for Redis for "
         "Azure — this is the old name; Microsoft has renamed it to Azure "
@@ -1640,7 +1707,6 @@ GROUPS = [
             "aws": ["Amazon Timestream"],
             "azure": [],
             "gcp": [],
-            "alibaba": ["Time Series Database", "Time Series Database for InfluxDB®️"],
         },
         "notes": "cloud-compare-en-new.md mentions Azure Time Series "
         "Insights, but it's not in products-azure.json — after "
@@ -1680,7 +1746,7 @@ GROUPS = [
             "aws": ["AWS Database Migration Service"],
             "azure": ["Azure Database Migration Service"],
             "gcp": ["Database Migration Service"],
-            "alibaba": ["Data Transmission Service"],
+            "alibaba": ["Data Transmission Service (DTS)"],
         },
         "notes": "cloud-compare-en-new.md confirms this correspondence. "
         "AWS Database Migration Service is categorized under Migration "
@@ -1706,7 +1772,7 @@ GROUPS = [
             "aws": ["AWS Lambda"],
             "azure": ["Azure Functions"],
             "gcp": ["Cloud Run functions"],
-            "alibaba": ["Function Compute"],
+            "alibaba": ["Function Compute (FC)"],
         },
         "notes": "cloud-compare-en-new.md lists Cloud Functions for GCP "
         "— this is the old name; Google has renamed it to Cloud Run "
@@ -1724,7 +1790,7 @@ GROUPS = [
             "aws": ["AWS Fargate", "AWS App Runner"],
             "azure": ["Azure Container Apps"],
             "gcp": ["Cloud Run"],
-            "alibaba": ["Elastic Container Instance"],
+            "alibaba": ["Elastic Container Instance (ECI)"],
         },
         "notes": "Functionally overlaps with the compute-paas-app-hosting "
         "group (these products straddle both running containers and "
@@ -1786,7 +1852,7 @@ GROUPS = [
             "aws": ["Amazon Simple Queue Service"],
             "azure": ["Queue Storage"],
             "gcp": ["Cloud Tasks"],
-            "alibaba": ["Message Service"],
+            "alibaba": ["Simple Message Queue (formerly MNS)"],
         },
         "notes": "Following cloud-compare-en-new.md, which lists "
         "queueing as its own row (separate from event bus and message "
@@ -1839,7 +1905,7 @@ GROUPS = [
             "aws": ["Amazon MQ"],
             "azure": ["Service Bus"],
             "gcp": [],
-            "alibaba": ["Message Queue for RabbitMQ", "AlibabaMQ for Apache RocketMQ"],
+            "alibaba": ["ApsaraMQ for RabbitMQ", "ApsaraMQ for RocketMQ"],
         },
         "notes": "Amazon MQ is categorized under Application Integration "
         "(not Serverless) in products-aws.json; referenced here across "
@@ -1860,7 +1926,7 @@ GROUPS = [
             "aws": ["AWS Step Functions"],
             "azure": ["Logic Apps"],
             "gcp": ["Workflows"],
-            "alibaba": ["Serverless Workflow"],
+            "alibaba": ["CloudFlow"],
         },
         "notes": "Azure Logic Apps is categorized under Integration, GCP "
         "Workflows under Application development — both are cross-"
@@ -2111,7 +2177,7 @@ GROUPS = [
             "aws": ["AWS X-Ray"],
             "azure": ["Azure Monitor"],
             "gcp": ["Cloud Trace"],
-            "alibaba": ["Application Real-Time Monitoring Service", "Tracing Analysis"],
+            "alibaba": ["Application Real-Time Monitoring Service (ARMS)", "Managed Service for OpenTelemetry"],
         },
         "notes": "cloud-compare-en-new.md lists Azure Application "
         "Insights for this row, but it doesn't appear in "
@@ -2224,7 +2290,7 @@ GROUPS = [
             "aws": ["AWS CloudFormation"],
             "azure": ["Azure Resource Manager"],
             "gcp": ["Cloud Deployment Manager"],
-            "alibaba": ["Resource Orchestration Service"],
+            "alibaba": ["Resource Orchestration Service (ROS)"],
         },
         "notes": "",
         "notes-cn": "",
@@ -2239,7 +2305,7 @@ GROUPS = [
             "aws": ["AWS Config"],
             "azure": ["Azure Policy"],
             "gcp": ["Security Command Center"],
-            "alibaba": ["Cloud Config", "Application Configuration Management"],
+            "alibaba": ["CloudConfig"],
         },
         "notes": "",
         "notes-cn": "",
@@ -2396,7 +2462,7 @@ GROUPS = [
             "aws": ["AWS Control Tower"],
             "azure": [],
             "gcp": [],
-            "alibaba": ["Cloud Governance Center"],
+            "alibaba": ["Agentic Cloud Governance Center (ACGC)"],
         },
         "notes": "Matches the Multi-Account Management row in "
         "cloud-compare-en-new.md (document lists Azure Landing Zones, "
@@ -2437,7 +2503,7 @@ GROUPS = [
             "aws": ["Amazon CloudWatch"],
             "azure": ["Azure Monitor"],
             "gcp": ["Cloud Monitoring"],
-            "alibaba": ["CloudMonitor", "Log Service"],
+            "alibaba": ["Cloud Monitor", "Simple Log Service (SLS)"],
         },
         "notes": "Matches the Monitoring and Log Service rows in "
         "cloud-compare-en-new.md. Alibaba Cloud splits the two into "
@@ -2476,7 +2542,7 @@ GROUPS = [
             "aws": ["AWS Systems Manager"],
             "azure": [],
             "gcp": ["Cloud Scheduler"],
-            "alibaba": ["Operation Orchestration Service"],
+            "alibaba": ["CloudOps Orchestration Service"],
         },
         "notes": "cloud-compare-en-new.md lists Azure Automation for "
         "Azure, which doesn't appear in products-azure.json — left "
@@ -2617,7 +2683,6 @@ GROUPS = [
             "aws": ["AWS Sustainability"],
             "azure": [],
             "gcp": ["Carbon Footprint"],
-            "alibaba": ["Energy Expert"],
         },
         "notes": "No direct counterpart row in cloud-compare-en-new.md; "
         "self-defined. Azure has no separately branded carbon-footprint "
@@ -2696,14 +2761,14 @@ GROUPS = [
         "products": {
             "aws": ["Amazon Bedrock"],
             "azure": ["Azure OpenAI in Foundry Models"],
-            "gcp": ["Gemini Enterprise Agent Platform"],
-            "alibaba": ["Model Studio"],
+            "gcp": ["Gemini platform"],
+            "alibaba": ["Alibaba Cloud Model Studio"],
         },
         "notes": "Matches the AI Base Model Service row in "
         "cloud-compare-en-new.md (document lists Azure OpenAI Service, "
         "renamed/restructured into Azure OpenAI in Foundry Models under "
         "Microsoft's AI Foundry branding). GCP's side is filled by "
-        "Gemini Enterprise Agent Platform — the current branding of the "
+        "Gemini platform — the current branding of the "
         "platform formerly known as Vertex AI, which provides access to "
         "the Gemini foundation models. Alibaba Cloud Model Studio is the "
         "GenAI foundation-model platform (Qwen etc.), the direct "
@@ -2711,7 +2776,7 @@ GROUPS = [
         "notes-cn": "对应 cloud-compare-en-new.md 的 AI Base Model "
         "Service 行（文档给的 Azure OpenAI Service 已经在微软 AI Foundry"
         "品牌下重组为 Azure OpenAI in Foundry Models）。GCP 一侧由 "
-        "Gemini Enterprise Agent Platform 补上——即原 Vertex AI 平台的"
+        "Gemini platform 补上——即原 Vertex AI 平台的"
         "现品牌，提供 Gemini 系列基础模型。阿里云 Model Studio 是生成式 "
         "AI 基础模型平台（通义千问等），与 Bedrock / Azure OpenAI "
         "直接对应。",
@@ -2760,7 +2825,7 @@ GROUPS = [
             "aws": ["Amazon Lex"],
             "azure": ["Azure AI Bot Service"],
             "gcp": ["Dialogflow CX", "Dialogflow ES"],
-            "alibaba": ["Intelligent Service Robot"],
+            "alibaba": ["Beebot"],
         },
         "notes": "",
         "notes-cn": "",
@@ -2797,7 +2862,6 @@ GROUPS = [
             "aws": ["Amazon Personalize"],
             "azure": [],
             "gcp": [],
-            "alibaba": ["AIRec"],
         },
         "notes": "Matches the Personalized Recommendation row in "
         "cloud-compare-en-new.md. The document's GCP counterpart, "
@@ -2855,21 +2919,21 @@ GROUPS = [
         "products": {
             "aws": ["Amazon SageMaker AI"],
             "azure": ["Azure Machine Learning"],
-            "gcp": ["Gemini Enterprise Agent Platform"],
-            "alibaba": ["Machine Learning Platform For AI"],
+            "gcp": ["Gemini platform"],
+            "alibaba": ["Platform for AI (PAI)"],
         },
         "notes": "Matches the Machine Learning Platform row (and the "
         "related ML Model Registry/Pipeline/Feature Store/Deployment/"
         "Monitoring rows, which all point to the same three platform "
         "products in cloud-compare-en-new.md) — consolidated into one "
         "group rather than five near-duplicates. GCP's side is filled by "
-        "Gemini Enterprise Agent Platform, the current branding of the "
+        "Gemini platform, the current branding of the "
         "platform formerly known as Vertex AI — an end-to-end platform "
         "for building, deploying and governing ML/AI models and agents.",
         "notes-cn": "对应 Machine Learning Platform 行（以及文档里指向"
         "同样三个平台产品的 ML Model Registry/Pipeline/Feature Store/"
         "Deployment/Monitoring 几行，这里合并成一个分组而不是拆五个高度"
-        "重复的分组）。GCP 一侧由 Gemini Enterprise Agent Platform "
+        "重复的分组）。GCP 一侧由 Gemini platform "
         "补上，即原 Vertex AI 平台的现品牌——覆盖 ML/AI 模型与 Agent "
         "构建、部署、治理全生命周期的端到端平台。",
     },
@@ -2919,7 +2983,7 @@ GROUPS = [
             "aws": ["AWS Identity and Access Management"],
             "azure": ["Microsoft Entra ID (formerly Azure AD)"],
             "gcp": ["Identity and Access Management (IAM)"],
-            "alibaba": ["Resource Access Management"],
+            "alibaba": ["Resource Access Management (RAM)"],
         },
         "notes": "Matches the Identity Access Management row in "
         "cloud-compare-en-new.md.",
@@ -2936,7 +3000,7 @@ GROUPS = [
             "aws": ["Amazon Cognito"],
             "azure": ["Microsoft Entra External ID"],
             "gcp": ["Identity Platform"],
-            "alibaba": ["IDaaS"],
+            "alibaba": ["Identity as a Service (IDaaS)"],
         },
         "notes": "Matches the Identity Authentication Service / External "
         "Identity Management rows in cloud-compare-en-new.md (document "
@@ -3050,7 +3114,7 @@ GROUPS = [
             "aws": ["Amazon Macie"],
             "azure": ["Azure Information Protection"],
             "gcp": ["Sensitive Data Protection"],
-            "alibaba": ["Sensitive Data Discovery & Protection"],
+            "alibaba": ["Data Security Center (Original SDDP)"],
         },
         "notes": "cloud-compare-en-new.md lists GCP's product as Cloud "
         "DLP, which Google has since rebranded to Sensitive Data "
@@ -3118,7 +3182,7 @@ GROUPS = [
             "aws": ["AWS Certificate Manager", "AWS Private Certificate Authority"],
             "azure": ["Azure Key Vault"],
             "gcp": ["Certificate Authority Service"],
-            "alibaba": ["Certificate Management Service(Original SSL Certificate)"],
+            "alibaba": ["Certificate Management Service (Original SSL Certificate)"],
         },
         "notes": "Consolidates the document's separate Certificate "
         "Management Service and Private Certificate Authority rows — "
@@ -3138,7 +3202,6 @@ GROUPS = [
             "aws": ["AWS CloudHSM"],
             "azure": ["Azure Cloud HSM"],
             "gcp": ["Cloud HSM"],
-            "alibaba": ["Data Encryption Service"],
         },
         "notes": "AWS CloudHSM is categorized under Cryptography & PKI "
         "(not Security, Identity, & Compliance) in products-aws.json; "
@@ -3159,7 +3222,7 @@ GROUPS = [
             "aws": ["AWS Key Management Service"],
             "azure": ["Azure Key Vault"],
             "gcp": ["Cloud Key Management Service"],
-            "alibaba": ["Key Management Service"],
+            "alibaba": ["Key Management Service (KMS)"],
         },
         "notes": "AWS Key Management Service is categorized under "
         "Cryptography & PKI (not Security, Identity, & Compliance) in "
@@ -3250,7 +3313,7 @@ GROUPS = [
             "aws": ["AWS WAF"],
             "azure": ["Azure Web Application Firewall"],
             "gcp": ["Google Cloud Armor"],
-            "alibaba": ["Web Application Firewall"],
+            "alibaba": ["Web Application Firewall (WAF)"],
         },
         "notes": "Google Cloud Armor is reused across "
         "sec-firewall-management / sec-network-firewall / "
@@ -3311,7 +3374,7 @@ GROUPS = [
             "aws": ["AWS Security Incident Response"],
             "azure": [],
             "gcp": [],
-            "alibaba": ["Managed Security Service"],
+            "alibaba": ["Managed Security Service (MSS)"],
         },
         "notes": "No direct counterpart row in cloud-compare-en-new.md; "
         "self-defined. No standalone managed-incident-response product "
@@ -3477,7 +3540,7 @@ GROUPS = [
             "aws": ["Amazon Managed Streaming for Apache Kafka"],
             "azure": [],
             "gcp": [],
-            "alibaba": ["Message Queue for Apache Kafka"],
+            "alibaba": ["ApsaraMQ for Kafka"],
         },
         "notes": "No direct counterpart row in cloud-compare-en-new.md; "
         "self-defined. No separately branded managed-Kafka product was "
@@ -3519,7 +3582,7 @@ GROUPS = [
             "aws": ["Amazon Redshift"],
             "azure": ["Azure Synapse Analytics"],
             "gcp": ["BigQuery"],
-            "alibaba": ["MaxCompute", "Hologres", "AnalyticDB for MySQL", "AnalyticDB for PostgreSQL", "ApsaraDB for ClickHouse"],
+            "alibaba": ["MaxCompute", "Hologres", "AnalyticDB", "ApsaraDB for ClickHouse"],
         },
         "notes": "Azure Synapse Analytics and BigQuery are reused from "
         "analytics-interactive-query since Azure/GCP don't split "
@@ -3592,7 +3655,7 @@ GROUPS = [
             "aws": ["AWS Lake Formation"],
             "azure": ["Data Lake Analytics"],
             "gcp": [],
-            "alibaba": ["Data Lake Formation"],
+            "alibaba": ["Data Lake Formation (DLF)"],
         },
         "notes": "Matches the Data Lake Analytics row in "
         "cloud-compare-en-new.md (document lists GCP's counterpart as "
@@ -3822,7 +3885,7 @@ GROUPS = [
             "aws": ["Amazon CloudFront"],
             "azure": ["Azure Content Delivery Network"],
             "gcp": ["Cloud CDN"],
-            "alibaba": ["Alibaba Cloud CDN", "Dynamic Content Delivery Network", "Secure Content Delivery"],
+            "alibaba": ["CDN"],
         },
         "notes": "",
         "notes-cn": "",
@@ -3837,7 +3900,7 @@ GROUPS = [
             "aws": ["Amazon Route 53"],
             "azure": ["Azure DNS"],
             "gcp": ["Cloud DNS"],
-            "alibaba": ["Alibaba Cloud DNS", "Alibaba Cloud PrivateZone", "EMAS HTTPDNS"],
+            "alibaba": ["Alibaba Cloud DNS (DNS)", "Alibaba Cloud DNS PrivateZone", "HTTPDNS"],
         },
         "notes": "",
         "notes-cn": "",
@@ -3852,7 +3915,7 @@ GROUPS = [
             "aws": ["Amazon Route 53"],
             "azure": [],
             "gcp": ["Cloud Domains"],
-            "alibaba": ["Domains", "WHOIS"],
+            "alibaba": ["Domain Names and Website", "WHOIS"],
         },
         "notes": "Matches the Domain Registration and Domain Whois rows in "
         "cloud-compare-en-new.md. AWS Route 53 covers both DNS hosting "
@@ -3873,7 +3936,7 @@ GROUPS = [
             "aws": ["Amazon Virtual Private Cloud"],
             "azure": ["Azure Virtual Network"],
             "gcp": ["Virtual Private Cloud"],
-            "alibaba": ["Virtual Private Cloud"],
+            "alibaba": ["Virtual Private Cloud (VPC)"],
         },
         "notes": "",
         "notes-cn": "",
@@ -3888,7 +3951,7 @@ GROUPS = [
             "aws": ["AWS App Mesh"],
             "azure": [],
             "gcp": [],
-            "alibaba": ["Alibaba Cloud Service Mesh"],
+            "alibaba": ["Service Mesh (ASM)"],
         },
         "notes": "Matches the Service Mesh row in cloud-compare-en-new.md "
         "(document lists Azure Service Fabric Mesh and GCP Traffic "
@@ -3908,7 +3971,7 @@ GROUPS = [
             "aws": ["AWS Virtual Private Network"],
             "azure": ["Azure VPN Gateway"],
             "gcp": ["Cloud VPN"],
-            "alibaba": ["VPN Gateway"],
+            "alibaba": ["VPN Gateway (VPN)"],
         },
         "notes": "Consolidates the document's separate VPN Client and "
         "Site-to-Site VPN rows — AWS documents a single unified "
@@ -3967,7 +4030,7 @@ GROUPS = [
             "aws": ["AWS Global Accelerator"],
             "azure": ["Azure Front Door"],
             "gcp": [],
-            "alibaba": ["Global Accelerator"],
+            "alibaba": ["Global Accelerator (GA)"],
         },
         "notes": "Matches the Global Accelerator row in "
         "cloud-compare-en-new.md; GCP's Premium Tier Networking doesn't "
@@ -4008,7 +4071,7 @@ GROUPS = [
             "aws": ["Elastic Load Balancing"],
             "azure": ["Azure Load Balancer"],
             "gcp": ["Cloud Load Balancing"],
-            "alibaba": ["Server Load Balancer"],
+            "alibaba": ["Server Load Balancer (SLB)"],
         },
         "notes": "",
         "notes-cn": "",
@@ -4045,7 +4108,7 @@ GROUPS = [
             "aws": ["AWS Global Accelerator"],
             "azure": ["Azure Traffic Manager"],
             "gcp": ["Cloud Load Balancing"],
-            "alibaba": ["Global Traffic Manager"],
+            "alibaba": ["Global Traffic Manager (GTM)"],
         },
         "notes": "AWS Global Accelerator and Cloud Load Balancing are "
         "reused from net-global-accelerator / net-load-balancing since "
@@ -4067,7 +4130,7 @@ GROUPS = [
             "aws": [],
             "azure": ["Azure Virtual WAN"],
             "gcp": ["Network Connectivity Center"],
-            "alibaba": ["Cloud Enterprise Network", "Smart Access Gateway"],
+            "alibaba": ["Cloud Enterprise Network (CEN)", "Smart Access Gateway (SAG)"],
         },
         "notes": "Matches the Wide Area Network Service / Transit "
         "Gateway / Network Connectivity Center rows in "
@@ -4170,7 +4233,7 @@ GROUPS = [
             "aws": ["Amazon Chime"],
             "azure": [],
             "gcp": [],
-            "alibaba": ["Dedicated DingTalk"],
+            "alibaba": ["DingTalk Enterprise"],
         },
         "notes": "Matches the Collaboration Communication row in "
         "cloud-compare-en-new.md (document lists Microsoft Teams and "
@@ -4315,7 +4378,7 @@ GROUPS = [
             ],
             "azure": [],
             "gcp": [],
-            "alibaba": ["Short Message Service", "ChatAPP"],
+            "alibaba": ["Short Message Service (SMS)", "Chat App Message Service"],
         },
         "notes": "No direct counterpart row in cloud-compare-en-new.md; "
         "self-defined, consolidating AWS's three channel-specific "
@@ -4426,7 +4489,7 @@ GROUPS = [
             "aws": ["AWS Migration Hub"],
             "azure": ["Azure Catalyst"],
             "gcp": [],
-            "alibaba": ["Cloud Migration Hub"],
+            "alibaba": ["Cloud Migration Hub (CMH)"],
         },
         "notes": "Azure Catalyst (renamed from \"Azure Migrate\" — the "
         "old azure-migrate URL now redirects there) is reused from "
@@ -4577,7 +4640,7 @@ GROUPS = [
             "aws": ["AWS Elemental MediaConvert"],
             "azure": [],
             "gcp": ["Transcoder API"],
-            "alibaba": ["ApsaraVideo for Media Processing"],
+            "alibaba": ["ApsaraVideo Media Processing (MPS)"],
         },
         "notes": "Matches the Media Transcoding / Video Transcoding rows "
         "in cloud-compare-en-new.md (document lists Azure Media "
@@ -4695,7 +4758,7 @@ GROUPS = [
             "aws": ["AWS IoT Core"],
             "azure": ["Azure IoT Hub"],
             "gcp": [],
-            "alibaba": ["IoT Platform", "AliwareMQ for IoT"],
+            "alibaba": ["ApsaraMQ for MQTT"],
         },
         "notes": "Consolidates the IoT Core Service / IoT Data Analysis / "
         "IoT Event Processing rows in cloud-compare-en-new.md, which all "
@@ -4754,7 +4817,6 @@ GROUPS = [
             "aws": ["AWS IoT Greengrass"],
             "azure": ["Azure IoT Edge"],
             "gcp": [],
-            "alibaba": ["Link IoT Edge"],
         },
         "notes": "Matches the Edge Computing row in "
         "cloud-compare-en-new.md; GCP's Cloud IoT Edge was retired "
@@ -4864,7 +4926,7 @@ GROUPS = [
             "aws": ["Amazon Elastic Block Store"],
             "azure": ["Azure Disk Storage"],
             "gcp": ["Persistent Disk"],
-            "alibaba": ["Elastic Block Storage"],
+            "alibaba": ["Elastic Block Storage (EBS)"],
         },
         "notes": "cloud-compare-en-new.md lists Azure Managed Disks for "
         "Azure — Microsoft has since renamed this product line to Azure "
@@ -4883,7 +4945,7 @@ GROUPS = [
             "aws": ["Amazon Elastic File System", "Amazon FSx"],
             "azure": ["Azure Files"],
             "gcp": ["Filestore"],
-            "alibaba": ["Apsara File Storage NAS"],
+            "alibaba": ["File Storage NAS"],
         },
         "notes": "Consolidates the document's separate File Storage "
         "Service and File System Service rows — both AWS products (EFS "
@@ -4905,7 +4967,7 @@ GROUPS = [
             "aws": ["Amazon Simple Storage Service"],
             "azure": ["Azure Blob Storage"],
             "gcp": ["Cloud Storage"],
-            "alibaba": ["Object Storage Service"],
+            "alibaba": ["Object Storage Service (OSS)"],
         },
         "notes": "Same three products already referenced under "
         "serverless-object-storage (Serverless) and "
@@ -4946,7 +5008,7 @@ GROUPS = [
             "aws": ["AWS Backup"],
             "azure": ["Azure Backup"],
             "gcp": ["Backup and DR"],
-            "alibaba": ["Hybrid Backup Recovery", "Database Backup"],
+            "alibaba": ["Cloud Backup"],
         },
         "notes": "",
         "notes-cn": "",
@@ -5007,7 +5069,7 @@ GROUPS = [
             "aws": ["AWS Storage Gateway"],
             "azure": [],
             "gcp": [],
-            "alibaba": ["Cloud Storage Gateway"],
+            "alibaba": ["Cloud Storage Gateway (CSG)"],
         },
         "notes": "Matches the Storage Gateway Service row in "
         "cloud-compare-en-new.md (document lists Azure Storage Gateway, "
@@ -5032,7 +5094,7 @@ GROUPS = [
             "aws": ["Amazon Elastic Container Registry"],
             "azure": ["Azure Container Registry"],
             "gcp": ["Artifact Registry"],
-            "alibaba": ["Container Registry"],
+            "alibaba": ["Container Registry (ACR)"],
         },
         "notes": "GCP's Artifact Registry is reused from "
         "devtools-artifact-repository — Google consolidated its "
@@ -5071,7 +5133,7 @@ GROUPS = [
             "aws": ["Amazon Elastic Kubernetes Service"],
             "azure": ["Azure Kubernetes Service (AKS)"],
             "gcp": ["Google Kubernetes Engine documentation"],
-            "alibaba": ["Container Service for Kubernetes", "ACK One"],
+            "alibaba": ["Container Service for Kubernetes (ACK)", "Distributed Cloud Container Platform for Kubernetes"],
         },
         "notes": "Azure Kubernetes Service is reused from the Compute "
         "category's unmapped-tracking (it's tagged Compute in "
@@ -5259,7 +5321,6 @@ GROUPS = [
             "aws": ["AWS Device Farm"],
             "azure": ["Azure DevTest Labs"],
             "gcp": [],
-            "alibaba": ["EMAS Mobile Testing"],
         },
         "notes": "Matches the Mobile Application Testing row in "
         "cloud-compare-en-new.md. Azure DevTest Labs is broader in "
@@ -5388,7 +5449,7 @@ GROUPS = [
             "aws": ["Amazon WorkSpaces", "Amazon WorkSpaces Core"],
             "azure": ["Azure Virtual Desktop"],
             "gcp": [],
-            "alibaba": ["Elastic Desktop Service"],
+            "alibaba": ["Elastic Desktop Service (EDS)"],
         },
         "notes": "Matches the Virtual Desktop row in "
         "cloud-compare-en-new.md. WorkSpaces Core is the bare VDI "
@@ -5657,7 +5718,6 @@ GROUPS = [
             "aws": ["Amazon Managed Blockchain"],
             "azure": [],
             "gcp": ["Blockchain Node Engine"],
-            "alibaba": ["Blockchain as a Service"],
         },
         "notes": "Matches the Blockchain Platform row in "
         "cloud-compare-en-new.md. The document lists the (now-"

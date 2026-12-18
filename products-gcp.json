@@ -1,8 +1,8 @@
 {
   "source": "https://docs.cloud.google.com/",
   "module": "Google Cloud product catalog",
-  "fetchedAt": "2026-12-07",
-  "totalProducts": 217,
+  "fetchedAt": "2026-12-18",
+  "totalProducts": 219,
   "products": [
     {
       "name": "Access Approval",
@@ -52,8 +52,8 @@
     {
       "name": "Agent observability",
       "categories": [
-        "Observability and monitoring",
-        "Security"
+        "Security",
+        "Observability and monitoring"
       ],
       "description": "Learn how Google Cloud supports agent observability.",
       "link": "https://docs.cloud.google.com/stackdriver/docs/observability/agent-observability",
@@ -76,15 +76,6 @@
       "description": "A centralized catalog for discovering and registering agents and MCP servers.",
       "link": "https://docs.cloud.google.com/agent-registry",
       "id": "agent-registry"
-    },
-    {
-      "name": "Agent Studio overview",
-      "categories": [
-        "AI and ML"
-      ],
-      "description": "Explore the capabilities of Agent Studio for discovering models, engineering prompts, and building AI agents in Agent Platform.",
-      "link": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/agent-studio",
-      "id": "agent-studio"
     },
     {
       "name": "AI Commerce Search in Gemini Enterprise for Customer Experience",
@@ -127,8 +118,8 @@
     {
       "name": "Anti Money Laundering AI",
       "categories": [
-        "Industry solutions",
-        "AI and ML"
+        "AI and ML",
+        "Industry solutions"
       ],
       "description": "An ML engine which takes customer data and training labels to create a tailored model covering an extensible typology of risks for AML.",
       "link": "https://docs.cloud.google.com/financial-services/anti-money-laundering/docs",
@@ -146,9 +137,9 @@
     {
       "name": "API Keys API Documentation",
       "categories": [
-        "Application development",
+        "Cross-product",
         "Security",
-        "Cross-product"
+        "Application development"
       ],
       "description": "Manages the API keys associated with developer projects.",
       "link": "https://docs.cloud.google.com/api-keys/docs",
@@ -367,8 +358,8 @@
     {
       "name": "Certificate Manager",
       "categories": [
-        "Networking",
-        "Security"
+        "Security",
+        "Networking"
       ],
       "description": "Enables centralized management of SSL certificates for Cloud Load Balancing.",
       "link": "https://docs.cloud.google.com/certificate-manager/docs",
@@ -512,8 +503,8 @@
     {
       "name": "Cloud Healthcare API",
       "categories": [
-        "Industry solutions",
-        "Application development"
+        "Application development",
+        "Industry solutions"
       ],
       "description": "Allows users to manage healthcare data within Google Cloud.",
       "link": "https://docs.cloud.google.com/healthcare-api/docs",
@@ -549,8 +540,8 @@
     {
       "name": "Cloud Interconnect",
       "categories": [
-        "Security",
-        "Networking"
+        "Networking",
+        "Security"
       ],
       "description": "Enterprise-grade connections to your Google Virtual Private Cloud network.",
       "link": "https://docs.cloud.google.com/network-connectivity/docs/interconnect",
@@ -559,8 +550,8 @@
     {
       "name": "Cloud Intrusion Detection System",
       "categories": [
-        "Networking",
-        "Security"
+        "Security",
+        "Networking"
       ],
       "description": "Monitors your networks, and alerts when it detects malicious activity. Powered by Palo Alto Networks.",
       "link": "https://docs.cloud.google.com/intrusion-detection-system/docs",
@@ -578,8 +569,8 @@
     {
       "name": "Cloud Load Balancing",
       "categories": [
-        "Security",
-        "Networking"
+        "Networking",
+        "Security"
       ],
       "description": "Allows you to put your resources behind a single IP address that is externally accessible or internal to your Virtual Private Cloud network.",
       "link": "https://docs.cloud.google.com/load-balancing/docs",
@@ -597,9 +588,9 @@
     {
       "name": "Cloud Logging",
       "categories": [
+        "Observability and monitoring",
         "Security",
-        "Networking",
-        "Observability and monitoring"
+        "Networking"
       ],
       "description": "A fully managed service that allows you to store, search, analyze, monitor, and alert on logging data.",
       "link": "https://docs.cloud.google.com/logging/docs",
@@ -646,8 +637,8 @@
     {
       "name": "Cloud Profiler",
       "categories": [
-        "Observability and monitoring",
-        "Security"
+        "Security",
+        "Observability and monitoring"
       ],
       "description": "A statistical, low-overhead profiler that continuously gathers CPU usage and memory-allocation information from your production applications.",
       "link": "https://docs.cloud.google.com/profiler/docs",
@@ -809,8 +800,8 @@
     {
       "name": "Cloud Trace",
       "categories": [
-        "Security",
-        "Observability and monitoring"
+        "Observability and monitoring",
+        "Security"
       ],
       "description": "A distributed tracing system that collects latency data from your applications and displays it in the Google Cloud console.",
       "link": "https://docs.cloud.google.com/trace/docs",
@@ -838,8 +829,8 @@
     {
       "name": "Cloud VPN",
       "categories": [
-        "Security",
-        "Networking"
+        "Networking",
+        "Security"
       ],
       "description": "Use IPsec VPN tunnels to connect your peer network to your Virtual Private Cloud (VPC) network.",
       "link": "https://docs.cloud.google.com/network-connectivity/docs/vpn",
@@ -885,8 +876,8 @@
     {
       "name": "Compute Engine",
       "categories": [
-        "Compute",
-        "Cross-product"
+        "Cross-product",
+        "Compute"
       ],
       "description": "A computing and hosting service that lets you create and run virtual machines on Google infrastructure.",
       "link": "https://docs.cloud.google.com/compute/docs",
@@ -1019,9 +1010,9 @@
     {
       "name": "Deep Learning VM Images",
       "categories": [
+        "AI and ML",
         "Cross-product",
-        "Compute",
-        "AI and ML"
+        "Compute"
       ],
       "description": "A Compute Engine virtual machine optimized for deep learning applications and high performance computing.",
       "link": "https://docs.cloud.google.com/deep-learning-vm/docs",
@@ -1039,9 +1030,9 @@
     {
       "name": "Developer Device Platform",
       "categories": [
-        "Application development",
+        "AI and ML",
         "Cross-product",
-        "AI and ML"
+        "Application development"
       ],
       "description": "A next-generation, commercial-grade platform for remote device orchestration.",
       "link": "https://docs.cloud.google.com/developer-device-platform",
@@ -1113,8 +1104,8 @@
     {
       "name": "Error Reporting",
       "categories": [
-        "Observability and monitoring",
-        "Security"
+        "Security",
+        "Observability and monitoring"
       ],
       "description": "Aggregate and display errors produced by applications running on Google Cloud.",
       "link": "https://docs.cloud.google.com/error-reporting/docs",
@@ -1175,6 +1166,15 @@
       "id": "docs"
     },
     {
+      "name": "Gemini - Enterprise, Enterprise Plus, and Pay-as-you-go plans",
+      "categories": [
+        "AI and ML"
+      ],
+      "description": "Documentation for the Enterprise, Enterprise Plus, and Pay-as-you-go plans.",
+      "link": "https://docs.cloud.google.com/gemini-enterprise/client/enterprise",
+      "id": "enterprise"
+    },
+    {
       "name": "Gemini Cloud Assist",
       "categories": [
         "AI and ML"
@@ -1202,15 +1202,6 @@
       "id": "docs"
     },
     {
-      "name": "Gemini Enterprise Agent Platform",
-      "categories": [
-        "AI and ML"
-      ],
-      "description": "Gemini Enterprise Agent Platform is a central console designed for platform and security administrators to build, scale, monitor, optimize, and govern the entire lifecycle of AI agents.",
-      "link": "https://docs.cloud.google.com/gemini-enterprise-agent-platform",
-      "id": "gemini-enterprise-agent-platform"
-    },
-    {
       "name": "Gemini for Google Cloud",
       "categories": [
         "AI and ML"
@@ -1229,10 +1220,28 @@
       "id": "docs"
     },
     {
+      "name": "Gemini platform",
+      "categories": [
+        "AI and ML"
+      ],
+      "description": "The Gemini platform is a central console designed for platform and security administrators to build, scale, monitor, optimize, and govern the entire lifecycle of AI agents.",
+      "link": "https://docs.cloud.google.com/gemini/platform",
+      "id": "platform"
+    },
+    {
+      "name": "Gemini Team - Standard and Premium plans",
+      "categories": [
+        "AI and ML"
+      ],
+      "description": "Documentation for the Gemini Team Standard and Premium plans.",
+      "link": "https://docs.cloud.google.com/gemini-enterprise/client/team",
+      "id": "team"
+    },
+    {
       "name": "Google Cloud Armor",
       "categories": [
-        "Security",
-        "Networking"
+        "Networking",
+        "Security"
       ],
       "description": "Protect your services against denial of service and web attacks using Google’s global infrastructure and security systems.",
       "link": "https://docs.cloud.google.com/armor/docs",
@@ -1316,8 +1325,8 @@
     {
       "name": "Google Cloud Observability documentation",
       "categories": [
-        "Observability and monitoring",
-        "Security"
+        "Security",
+        "Observability and monitoring"
       ],
       "description": "A set of services that help you understand the behavior, health, and performance of your applications and the systems that they run on.",
       "link": "https://docs.cloud.google.com/stackdriver/docs/observability",
@@ -1463,9 +1472,9 @@
     {
       "name": "Live Stream API",
       "categories": [
+        "AI and ML",
         "Application development",
-        "Industry solutions",
-        "AI and ML"
+        "Industry solutions"
       ],
       "description": "Transcodes live, linear video streams into modern and next generation formats for broadcasters, production companies, and other media businesses.",
       "link": "https://docs.cloud.google.com/livestream/docs",
@@ -1591,8 +1600,8 @@
     {
       "name": "Migrate to Containers",
       "categories": [
-        "Application hosting",
-        "Migration"
+        "Migration",
+        "Application hosting"
       ],
       "description": "Converts VM-based workloads into containers in Google Kubernetes Engine (GKE).",
       "link": "https://docs.cloud.google.com/migrate/containers/docs",
@@ -1655,8 +1664,8 @@
     {
       "name": "Oracle on Google Cloud Compute",
       "categories": [
-        "Databases",
         "Cross-product",
+        "Databases",
         "Compute"
       ],
       "description": "Run Oracle workloads on Google Cloud.",
@@ -1814,8 +1823,8 @@
     {
       "name": "Service Usage",
       "categories": [
-        "Cross-product",
-        "Application development"
+        "Application development",
+        "Cross-product"
       ],
       "description": "List and manage APIs and services in your Google Cloud projects.",
       "link": "https://docs.cloud.google.com/service-usage/docs",
@@ -1824,8 +1833,8 @@
     {
       "name": "Shielded VM",
       "categories": [
-        "Cross-product",
-        "Compute"
+        "Compute",
+        "Cross-product"
       ],
       "description": "Provides verifiable integrity of your Compute Engine VM instances to help defend against rootkits and bootkits.",
       "link": "https://docs.cloud.google.com/compute/shielded-vm/docs",
@@ -1862,12 +1871,21 @@
       "name": "Storage Transfer Service",
       "categories": [
         "Data analytics",
-        "Storage",
-        "Migration"
+        "Migration",
+        "Storage"
       ],
       "description": "Transfer your data from one cloud to another.",
       "link": "https://docs.cloud.google.com/storage-transfer/docs/overview",
       "id": "overview"
+    },
+    {
+      "name": "Studio overview",
+      "categories": [
+        "AI and ML"
+      ],
+      "description": "Explore the studio to discover models, configure system instructions and parameters, compare responses side by side, and build agents and web apps in the Gemini platform.",
+      "link": "https://docs.cloud.google.com/gemini/platform/studio",
+      "id": "studio"
     },
     {
       "name": "Telecom Network Automation",
@@ -1890,9 +1908,9 @@
     {
       "name": "Transcoder API",
       "categories": [
-        "Industry solutions",
+        "AI and ML",
         "Application development",
-        "AI and ML"
+        "Industry solutions"
       ],
       "description": "Transcodes videos into modern and next generation formats for broadcasters, production companies, and other media businesses.",
       "link": "https://docs.cloud.google.com/transcoder/docs",
@@ -1901,9 +1919,9 @@
     {
       "name": "Transfer Appliance",
       "categories": [
-        "Migration",
         "Data analytics",
-        "Storage"
+        "Storage",
+        "Migration"
       ],
       "description": "Hardware that lets you capture and securely migrate your data to Google Cloud without disrupting business operations.",
       "link": "https://docs.cloud.google.com/transfer-appliance/docs/4.0/overview",
@@ -1939,9 +1957,9 @@
     {
       "name": "Video Stitcher API",
       "categories": [
+        "Industry solutions",
         "AI and ML",
-        "Application development",
-        "Industry solutions"
+        "Application development"
       ],
       "description": "Dynamically generates video on demand content for delivery to client devices.",
       "link": "https://docs.cloud.google.com/video-stitcher/docs",
@@ -1959,8 +1977,8 @@
     {
       "name": "Vision API Product Search",
       "categories": [
-        "AI and ML",
-        "Industry solutions"
+        "Industry solutions",
+        "AI and ML"
       ],
       "description": "Enables retailers to create a set of products and of reference images that visually describe the product from a set of viewpoints.",
       "link": "https://docs.cloud.google.com/vision/product-search/docs",
