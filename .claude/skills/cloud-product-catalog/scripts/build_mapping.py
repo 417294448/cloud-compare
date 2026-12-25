@@ -450,7 +450,6 @@ DESCRIPTION_CN = {
         "Amazon Data Firehose": "全托管的实时流数据投递服务",
         "Amazon DataZone": "借助内置治理能力打通组织边界的数据",
         "Amazon EMR": "托管式 Hadoop 框架",
-        "Amazon FinSpace": "存储、编目、准备和分析金融行业数据",
         "Amazon Kinesis": "分析实时视频和数据流",
         "Amazon Managed Service for Apache Flink": "使用 Apache Flink 处理和分析流数据",
         "Amazon Managed Streaming for Apache Kafka": "全托管的 Apache Kafka 服务",
@@ -3807,24 +3806,6 @@ GROUPS = [
         "was found for Azure/GCP in this data set.",
         "notes-cn": "cloud-compare-en-new.md 未单独列出此行，按产品定位"
         "自拟。Azure/GCP 在这份数据里都没有单独品牌化的实体解析产品。",
-    },
-    {
-        "id": "analytics-financial-data-workspace",
-        "category": "Analytics",
-        "name": "Financial Industry Data Workspace",
-        "name-cn": "金融行业数据工作空间",
-        "confidence": "low",
-        "products": {
-            "aws": ["Amazon FinSpace"],
-            "azure": [],
-            "gcp": [],
-        },
-        "notes": "No direct counterpart row in cloud-compare-en-new.md; "
-        "self-defined. No industry-specific financial-data workspace "
-        "product was found for Azure/GCP in this data set.",
-        "notes-cn": "cloud-compare-en-new.md 未单独列出此行，按产品定位"
-        "自拟。Azure/GCP 在这份数据里都没有面向金融行业的专属数据工作"
-        "空间产品。",
     },
     {
         "id": "analytics-saas-integration",

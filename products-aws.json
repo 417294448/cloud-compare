@@ -1,8 +1,8 @@
 {
   "source": "https://docs.aws.amazon.com/",
   "module": "Product guides & references",
-  "fetchedAt": "2026-12-18",
-  "totalProducts": 318,
+  "fetchedAt": "2026-12-25",
+  "totalProducts": 317,
   "products": [
     {
       "name": "Agent Toolkit for AWS",
@@ -423,15 +423,6 @@
       "description": "Serverless event bus for SaaS apps and AWS services",
       "link": "https://docs.aws.amazon.com/eventbridge/",
       "id": "eventbridge"
-    },
-    {
-      "name": "Amazon FinSpace",
-      "categories": [
-        "Analytics"
-      ],
-      "description": "Store, catalog, prepare, and analyze financial industry data",
-      "link": "https://docs.aws.amazon.com/finspace/",
-      "id": "finspace"
     },
     {
       "name": "Amazon Forecast",

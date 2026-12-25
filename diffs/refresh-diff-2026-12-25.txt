@@ -1,0 +1,126 @@
+============================================================
+操作: AWS 产品目录抓取
+文件: products-aws.json
+时间: 2026-12-25T23:01:30
+
+变更摘要:
+  下线/移除产品（1 个）: Amazon FinSpace
+  产品总数: 318 -> 317
+  抓取日期: 2026-12-18 -> 2026-12-25
+--- products-aws.json
++++ products-aws.json
+@@ -1,8 +1,8 @@
+ {
+   "source": "https://docs.aws.amazon.com/",
+   "module": "Product guides & references",
+-  "fetchedAt": "2026-12-18",
+-  "totalProducts": 318,
++  "fetchedAt": "2026-12-25",
++  "totalProducts": 317,
+   "products": [
+     {
+       "name": "Agent Toolkit for AWS",
+@@ -423,15 +423,6 @@
+       "description": "Serverless event bus for SaaS apps and AWS services",
+       "link": "https://docs.aws.amazon.com/eventbridge/",
+       "id": "eventbridge"
+-    },
+-    {
+-      "name": "Amazon FinSpace",
+-      "categories": [
+-        "Analytics"
+-      ],
+-      "description": "Store, catalog, prepare, and analyze financial industry data",
+-      "link": "https://docs.aws.amazon.com/finspace/",
+-      "id": "finspace"
+     },
+     {
+       "name": "Amazon Forecast",
+
+============================================================
+操作: Azure 产品目录抓取
+文件: products-azure.json
+时间: 2026-12-25T23:01:49
+
+变更摘要:
+  抓取日期: 2026-12-18 -> 2026-12-25
+--- products-azure.json
++++ products-azure.json
+@@ -1,7 +1,7 @@
+ {
+   "source": "https://azure.microsoft.com/en-us/products",
+   "module": "Browse all Azure products (by category)",
+-  "fetchedAt": "2026-12-18",
++  "fetchedAt": "2026-12-25",
+   "totalProducts": 203,
+   "products": [
+     {
+
+============================================================
+操作: 阿里云产品目录抓取
+文件: products-alibabacloud.json
+时间: 2026-12-25T23:05:36
+
+变更摘要:
+  抓取日期: 2026-12-18 -> 2026-12-25
+--- products-alibabacloud.json
++++ products-alibabacloud.json
+@@ -1,7 +1,7 @@
+ {
+   "source": "https://www.alibabacloud.com/en/product",
+   "module": "Alibaba Cloud product catalog",
+-  "fetchedAt": "2026-12-18",
++  "fetchedAt": "2026-12-25",
+   "totalProducts": 182,
+   "products": [
+     {
+
+============================================================
+操作: 跨云产品映射重建
+文件: product-mapping.json
+时间: 2026-12-25T23:10:04
+
+变更摘要:
+  映射分组数: 215 -> 214
+  生成时间: 2026-12-18 -> 2026-12-25
+--- product-mapping.json
++++ product-mapping.json
+@@ -1,6 +1,6 @@
+ {
+   "taxonomy": "aws",
+-  "generatedAt": "2026-12-18",
++  "generatedAt": "2026-12-25",
+   "pilotCategories": [
+     "AWS Management Console",
+     "Analytics",
+@@ -4799,29 +4799,6 @@
+       "notes-cn": "cloud-compare-en-new.md 未单独列出此行，按产品定位自拟。Azure/GCP 在这份数据里都没有单独品牌化的实体解析产品。"
+     },
+     {
+-      "id": "analytics-financial-data-workspace",
+-      "category": "Analytics",
+-      "category-cn": "分析",
+-      "name": "Financial Industry Data Workspace",
+-      "name-cn": "金融行业数据工作空间",
+-      "confidence": "low",
+-      "products": {
+-        "aws": [
+-          {
+-            "name": "Amazon FinSpace",
+-            "link": "https://docs.aws.amazon.com/finspace/",
+-            "description": "Store, catalog, prepare, and analyze financial industry data",
+-            "description-cn": "存储、编目、准备和分析金融行业数据"
+-          }
+-        ],
+-        "azure": [],
+-        "gcp": [],
+-        "alibaba": []
+-      },
+-      "notes": "No direct counterpart row in cloud-compare-en-new.md; self-defined. No industry-specific financial-data workspace product was found for Azure/GCP in this data set.",
+-      "notes-cn": "cloud-compare-en-new.md 未单独列出此行，按产品定位自拟。Azure/GCP 在这份数据里都没有面向金融行业的专属数据工作空间产品。"
+-    },
+-    {
+       "id": "analytics-saas-integration",
+       "category": "Analytics",
+       "category-cn": "分析",
+

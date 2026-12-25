@@ -1,6 +1,6 @@
 {
   "taxonomy": "aws",
-  "generatedAt": "2026-12-18",
+  "generatedAt": "2026-12-25",
   "pilotCategories": [
     "AWS Management Console",
     "Analytics",
@@ -4797,29 +4797,6 @@
       },
       "notes": "No direct counterpart row in cloud-compare-en-new.md; self-defined. No separately branded entity-resolution product was found for Azure/GCP in this data set.",
       "notes-cn": "cloud-compare-en-new.md 未单独列出此行，按产品定位自拟。Azure/GCP 在这份数据里都没有单独品牌化的实体解析产品。"
-    },
-    {
-      "id": "analytics-financial-data-workspace",
-      "category": "Analytics",
-      "category-cn": "分析",
-      "name": "Financial Industry Data Workspace",
-      "name-cn": "金融行业数据工作空间",
-      "confidence": "low",
-      "products": {
-        "aws": [
-          {
-            "name": "Amazon FinSpace",
-            "link": "https://docs.aws.amazon.com/finspace/",
-            "description": "Store, catalog, prepare, and analyze financial industry data",
-            "description-cn": "存储、编目、准备和分析金融行业数据"
-          }
-        ],
-        "azure": [],
-        "gcp": [],
-        "alibaba": []
-      },
-      "notes": "No direct counterpart row in cloud-compare-en-new.md; self-defined. No industry-specific financial-data workspace product was found for Azure/GCP in this data set.",
-      "notes-cn": "cloud-compare-en-new.md 未单独列出此行，按产品定位自拟。Azure/GCP 在这份数据里都没有面向金融行业的专属数据工作空间产品。"
     },
     {
       "id": "analytics-saas-integration",

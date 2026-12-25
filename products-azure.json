@@ -1,7 +1,7 @@
 {
   "source": "https://azure.microsoft.com/en-us/products",
   "module": "Browse all Azure products (by category)",
-  "fetchedAt": "2026-12-18",
+  "fetchedAt": "2026-12-25",
   "totalProducts": 203,
   "products": [
     {
